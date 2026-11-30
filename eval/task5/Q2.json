@@ -240,9 +240,9 @@
      "ISO 9001"
     ],
     "company_ids": [
+     "CMP-01126",
      "CMP-00299",
-     "CMP-01378",
-     "CMP-01126"
+     "CMP-01378"
     ],
     "n_all": 3,
     "n_12m": 2,
@@ -399,15 +399,15 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
-     "Halal",
-     "REACH",
      "ISO 9001",
      "ISO 14001",
-     "GMP"
+     "GMP",
+     "REACH",
+     "Halal"
     ],
     "company_ids": [
-     "CMP-02294",
      "CMP-00365",
+     "CMP-02294",
      "CMP-02595"
     ],
     "n_all": 1,
@@ -497,8 +497,8 @@
      "ISO 9001"
     ],
     "company_ids": [
-     "CMP-00521",
-     "CMP-03411"
+     "CMP-03411",
+     "CMP-00521"
     ],
     "n_all": 0,
     "n_12m": 0,
@@ -564,8 +564,8 @@
     "type": "SUPPLIER",
     "on_platform": true,
     "certifications": [
-     "REACH",
-     "ISO 9001"
+     "ISO 9001",
+     "REACH"
     ],
     "company_ids": [
      "CMP-03945"
@@ -670,8 +670,8 @@
     "n_excluded": 0,
     "origins": [
      "SA",
-     "AE",
-     "ZA"
+     "ZA",
+     "AE"
     ],
     "qty_12m": 0,
     "last_shipment": "2026-08-24",
@@ -710,12 +710,12 @@
     "on_platform": true,
     "certifications": [
      "Halal",
-     "ISO 9001",
-     "ISO 14001"
+     "ISO 14001",
+     "ISO 9001"
     ],
     "company_ids": [
-     "CMP-02366",
-     "CMP-03087"
+     "CMP-03087",
+     "CMP-02366"
     ],
     "n_all": 1,
     "n_12m": 0,
@@ -763,13 +763,13 @@
     "type": "SUPPLIER",
     "on_platform": true,
     "certifications": [
-     "ISO 9001",
-     "Halal"
+     "Halal",
+     "ISO 9001"
     ],
     "company_ids": [
+     "CMP-04896",
      "CMP-00509",
-     "CMP-04109",
-     "CMP-04896"
+     "CMP-04109"
     ],
     "n_all": 89,
     "n_12m": 34,
@@ -854,5 +854,5 @@
   "total_candidates": 79
  },
  "prices": null,
- "ms": 74
+ "ms": 223
 }

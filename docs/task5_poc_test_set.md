@@ -10,23 +10,23 @@ Every seller, number and sentence below is read from the graph; the receipts are
 
 | test | HS | results | meeting every requirement | ms |
 |---|---|---|---|---|
-| Q1 | 030617 | 10 | 10 of 10 | 151 |
-| Q2 | 390120 | 10 | 9 of 10 | 74 |
-| Q3 | 870830 | 10 | 3 of 10 | 59 |
-| Q4 | 690721 | 10 | 10 of 10 | 73 |
-| Q5 | 100630 | 10 | 10 of 10 | 313 |
-| Q6 | 030616 | 10 | 10 of 10 | 39 |
-| Q7 | 401110 | 10 | 10 of 10 | 36 |
-| Q8 | 170199 | 10 | 10 of 10 | 92 |
-| RFQ-0007 · packaged black tea 100 g | 090230 | 10 | 10 of 10 | 58 |
-| RFQ-0007 · long grain parboiled rice | 100630 | 10 | 10 of 10 | 58 |
-| RFQ-0027 · halal frozen boneless beef | 020230 | 10 | 10 of 10 | 18 |
-| RFQ-0052 · grey portland cement | 252329 | 10 | 10 of 10 | 18 |
-| RFQ-0257 · passenger car tyres | 401110 | 10 | 10 of 10 | 20 |
-| RFQ-0399 · disc brake rotors | 870830 | 10 | 10 of 10 | 31 |
-| scorecard CMP-04013 | - | 2 | - | 91 |
-| scorecard CMP-00260 | - | 3 | - | 69 |
-| scorecard CMP-04471 | - | 2 | - | 77 |
+| Q1 | 030617 | 10 | 10 of 10 | 209 |
+| Q2 | 390120 | 10 | 9 of 10 | 223 |
+| Q3 | 870830 | 10 | 3 of 10 | 211 |
+| Q4 | 690721 | 10 | 10 of 10 | 189 |
+| Q5 | 100630 | 10 | 10 of 10 | 252 |
+| Q6 | 030616 | 10 | 10 of 10 | 19 |
+| Q7 | 401110 | 10 | 10 of 10 | 221 |
+| Q8 | 170199 | 10 | 10 of 10 | 98 |
+| RFQ-0007 · packaged black tea 100 g | 090230 | 10 | 10 of 10 | 76 |
+| RFQ-0007 · long grain parboiled rice | 100630 | 10 | 10 of 10 | 76 |
+| RFQ-0027 · halal frozen boneless beef | 020230 | 10 | 10 of 10 | 16 |
+| RFQ-0052 · grey portland cement | 252329 | 10 | 10 of 10 | 21 |
+| RFQ-0257 · passenger car tyres | 401110 | 10 | 10 of 10 | 18 |
+| RFQ-0399 · disc brake rotors | 870830 | 10 | 10 of 10 | 18 |
+| scorecard CMP-04013 | - | 2 | - | 195 |
+| scorecard CMP-00260 | - | 3 | - | 33 |
+| scorecard CMP-04471 | - | 2 | - | 36 |
 
 ## Search queries
 
@@ -46,18 +46,18 @@ Suppliers (97 platform sellers of HS 030617; top 10):
 
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
-| 1 | Kamdhenu Agro Pvt Ltd (ENT-00458) | IN | manufacturer | ✅origin ✅ships to destination | 0.599 | Exported HS 030617 to United States 4 times in the last 12 months. Lists “Export Quality Frozen headless shell-on vannamei” at US$5.01–6.65/KG. 100% of its shipments are of India origin (preferred). On the platform: answered 2 earlier RFQs, accepted 2 of 3 chat requests. | SHP-0001502, SHP-0001493, SHP-0001505, PRD-000181 |
-| 2 | Sri Saraswati Seafoods Impex LLP (ENT-01493) | IN | manufacturer | ✅origin ✅ships to destination | 0.524 | Exported HS 030617 to United States 5 times in the last 12 months. 100% of its shipments are of India origin (preferred). On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. | SHP-0022386, SHP-0022380, SHP-0022384 |
+| 1 | Kamdhenu Agro Pvt Ltd (ENT-00458) | IN | manufacturer | ✅origin ✅ships to destination | 0.599 | Exported HS 030617 to United States 4 times in the last 12 months. Lists “Export Quality Frozen headless shell-on vannamei” at US$5.01–6.65/KG. 100% of its shipments are of India origin (preferred). On the platform: answered 2 earlier RFQs, accepted 2 of 3 chat requests. | SHP-0001497, SHP-0001509, SHP-0001502, PRD-000181 |
+| 2 | Sri Saraswati Seafoods Impex LLP (ENT-01493) | IN | manufacturer | ✅origin ✅ships to destination | 0.524 | Exported HS 030617 to United States 5 times in the last 12 months. 100% of its shipments are of India origin (preferred). On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. | SHP-0022382, SHP-0022381, SHP-0022386 |
 | 3 | Om Umiya Agri Foods Pvt Ltd (ENT-02172) | IN | manufacturer | ✅origin ✅ships to destination | 0.509 | Exported HS 030617 to United States 2 times in the last 12 months. Lists “Frozen PUD shrimp for Export” at US$5.11–7.20/KG. 100% of its shipments are of India origin (preferred). On the platform: answered 2 earlier RFQs, accepted 1 of 3 chat requests. | SHP-0008537, SHP-0008529, PRD-001177 |
 | 4 | Arabian Link Provisions FZE (ENT-01610) | AE | trader | ✅origin ✅ships to destination | 0.443 | Exported HS 030617 to United States 2 times in the last 12 months. Lists “Wholesale Frozen vannamei shrimp for Export” at US$4.81–7.05/KG. 86% of its shipments are of India origin (preferred). On the platform: accepted 1 of 2 chat requests. | SHP-0032082, SHP-0032090, SHP-0032079, PRD-004628 |
-| 5 | Sri Krishna Agro Products Pvt Ltd (ENT-03619) | IN | manufacturer | ✅origin ✅ships to destination | 0.411 | Exported HS 030617 to United States 1 time in the last 12 months. Lists “Wholesale IQF peeled deveined shrimp - Bulk Supply” at US$5.15–5.67/KG. 100% of its shipments are of India origin (preferred). On the platform: accepted 2 of 2 chat requests. | SHP-0005211, SHP-0005209, SHP-0005207, PRD-000689 |
-| 6 | Bright Seafoods Exim Pvt Ltd (ENT-03465) | IN | manufacturer | ✅origin ✅ships to destination | 0.392 | Exported HS 030617 to United States 1 time in the last 12 months. Lists “Export Quality Frozen vannamei shrimp - Bulk Supply” at US$4.69–6.77/KG. 100% of its shipments are of India origin (preferred). On the platform: accepted 4 of 6 chat requests. | SHP-0026326, SHP-0026331, PRD-003696 |
-| 7 | Maa Mahalaxmi Agro Products Exports (ENT-01152) | IN | supplier | ✅origin ✅ships to destination | 0.391 | Exported HS 030617 to United States 1 time in the last 12 months. Lists “Export Quality IQF peeled deveined shrimp” at US$4.84–6.72/KG. 100% of its shipments are of India origin (preferred). On the platform: answered 1 earlier RFQ, accepted 2 of 2 chat requests. | SHP-0025363, SHP-0025373, SHP-0025354, PRD-003540 |
-| 8 | Wessex Commodities Ltd (ENT-04356) | GB | trader | ✅origin ✅ships to destination | 0.387 | Exported HS 030617 to United States 2 times in the last 12 months. Lists “High Quality Frozen PUD shrimp (OEM available)” at US$5.15–7.06/KG. 38% of its shipments are of India origin (preferred). On the platform: answered 2 earlier RFQs, accepted 0 of 1 chat request. | SHP-0031601, SHP-0031605, SHP-0031604, PRD-004551 |
+| 5 | Sri Krishna Agro Products Pvt Ltd (ENT-03619) | IN | manufacturer | ✅origin ✅ships to destination | 0.411 | Exported HS 030617 to United States 1 time in the last 12 months. Lists “Wholesale IQF peeled deveined shrimp - Bulk Supply” at US$5.15–5.67/KG. 100% of its shipments are of India origin (preferred). On the platform: accepted 2 of 2 chat requests. | SHP-0005201, SHP-0005194, SHP-0005208, PRD-000689 |
+| 6 | Bright Seafoods Exim Pvt Ltd (ENT-03465) | IN | manufacturer | ✅origin ✅ships to destination | 0.392 | Exported HS 030617 to United States 1 time in the last 12 months. Lists “Export Quality Frozen vannamei shrimp - Bulk Supply” at US$4.69–6.77/KG. 100% of its shipments are of India origin (preferred). On the platform: accepted 4 of 6 chat requests. | SHP-0026331, SHP-0026326, PRD-003696 |
+| 7 | Maa Mahalaxmi Agro Products Exports (ENT-01152) | IN | supplier | ✅origin ✅ships to destination | 0.391 | Exported HS 030617 to United States 1 time in the last 12 months. Lists “Export Quality IQF peeled deveined shrimp” at US$4.84–6.72/KG. 100% of its shipments are of India origin (preferred). On the platform: answered 1 earlier RFQ, accepted 2 of 2 chat requests. | SHP-0025373, SHP-0025363, SHP-0025354, PRD-003540 |
+| 8 | Wessex Commodities Ltd (ENT-04356) | GB | trader | ✅origin ✅ships to destination | 0.387 | Exported HS 030617 to United States 2 times in the last 12 months. Lists “High Quality Frozen PUD shrimp (OEM available)” at US$5.15–7.06/KG. 38% of its shipments are of India origin (preferred). On the platform: answered 2 earlier RFQs, accepted 0 of 1 chat request. | SHP-0031601, SHP-0031602, SHP-0031603, PRD-004551 |
 | 9 | Al Otaibi Commodities Trading Est. (ENT-00809) | SA | trader | ✅origin ✅ships to destination | 0.385 | Exported HS 030617 to United States 1 time in the last 12 months. Lists “High Quality Frozen headless shell-on vannamei (OEM available)” at US$4.66–6.62/KG. 67% of its shipments are of India origin (preferred). On the platform: answered 1 earlier RFQ, accepted 3 of 4 chat requests. | SHP-0036726, PRD-005390 |
-| 10 | Maa Saraswati Seafoods Exim (ENT-03133) | IN | supplier | ✅origin ✅ships to destination | 0.377 | Exported HS 030617 to United States 2 times in the last 12 months. 100% of its shipments are of India origin (preferred). On the platform: accepted 2 of 2 chat requests. | SHP-0004687, SHP-0004683, SHP-0004692 |
+| 10 | Maa Saraswati Seafoods Exim (ENT-03133) | IN | supplier | ✅origin ✅ships to destination | 0.377 | Exported HS 030617 to United States 2 times in the last 12 months. 100% of its shipments are of India origin (preferred). On the platform: accepted 2 of 2 chat requests. | SHP-0004683, SHP-0004692, SHP-0004687 |
 
-_Run time: 151 ms_
+_Run time: 209 ms_
 
 ### Q2. HDPE pipe grade resin, Saudi origin, ISO 9001 certified supplier
 
@@ -88,7 +88,7 @@ Suppliers (79 platform sellers of HS 390120; top 10):
 | 9 | Al Bayan Plastics LLC (ENT-02366) | AE | trader | ✅certifications ✅origin | 0.215 | Exported HS 390120 1 time before, last on 2025-08-05. 100% of its shipments are of Saudi Arabia origin (preferred). Holds ISO 9001. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. |  |
 | 10 | Keystone Cosmetics L.L.C. (ENT-00509) | US | supplier | ✅certifications ❌origin | 0.427 | Exported HS 390120 34 times in the last 12 months. Lists “Premium High density polyethylene \| United States Origin” at US$0.88–1.30/KG. Holds ISO 9001. On the platform: answered 2 earlier RFQs. No shipment or listing of Saudi Arabia origin (requirement relaxed). | PRD-000127, PRD-000126 |
 
-_Run time: 74 ms_
+_Run time: 223 ms_
 
 ### Q3. Brake pads manufacturer with IATF 16949, no China origin
 
@@ -120,7 +120,7 @@ Suppliers (55 platform sellers of HS 870830; top 10):
 | 9 | Sri Saraswati Automotive Pvt Ltd (ENT-03285) | IN | supplier | ✅certifications ❌manufacturer | 0.307 | Exported HS 870830 4 times in the last 12 months. Lists “Export Quality Brake pads (OEM available)” at US$2.74–3.70/KG. Holds IATF 16949. Registered as supplier, not a manufacturer (requirement relaxed). | PRD-002481, PRD-002480 |
 | 10 | Jai Balaji Auto Parts Impex Pvt Ltd (ENT-03337) | IN | supplier | ✅certifications ❌manufacturer | 0.299 | Exported HS 870830 3 times in the last 12 months. Lists “Premium Brake pads - Bulk Supply” at US$2.86–3.16/KG. Holds IATF 16949. On the platform: answered 1 earlier RFQ, accepted 0 of 1 chat request. Registered as supplier, not a manufacturer (requirement relaxed). | PRD-001730 |
 
-_Run time: 59 ms_
+_Run time: 211 ms_
 
 ### Q4. Porcelain floor tiles 600x600 for a project in Saudi Arabia, need suppliers with experience shipping to KSA
 
@@ -139,18 +139,18 @@ Suppliers (64 platform sellers of HS 690721; top 10):
 
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
-| 1 | Rossi Marmi S.r.l. (ENT-02115) | IT | manufacturer | ✅ships to destination ✅grade / size | 0.559 | Exported HS 690721 to Saudi Arabia 5 times in the last 12 months. Lists “Export Quality Double charge vitrified tiles \| Italy Origin” at US$3.75–4.54/SQM. On the platform: answered 1 earlier RFQ. 7 shipments mention 600x600. | SHP-0003720, SHP-0003729, SHP-0003702, SHP-0003723, SHP-0003735, SHP-0003745, PRD-000483 |
-| 2 | Greco Ceramiche S.r.l. (ENT-03407) | IT | manufacturer | ✅ships to destination ✅grade / size | 0.477 | Exported HS 690721 to Saudi Arabia 3 times in the last 12 months. Lists “Premium Double charge vitrified tiles \| Italy Origin” at US$3.94–4.57/SQM. On the platform: accepted 0 of 1 chat request. 6 shipments mention 600x600. | SHP-0015257, SHP-0015255, SHP-0015243, SHP-0015267, SHP-0015251, SHP-0015248, PRD-002150 |
-| 3 | Heartland Group Corp. (ENT-01243) | US | trader | ✅ships to destination ✅grade / size | 0.431 | Exported HS 690721 to Saudi Arabia 3 times in the last 12 months. Lists “Export Quality Vitrified tiles 600x600” at US$3.93–5.70/SQM. On the platform: answered 1 earlier RFQ, accepted 4 of 5 chat requests. 3 shipments mention 600x600. 1 listing mentions 600x600. | SHP-0030074, SHP-0030051, SHP-0030058, SHP-0030053, SHP-0030059, SHP-0030062, PRD-004265 |
-| 4 | Narmada Granite & Marble Exim (ENT-03161) | IN | manufacturer | ✅ships to destination ✅grade / size | 0.404 | Exported HS 690721 to Saudi Arabia 3 times in the last 12 months. Lists “High Quality GVT tiles 800x1600” at US$4.18–5.86/SQM. On the platform: answered 1 earlier RFQ, accepted 1 of 4 chat requests. 1 shipment mentions 600x600. | SHP-0024144, SHP-0024152, SHP-0024134, SHP-0024153, PRD-003375, PRD-003377 |
-| 5 | Arslan Mermer San. ve Tic. Ltd. Şti. (ENT-00394) | TR | manufacturer | ✅ships to destination ✅grade / size | 0.390 | Exported HS 690721 to Saudi Arabia 2 times in the last 12 months. Lists “Export Quality Porcelain floor tiles (OEM available)” at US$3.66–4.26/SQM. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. 3 shipments mention 600x600. | SHP-0021451, SHP-0021450, SHP-0021455, SHP-0021442, SHP-0021447, PRD-003019, PRD-003020 |
+| 1 | Rossi Marmi S.r.l. (ENT-02115) | IT | manufacturer | ✅ships to destination ✅grade / size | 0.559 | Exported HS 690721 to Saudi Arabia 5 times in the last 12 months. Lists “Export Quality Double charge vitrified tiles \| Italy Origin” at US$3.75–4.54/SQM. On the platform: answered 1 earlier RFQ. 7 shipments mention 600x600. | SHP-0003738, SHP-0003729, SHP-0003713, SHP-0003723, SHP-0003735, SHP-0003745, PRD-000483 |
+| 2 | Greco Ceramiche S.r.l. (ENT-03407) | IT | manufacturer | ✅ships to destination ✅grade / size | 0.477 | Exported HS 690721 to Saudi Arabia 3 times in the last 12 months. Lists “Premium Double charge vitrified tiles \| Italy Origin” at US$3.94–4.57/SQM. On the platform: accepted 0 of 1 chat request. 6 shipments mention 600x600. | SHP-0015255, SHP-0015270, SHP-0015243, SHP-0015267, SHP-0015251, SHP-0015248, PRD-002150 |
+| 3 | Heartland Group Corp. (ENT-01243) | US | trader | ✅ships to destination ✅grade / size | 0.431 | Exported HS 690721 to Saudi Arabia 3 times in the last 12 months. Lists “Export Quality Vitrified tiles 600x600” at US$3.93–5.70/SQM. On the platform: answered 1 earlier RFQ, accepted 4 of 5 chat requests. 3 shipments mention 600x600. 1 listing mentions 600x600. | SHP-0030062, SHP-0030047, SHP-0030058, SHP-0030053, SHP-0030059, PRD-004265 |
+| 4 | Narmada Granite & Marble Exim (ENT-03161) | IN | manufacturer | ✅ships to destination ✅grade / size | 0.404 | Exported HS 690721 to Saudi Arabia 3 times in the last 12 months. Lists “High Quality GVT tiles 800x1600” at US$4.18–5.86/SQM. On the platform: answered 1 earlier RFQ, accepted 1 of 4 chat requests. 1 shipment mentions 600x600. | SHP-0024152, SHP-0024142, SHP-0024134, SHP-0024153, PRD-003375, PRD-003377 |
+| 5 | Arslan Mermer San. ve Tic. Ltd. Şti. (ENT-00394) | TR | manufacturer | ✅ships to destination ✅grade / size | 0.390 | Exported HS 690721 to Saudi Arabia 2 times in the last 12 months. Lists “Export Quality Porcelain floor tiles (OEM available)” at US$3.66–4.26/SQM. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. 3 shipments mention 600x600. | SHP-0021450, SHP-0021451, SHP-0021455, SHP-0021442, SHP-0021447, PRD-003019, PRD-003020 |
 | 6 | Shri Hanuman Tiles Overseas (ENT-03979) | IN | manufacturer | ✅ships to destination ✅grade / size | 0.384 | Exported HS 690721 to Saudi Arabia 2 times in the last 12 months. Lists “Vitrified tiles 600x600 (OEM available)” at US$3.67–4.87/SQM. On the platform: accepted 3 of 6 chat requests. 2 shipments mention 600x600. 1 listing mentions 600x600. | SHP-0008647, SHP-0008648, SHP-0008645, SHP-0008654, PRD-001186 |
-| 7 | Om Sai Stones Pvt Ltd (ENT-04276) | IN | manufacturer | ✅ships to destination ✅grade / size | 0.357 | Exported HS 690721 to Saudi Arabia 3 times in the last 12 months. On the platform: accepted 1 of 2 chat requests. 2 shipments mention 600x600. | SHP-0009688, SHP-0009689, SHP-0009686, SHP-0009687 |
-| 8 | Om Siddhivinayak Tiles Exim (ENT-00445) | IN | supplier | ✅ships to destination ✅grade / size | 0.346 | Exported HS 690721 to Saudi Arabia 2 times in the last 12 months. Lists “Premium Glazed porcelain tiles for Export” at US$4.10–5.62/SQM. 1 shipment mentions 600x600. | SHP-0028224, SHP-0028220, SHP-0028217, SHP-0028221, PRD-003993, PRD-003992 |
-| 9 | Serendib General Trading (Pvt) Ltd (ENT-02275) | LK | trader | ✅ships to destination ✅grade / size | 0.344 | Exported HS 690721 to Saudi Arabia 1 time in the last 12 months. Lists “Glazed porcelain tiles for Export” at US$4.02–5.77/SQM. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. 4 shipments mention 600x600. | SHP-0029243, SHP-0029237, SHP-0029235, SHP-0029239, PRD-004143, PRD-004145 |
+| 7 | Om Sai Stones Pvt Ltd (ENT-04276) | IN | manufacturer | ✅ships to destination ✅grade / size | 0.357 | Exported HS 690721 to Saudi Arabia 3 times in the last 12 months. On the platform: accepted 1 of 2 chat requests. 2 shipments mention 600x600. | SHP-0009689, SHP-0009688, SHP-0009686, SHP-0009687 |
+| 8 | Om Siddhivinayak Tiles Exim (ENT-00445) | IN | supplier | ✅ships to destination ✅grade / size | 0.346 | Exported HS 690721 to Saudi Arabia 2 times in the last 12 months. Lists “Premium Glazed porcelain tiles for Export” at US$4.10–5.62/SQM. 1 shipment mentions 600x600. | SHP-0028220, SHP-0028223, SHP-0028224, SHP-0028221, PRD-003993, PRD-003992 |
+| 9 | Serendib General Trading (Pvt) Ltd (ENT-02275) | LK | trader | ✅ships to destination ✅grade / size | 0.344 | Exported HS 690721 to Saudi Arabia 1 time in the last 12 months. Lists “Glazed porcelain tiles for Export” at US$4.02–5.77/SQM. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. 4 shipments mention 600x600. | SHP-0029243, SHP-0029247, SHP-0029246, SHP-0029235, SHP-0029239, PRD-004143, PRD-004145 |
 | 10 | Ningbo Hengxiang Building Materials Co., Ltd. (ENT-03988) | CN | manufacturer | ✅ships to destination ✅grade / size | 0.301 | Exported HS 690721 to Saudi Arabia 1 time in the last 12 months. Lists “Vitrified tiles 600x600 (OEM available)” at US$4.14–4.66/SQM. On the platform: accepted 3 of 3 chat requests. 2 shipments mention 600x600. 1 listing mentions 600x600. | SHP-0023694, SHP-0023689, SHP-0023693, PRD-003303 |
 
-_Run time: 73 ms_
+_Run time: 189 ms_
 
 ### Q5. Who sells 1121 basmati rice and what is the going price by origin?
 
@@ -167,13 +167,13 @@ Suppliers (108 platform sellers of HS 100630; top 10):
 
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
-| 1 | Modern Foods Impex (ENT-04642) | IN | manufacturer | ✅grade / size | 0.311 | Exported HS 100630 20 times in the last 12 months. Lists “Pusa basmati rice” at US$0.36–0.47/KG. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. 10 shipments mention 1121. | SHP-0001658, SHP-0001618, SHP-0001656, PRD-000188 |
+| 1 | Modern Foods Impex (ENT-04642) | IN | manufacturer | ✅grade / size | 0.311 | Exported HS 100630 20 times in the last 12 months. Lists “Pusa basmati rice” at US$0.36–0.47/KG. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. 10 shipments mention 1121. | SHP-0001618, SHP-0001658, SHP-0001656, PRD-000188 |
 | 2 | Tanjung Trading Sdn Bhd (ENT-03782) | MY | trader | ✅grade / size | 0.283 | Exported HS 100630 12 times in the last 12 months. Lists “High Quality IR64 parboiled rice 5% broken” at US$0.37–0.47/KG. On the platform: answered 4 earlier RFQs, accepted 1 of 1 chat request. 3 shipments mention 1121. | SHP-0031129, SHP-0031111, SHP-0031093, PRD-004474 |
 | 3 | Kingsway Food Distributors Ltd (ENT-01891) | GB | trader | ✅grade / size | 0.279 | Exported HS 100630 12 times in the last 12 months. Lists “Pusa basmati rice - Bulk Supply” at US$0.39–0.53/KG. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. 5 shipments mention 1121. | SHP-0034736, SHP-0034726, SHP-0034741, PRD-005042 |
-| 4 | Gulf Star General Trading LLC (ENT-03320) | AE | trader | ✅grade / size | 0.269 | Exported HS 100630 17 times in the last 12 months. Lists “High Quality Jasmine rice - Bulk Supply” at US$0.40–0.49/KG. On the platform: accepted 0 of 4 chat requests. 10 shipments mention 1121. | SHP-0033072, SHP-0033066, SHP-0033063, PRD-004762 |
-| 5 | Prime Spices Pvt Ltd (ENT-01426) | IN | supplier | ✅grade / size | 0.269 | Exported HS 100630 11 times in the last 12 months. Lists “Jasmine rice - Bulk Supply” at US$0.42–0.52/KG. On the platform: answered 1 earlier RFQ, accepted 1 of 1 chat request. 5 shipments mention 1121. | SHP-0019075, SHP-0019079, SHP-0019074, PRD-002629, PRD-002628 |
-| 6 | Sao Mai Food Company Limited (ENT-02349) | VN | supplier | ✅grade / size | 0.260 | Exported HS 100630 8 times in the last 12 months. Lists “1121 golden sella basmati rice \| Vietnam Origin” at US$0.39–0.50/KG. On the platform: answered 5 earlier RFQs, accepted 2 of 2 chat requests. 2 shipments mention 1121. 1 listing mentions 1121. | SHP-0013172, SHP-0013168, PRD-001895 |
-| 7 | Nam Viet Seafood Company Limited (ENT-00321) | VN | manufacturer | ✅grade / size | 0.259 | Exported HS 100630 13 times in the last 12 months. Lists “Wholesale 1121 basmati rice (OEM available)” at US$0.37–0.50/KG. On the platform: answered 1 earlier RFQ. 3 shipments mention 1121. 1 listing mentions 1121. | SHP-0019802, SHP-0019805, SHP-0019794, PRD-002735, PRD-002733 |
+| 4 | Gulf Star General Trading LLC (ENT-03320) | AE | trader | ✅grade / size | 0.269 | Exported HS 100630 17 times in the last 12 months. Lists “High Quality Jasmine rice - Bulk Supply” at US$0.40–0.49/KG. On the platform: accepted 0 of 4 chat requests. 10 shipments mention 1121. | SHP-0033066, SHP-0033072, SHP-0033063, PRD-004762 |
+| 5 | Prime Spices Pvt Ltd (ENT-01426) | IN | supplier | ✅grade / size | 0.269 | Exported HS 100630 11 times in the last 12 months. Lists “Jasmine rice - Bulk Supply” at US$0.42–0.52/KG. On the platform: answered 1 earlier RFQ, accepted 1 of 1 chat request. 5 shipments mention 1121. | SHP-0019079, SHP-0019075, SHP-0019074, PRD-002629, PRD-002628 |
+| 6 | Sao Mai Food Company Limited (ENT-02349) | VN | supplier | ✅grade / size | 0.260 | Exported HS 100630 8 times in the last 12 months. Lists “1121 golden sella basmati rice \| Vietnam Origin” at US$0.39–0.50/KG. On the platform: answered 5 earlier RFQs, accepted 2 of 2 chat requests. 2 shipments mention 1121. 1 listing mentions 1121. | SHP-0013168, SHP-0013172, PRD-001895 |
+| 7 | Nam Viet Seafood Company Limited (ENT-00321) | VN | manufacturer | ✅grade / size | 0.259 | Exported HS 100630 13 times in the last 12 months. Lists “Wholesale 1121 basmati rice (OEM available)” at US$0.37–0.50/KG. On the platform: answered 1 earlier RFQ. 3 shipments mention 1121. 1 listing mentions 1121. | SHP-0019805, SHP-0019802, SHP-0019794, PRD-002735, PRD-002733 |
 | 8 | Shri Krishna Agri Foods LLP (ENT-04000) | IN | manufacturer | ✅grade / size | 0.257 | Exported HS 100630 10 times in the last 12 months. Lists “Wholesale 1121 basmati rice - Bulk Supply” at US$0.41–0.53/KG. On the platform: accepted 1 of 1 chat request. 2 shipments mention 1121. 1 listing mentions 1121. | SHP-0021040, SHP-0021020, PRD-002941, PRD-002944 |
 | 9 | Maa Balaji Agro Pvt Ltd (ENT-00998) | IN | supplier | ✅grade / size | 0.254 | Exported HS 100630 8 times in the last 12 months. Lists “Pusa basmati rice (OEM available)” at US$0.38–0.53/KG. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. 3 shipments mention 1121. | SHP-0007839, SHP-0007805, SHP-0007841, PRD-001033, PRD-001035 |
 | 10 | Dune Line Foodstuff LLC (ENT-02968) | AE | trader | ✅grade / size | 0.239 | Exported HS 100630 8 times in the last 12 months. Lists “Export Quality IR64 parboiled rice 5% broken (OEM available)” at US$0.39–0.57/KG. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. 5 shipments mention 1121. | SHP-0032236, SHP-0032215, SHP-0032204, PRD-004644 |
@@ -207,7 +207,7 @@ Top suppliers by number of shipments:
 | Omkar Agro Products Exports | ENT-01663 | IN | 5 | 0.61 | 0.52 | 0.81 | 2026-07-20 |
 | Prime Spices Pvt Ltd | ENT-01426 | IN | 5 | 0.69 | 0.50 | 1.20 | 2026-08-02 |
 
-_Run time: 313 ms_
+_Run time: 252 ms_
 
 ### Q6. Pandalus borealis cold-water shrimp, frozen
 
@@ -234,7 +234,7 @@ Suppliers (45 platform sellers of HS 030616; top 10):
 | 9 | Bach Dang Seafood Joint Stock Company (ENT-01571) | VN | supplier | - | 0.199 | Exported HS 030616 4 times in the last 12 months. Lists “Export Quality Frozen Pandalus borealis shrimp \| Vietnam Origin” at US$6.18–7.49/KG. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. | PRD-003008 |
 | 10 | Bach Dang Coffee Joint Stock Company (ENT-04488) | VN | manufacturer | - | 0.191 | Exported HS 030616 3 times in the last 12 months. Lists “Best Price Frozen cold water shrimp - Bulk Supply” at US$5.99–8.84/KG. On the platform: answered 3 earlier RFQs, accepted 1 of 2 chat requests. | PRD-000490 |
 
-_Run time: 39 ms_
+_Run time: 19 ms_
 
 ### Q7. Radial car tyres 205/55R16, 2 x 40ft containers to Mombasa
 
@@ -253,18 +253,18 @@ Suppliers (83 platform sellers of HS 401110; top 10):
 
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
-| 1 | Shenzhen Anjia Auto Parts Co., Ltd. (ENT-01919) | CN | manufacturer | ✅grade / size | 0.435 | Exported HS 401110 to Kenya 3 times in the last 12 months, 3 of them to Mombasa. Lists “Passenger car tyres for Export” at US$26.12–28.85/PCS. On the platform: answered 1 earlier RFQ, accepted 1 of 1 chat request. 2 shipments mention 205/55R16. | SHP-0007326, SHP-0007329, SHP-0007328, SHP-0007325, PRD-000980, PRD-000979 |
-| 2 | Shri Lakshmi Automotive Exports (ENT-03389) | IN | manufacturer | ✅grade / size | 0.419 | Exported HS 401110 to Kenya 4 times in the last 12 months, 4 of them to Mombasa. On the platform: accepted 2 of 5 chat requests. 6 shipments mention 205/55R16. | SHP-0008477, SHP-0008484, SHP-0008485, SHP-0008495 |
-| 3 | Al Qahtani Motors Co. (ENT-03369) | SA | trader | ✅grade / size | 0.291 | Exported HS 401110 14 times in the last 12 months (not yet to Kenya). Lists “Passenger car tyres” at US$24.85–33.24/PCS. On the platform: answered 3 earlier RFQs, accepted 1 of 1 chat request. 9 shipments mention 205/55R16. | SHP-0032845, SHP-0032839, SHP-0032840, PRD-004733, PRD-004732 |
+| 1 | Shenzhen Anjia Auto Parts Co., Ltd. (ENT-01919) | CN | manufacturer | ✅grade / size | 0.435 | Exported HS 401110 to Kenya 3 times in the last 12 months, 3 of them to Mombasa. Lists “Passenger car tyres for Export” at US$26.12–28.85/PCS. On the platform: answered 1 earlier RFQ, accepted 1 of 1 chat request. 2 shipments mention 205/55R16. | SHP-0007329, SHP-0007328, SHP-0007326, SHP-0007325, PRD-000980, PRD-000979 |
+| 2 | Shri Lakshmi Automotive Exports (ENT-03389) | IN | manufacturer | ✅grade / size | 0.419 | Exported HS 401110 to Kenya 4 times in the last 12 months, 4 of them to Mombasa. On the platform: accepted 2 of 5 chat requests. 6 shipments mention 205/55R16. | SHP-0008479, SHP-0008476, SHP-0008481, SHP-0008477, SHP-0008495, SHP-0008485 |
+| 3 | Al Qahtani Motors Co. (ENT-03369) | SA | trader | ✅grade / size | 0.291 | Exported HS 401110 14 times in the last 12 months (not yet to Kenya). Lists “Passenger car tyres” at US$24.85–33.24/PCS. On the platform: answered 3 earlier RFQs, accepted 1 of 1 chat request. 9 shipments mention 205/55R16. | SHP-0032845, SHP-0032839, SHP-0032855, PRD-004733, PRD-004732 |
 | 4 | Hoang Long Production Joint Stock Company (ENT-04501) | VN | manufacturer | ✅grade / size | 0.286 | Exported HS 401110 to Kenya 1 time in the last 12 months, 1 of them to Mombasa. Lists “Best Price Radial car tyres 205/55R16 - Bulk Supply” at US$25.63–32.77/PCS. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. 2 shipments mention 205/55R16. 1 listing mentions 205/55R16. | SHP-0008723, SHP-0008720, SHP-0008721, PRD-001205, PRD-001206 |
-| 5 | PT Mega Utama Ban (ENT-03912) | ID | manufacturer | ✅grade / size | 0.285 | Exported HS 401110 17 times in the last 12 months (not yet to Kenya). Lists “Wholesale Passenger car tyres - Bulk Supply” at US$25.83–29.35/PCS. On the platform: answered 4 earlier RFQs. 9 shipments mention 205/55R16. | SHP-0021978, SHP-0021924, SHP-0022005, PRD-003073 |
-| 6 | Kılıç Otomotiv San. ve Tic. A.Ş. (ENT-02312) | TR | manufacturer | ✅grade / size | 0.276 | Exported HS 401110 12 times in the last 12 months (not yet to Kenya). Lists “Export Quality PCR tyres \| Turkey Origin” at US$23.57–30.17/PCS. On the platform: answered 4 earlier RFQs, accepted 2 of 3 chat requests. 5 shipments mention 205/55R16. | SHP-0013479, SHP-0013472, SHP-0013468, PRD-001935, PRD-001937 |
+| 5 | PT Mega Utama Ban (ENT-03912) | ID | manufacturer | ✅grade / size | 0.285 | Exported HS 401110 17 times in the last 12 months (not yet to Kenya). Lists “Wholesale Passenger car tyres - Bulk Supply” at US$25.83–29.35/PCS. On the platform: answered 4 earlier RFQs. 9 shipments mention 205/55R16. | SHP-0021978, SHP-0022005, SHP-0021924, PRD-003073 |
+| 6 | Kılıç Otomotiv San. ve Tic. A.Ş. (ENT-02312) | TR | manufacturer | ✅grade / size | 0.276 | Exported HS 401110 12 times in the last 12 months (not yet to Kenya). Lists “Export Quality PCR tyres \| Turkey Origin” at US$23.57–30.17/PCS. On the platform: answered 4 earlier RFQs, accepted 2 of 3 chat requests. 5 shipments mention 205/55R16. | SHP-0013479, SHP-0013472, SHP-0013465, PRD-001935, PRD-001937 |
 | 7 | Al Noor International LLC (ENT-04059) | AE | trader | ✅grade / size | 0.271 | Exported HS 401110 to Kenya 1 time in the last 12 months, 1 of them to Mombasa. Lists “High Quality PCR tyres \| United Arab Emirates Origin” at US$25.05–36.40/PCS. On the platform: accepted 1 of 2 chat requests. 2 shipments mention 205/55R16. | SHP-0028878, SHP-0028881, SHP-0028885, PRD-004085, PRD-004082 |
 | 8 | Ningbo Xinan Auto Parts Co., Ltd. (ENT-04703) | CN | manufacturer | ✅grade / size | 0.269 | Exported HS 401110 11 times in the last 12 months (not yet to Kenya). Lists “Export Quality New car tires - Bulk Supply” at US$24.28–33.97/PCS. On the platform: answered 1 earlier RFQ, accepted 3 of 3 chat requests. 6 shipments mention 205/55R16. | SHP-0003973, SHP-0003983, SHP-0003991, PRD-000515 |
-| 9 | PT Bintang Timur Ban (ENT-00539) | ID | manufacturer | ✅grade / size | 0.268 | Exported HS 401110 12 times in the last 12 months (not yet to Kenya). Lists “New car tires” at US$22.54–24.96/PCS. On the platform: accepted 1 of 1 chat request. 7 shipments mention 205/55R16. | SHP-0024402, SHP-0024389, SHP-0024409, SHP-0024386, SHP-0024390, SHP-0024420, PRD-003406, PRD-003407 |
+| 9 | PT Bintang Timur Ban (ENT-00539) | ID | manufacturer | ✅grade / size | 0.268 | Exported HS 401110 12 times in the last 12 months (not yet to Kenya). Lists “New car tires” at US$22.54–24.96/PCS. On the platform: accepted 1 of 1 chat request. 7 shipments mention 205/55R16. | SHP-0024402, SHP-0024389, SHP-0024409, SHP-0024386, SHP-0024420, SHP-0024390, PRD-003406, PRD-003407 |
 | 10 | Sri Balaji Auto Components Enterprises Pvt Ltd (ENT-01822) | IN | manufacturer | ✅grade / size | 0.267 | Exported HS 401110 14 times in the last 12 months (not yet to Kenya). Lists “Best Price Radial car tyres 205/55R16” at US$23.10–30.76/PCS. On the platform: answered 2 earlier RFQs, accepted 0 of 3 chat requests. 5 shipments mention 205/55R16. 1 listing mentions 205/55R16. | SHP-0014784, SHP-0014797, SHP-0014804, PRD-002063, PRD-002064 |
 
-_Run time: 36 ms_
+_Run time: 221 ms_
 
 ### Q8. Compare prices for refined white sugar ICUMSA 45 across origins
 
@@ -309,18 +309,18 @@ Suppliers (93 platform sellers of HS 170199; top 10):
 
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
-| 1 | Crescent Seafoods LLC (ENT-02154) | AE | manufacturer | ✅grade / size | 0.298 | Exported HS 170199 27 times in the last 12 months. Lists “Refined white sugar ICUMSA 45 for Export” at US$0.47–0.53/KG. On the platform: answered 1 earlier RFQ, accepted 0 of 1 chat request. 23 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45. | SHP-0007413, SHP-0007384, SHP-0007437, PRD-000989 |
+| 1 | Crescent Seafoods LLC (ENT-02154) | AE | manufacturer | ✅grade / size | 0.298 | Exported HS 170199 27 times in the last 12 months. Lists “Refined white sugar ICUMSA 45 for Export” at US$0.47–0.53/KG. On the platform: answered 1 earlier RFQ, accepted 0 of 1 chat request. 23 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45. | SHP-0007413, SHP-0007384, SHP-0007389, PRD-000989 |
 | 2 | Al Hadaf Food Products FZE (ENT-03200) | AE | manufacturer | ✅grade / size | 0.276 | Exported HS 170199 17 times in the last 12 months. Lists “Best Price White crystal sugar S30 (OEM available)” at US$0.50–0.57/KG. On the platform: answered 1 earlier RFQ. 15 shipments mention ICUMSA 45. | SHP-0026919, SHP-0026950, SHP-0026931, PRD-003781, PRD-003780 |
-| 3 | BLUE HORIZON SEAFOODS FZE (ENT-01674) | AE | manufacturer | ✅grade / size | 0.254 | Exported HS 170199 8 times in the last 12 months. Lists “Wholesale ICUMSA 45 sugar in 50kg bags” at US$0.51–0.73/KG. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. 6 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45. | SHP-0009326, SHP-0009335, SHP-0009337, PRD-001319, PRD-001320 |
-| 4 | Pearl Coast Commodities Trading LLC (ENT-00881) | AE | trader | ✅grade / size | 0.250 | Exported HS 170199 9 times in the last 12 months. Lists “Refined cane sugar” at US$0.48–0.60/KG. On the platform: accepted 3 of 3 chat requests. 4 shipments mention ICUMSA 45. | SHP-0033940, SHP-0033933, SHP-0033935, PRD-004892, PRD-004891 |
+| 3 | BLUE HORIZON SEAFOODS FZE (ENT-01674) | AE | manufacturer | ✅grade / size | 0.254 | Exported HS 170199 8 times in the last 12 months. Lists “Wholesale ICUMSA 45 sugar in 50kg bags” at US$0.51–0.73/KG. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. 6 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45. | SHP-0009326, SHP-0009335, SHP-0009332, PRD-001319, PRD-001320 |
+| 4 | Pearl Coast Commodities Trading LLC (ENT-00881) | AE | trader | ✅grade / size | 0.250 | Exported HS 170199 9 times in the last 12 months. Lists “Refined cane sugar” at US$0.48–0.60/KG. On the platform: accepted 3 of 3 chat requests. 4 shipments mention ICUMSA 45. | SHP-0033933, SHP-0033940, SHP-0033935, PRD-004892, PRD-004891 |
 | 5 | Al Mutairi Supplies Est. (ENT-00526) | SA | trader | ✅grade / size | 0.239 | Exported HS 170199 8 times in the last 12 months. Lists “Refined cane sugar - Bulk Supply” at US$0.47–0.55/KG. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. 8 shipments mention ICUMSA 45. | SHP-0036791, SHP-0036776, SHP-0036792, PRD-005398 |
-| 6 | Pearl Coast Food Products FZE (ENT-04688) | AE | supplier | ✅grade / size | 0.236 | Exported HS 170199 10 times in the last 12 months. Lists “Wholesale ICUMSA 45 sugar in 50kg bags for Export” at US$0.51–0.74/KG. On the platform: accepted 0 of 1 chat request. 14 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45. | SHP-0026140, SHP-0026128, SHP-0026130, PRD-003666 |
+| 6 | Pearl Coast Food Products FZE (ENT-04688) | AE | supplier | ✅grade / size | 0.236 | Exported HS 170199 10 times in the last 12 months. Lists “Wholesale ICUMSA 45 sugar in 50kg bags for Export” at US$0.51–0.74/KG. On the platform: accepted 0 of 1 chat request. 14 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45. | SHP-0026140, SHP-0026130, SHP-0026126, PRD-003666 |
 | 7 | Gomes Agropecuária Ltda. (ENT-01915) | BR | manufacturer | ✅grade / size | 0.235 | Exported HS 170199 7 times in the last 12 months. Lists “White crystal sugar S30” at US$0.49–0.60/KG. On the platform: answered 2 earlier RFQs, accepted 1 of 2 chat requests. 6 shipments mention ICUMSA 45. | SHP-0008410, SHP-0008423, SHP-0008418, PRD-001153, PRD-001151 |
 | 8 | Lotus Commodities for Import & Export (ENT-02933) | EG | supplier | ✅grade / size | 0.229 | Exported HS 170199 9 times in the last 12 months. Lists “Premium Refined white sugar ICUMSA 45” at US$0.46–0.63/KG. 5 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45. | SHP-0020958, SHP-0020962, SHP-0020961, PRD-002935 |
 | 9 | SANTOS ALIMENTOS LTDA (ENT-00436) | BR | supplier | ✅grade / size | 0.229 | Exported HS 170199 8 times in the last 12 months. Lists “ICUMSA 45 sugar in 50kg bags \| Brazil Origin” at US$0.48–0.57/KG. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. 9 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45. | SHP-0013110, SHP-0013109, SHP-0013108, PRD-001883, PRD-001884 |
 | 10 | Al Rawda Agri Foods FZE (ENT-01277) | AE | manufacturer | ✅grade / size | 0.225 | Exported HS 170199 7 times in the last 12 months. Lists “Refined white sugar ICUMSA 45 \| United Arab Emirates Origin” at US$0.47–0.55/KG. On the platform: accepted 1 of 2 chat requests. 4 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45. | SHP-0006070, SHP-0006074, SHP-0006068, PRD-000805 |
 
-_Run time: 92 ms_
+_Run time: 98 ms_
 
 ## RFQs
 
@@ -343,12 +343,12 @@ We need two items: 1) packaged black tea 100 g - 17,480 kgs 2) long grain parboi
 
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
-| 1 | Twiga Agro Products Ltd (ENT-00399) | KE | manufacturer | ✅ all | 0.711 | Exported HS 090230 to United Arab Emirates 8 times in the last 12 months, 6 of them to Jebel Ali. Lists “Export Quality Packaged black tea 100 g” at US$2.94–4.16/KG. Shipped 229 MT of it in the last 12 months. On the platform: accepted 3 of 3 chat requests. | SHP-0005467, SHP-0005478, SHP-0005464 |
-| 2 | New Era Foods LLP (ENT-01072) | IN | manufacturer | ✅ all | 0.386 | Exported HS 090230 to United Arab Emirates 1 time in the last 12 months, 1 of them to Jebel Ali. 100% of its shipments are of India origin (preferred). Shipped 46 MT of it in the last 12 months. On the platform: accepted 3 of 4 chat requests. | SHP-0004119, SHP-0004121, SHP-0004127 |
+| 1 | Twiga Agro Products Ltd (ENT-00399) | KE | manufacturer | ✅ all | 0.711 | Exported HS 090230 to United Arab Emirates 8 times in the last 12 months, 6 of them to Jebel Ali. Lists “Export Quality Packaged black tea 100 g” at US$2.94–4.16/KG. Shipped 229 MT of it in the last 12 months. On the platform: accepted 3 of 3 chat requests. | SHP-0005450, SHP-0005446, SHP-0005422 |
+| 2 | New Era Foods LLP (ENT-01072) | IN | manufacturer | ✅ all | 0.386 | Exported HS 090230 to United Arab Emirates 1 time in the last 12 months, 1 of them to Jebel Ali. 100% of its shipments are of India origin (preferred). Shipped 46 MT of it in the last 12 months. On the platform: accepted 3 of 4 chat requests. | SHP-0004121, SHP-0004127, SHP-0004119 |
 | 3 | Brunel Food Products Ltd (ENT-02176) | GB | supplier | ✅ all | 0.378 | Exported HS 090230 10 times in the last 12 months (not yet to United Arab Emirates). Lists “Ceylon black tea in retail packs” at US$2.70–3.18/KG. 100% of its shipments are of United Kingdom origin (preferred). Shipped 91 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 1 of 3 chat requests. |  |
-| 4 | Kandyan Foods (Pvt) Ltd (ENT-01011) | LK | manufacturer | ✅ all | 0.366 | Exported HS 090230 to United Arab Emirates 1 time in the last 12 months, 1 of them to Jebel Ali. Lists “Wholesale Black tea bags \| Sri Lanka Origin” at US$2.93–3.73/KG. Shipped 28 MT of it in the last 12 months. On the platform: accepted 1 of 3 chat requests. | SHP-0002638, SHP-0002648, SHP-0002647 |
-| 5 | Albion Agro Products Ltd (ENT-00522) | GB | manufacturer | ✅ all | 0.349 | Exported HS 090230 to United Arab Emirates 1 time in the last 12 months, 1 of them to Jebel Ali. Lists “Wholesale Black tea bags” at US$2.92–3.69/KG. 100% of its shipments are of United Kingdom origin (preferred). Shipped 12 MT of it in the last 12 months. On the platform: accepted 1 of 4 chat requests. | SHP-0020564, SHP-0020563 |
-| 6 | Ceylon Leaf Spices (Pvt) Ltd (ENT-03015) | LK | supplier | ✅ all | 0.349 | Exported HS 090230 to United Arab Emirates 1 time in the last 12 months, 1 of them to Jebel Ali. Lists “Export Quality Packaged black tea 100 g - Bulk Supply” at US$2.88–3.97/KG. Shipped 58 MT of it in the last 12 months. | SHP-0021343, SHP-0021342, SHP-0021339 |
+| 4 | Kandyan Foods (Pvt) Ltd (ENT-01011) | LK | manufacturer | ✅ all | 0.366 | Exported HS 090230 to United Arab Emirates 1 time in the last 12 months, 1 of them to Jebel Ali. Lists “Wholesale Black tea bags \| Sri Lanka Origin” at US$2.93–3.73/KG. Shipped 28 MT of it in the last 12 months. On the platform: accepted 1 of 3 chat requests. | SHP-0002638, SHP-0002643, SHP-0002647 |
+| 5 | Albion Agro Products Ltd (ENT-00522) | GB | manufacturer | ✅ all | 0.349 | Exported HS 090230 to United Arab Emirates 1 time in the last 12 months, 1 of them to Jebel Ali. Lists “Wholesale Black tea bags” at US$2.92–3.69/KG. 100% of its shipments are of United Kingdom origin (preferred). Shipped 12 MT of it in the last 12 months. On the platform: accepted 1 of 4 chat requests. | SHP-0020563, SHP-0020564 |
+| 6 | Ceylon Leaf Spices (Pvt) Ltd (ENT-03015) | LK | supplier | ✅ all | 0.349 | Exported HS 090230 to United Arab Emirates 1 time in the last 12 months, 1 of them to Jebel Ali. Lists “Export Quality Packaged black tea 100 g - Bulk Supply” at US$2.88–3.97/KG. Shipped 58 MT of it in the last 12 months. | SHP-0021342, SHP-0021343, SHP-0021339 |
 | 7 | Jai Durga Food Products Pvt Ltd (ENT-04673) | IN | supplier | ✅ all | 0.341 | Exported HS 090230 5 times in the last 12 months (not yet to United Arab Emirates). Lists “Wholesale Ceylon black tea in retail packs” at US$2.82–3.35/KG. 100% of its shipments are of India origin (preferred). Shipped 50 MT of it in the last 12 months. On the platform: accepted 4 of 4 chat requests. |  |
 | 8 | Simba Agro Products Ltd (ENT-00102) | KE | supplier | ✅ all | 0.339 | Exported HS 090230 20 times in the last 12 months (not yet to United Arab Emirates). Lists “Premium black tea 500g pouch” at US$2.81–3.44/KG. Shipped 181 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. | SHP-0009841, SHP-0009849 |
 | 9 | Maa Siddhivinayak Seafoods LLP (ENT-03678) | IN | manufacturer | ✅ all | 0.335 | Exported HS 090230 4 times in the last 12 months (not yet to United Arab Emirates). Lists “High Quality Packaged black tea 100 g (OEM available)” at US$2.97–4.16/KG. 100% of its shipments are of India origin (preferred). Shipped 38 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 3 of 3 chat requests. |  |
@@ -358,18 +358,18 @@ We need two items: 1) packaged black tea 100 g - 17,480 kgs 2) long grain parboi
 
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
-| 1 | Modern Foods Impex (ENT-04642) | IN | manufacturer | ✅ all | 0.853 | Exported HS 100630 to United Arab Emirates 20 times in the last 12 months. Lists “Pusa basmati rice” at US$0.36–0.47/KG. 100% of its shipments are of India origin (preferred). Shipped 11,566 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. | SHP-0001664, SHP-0001678, SHP-0001665 |
-| 2 | Prime Spices Pvt Ltd (ENT-01426) | IN | supplier | ✅ all | 0.784 | Exported HS 100630 to United Arab Emirates 10 times in the last 12 months, 1 of them to Jebel Ali. Lists “Wholesale Long grain parboiled rice (OEM available)” at US$0.40–0.55/KG. 100% of its shipments are of India origin (preferred). Shipped 6,975 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 1 chat request. | SHP-0019086, SHP-0019077, SHP-0019075 |
-| 3 | Kingsway Food Distributors Ltd (ENT-01891) | GB | trader | ✅ all | 0.760 | Exported HS 100630 to United Arab Emirates 8 times in the last 12 months, 8 of them to Jebel Ali. Lists “Pusa basmati rice - Bulk Supply” at US$0.39–0.53/KG. 100% of its shipments are of India / United Kingdom origin (preferred). Shipped 5,663 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. | SHP-0034731, SHP-0034736, SHP-0034737 |
-| 4 | Sao Mai Food Company Limited (ENT-02349) | VN | supplier | ✅ all | 0.659 | Exported HS 100630 to United Arab Emirates 8 times in the last 12 months. Lists “1121 golden sella basmati rice \| Vietnam Origin” at US$0.39–0.50/KG. Shipped 4,074 MT of it in the last 12 months. On the platform: answered 5 earlier RFQs, accepted 2 of 2 chat requests. | SHP-0013172, SHP-0013186, SHP-0013217 |
-| 5 | Crescent Seafoods (Pvt.) Ltd. (ENT-00506) | PK | manufacturer | ✅ all | 0.628 | Exported HS 100630 to United Arab Emirates 8 times in the last 12 months, 1 of them to Jebel Ali. Lists “High Quality Long grain parboiled rice for Export” at US$0.41–0.51/KG. Shipped 5,458 MT of it in the last 12 months. On the platform: accepted 0 of 2 chat requests. | SHP-0009924, SHP-0009925, SHP-0009926 |
-| 6 | Aravali Food Products Impex (ENT-03230) | IN | manufacturer | ✅ all | 0.581 | Exported HS 100630 to United Arab Emirates 3 times in the last 12 months, 1 of them to Jebel Ali. Lists “IR64 parboiled rice 5% broken - Bulk Supply” at US$0.38–0.43/KG. 100% of its shipments are of India origin (preferred). Shipped 3,162 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. | SHP-0024211, SHP-0024187, SHP-0024197 |
-| 7 | Nam Viet Seafood Company Limited (ENT-00321) | VN | manufacturer | ✅ all | 0.526 | Exported HS 100630 to United Arab Emirates 3 times in the last 12 months, 3 of them to Jebel Ali. Lists “Wholesale 1121 basmati rice (OEM available)” at US$0.37–0.50/KG. Shipped 6,929 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ. | SHP-0019791, SHP-0019807, SHP-0019798 |
-| 8 | Sialkot Star Commodities (Pvt.) Ltd. (ENT-01709) | PK | manufacturer | ✅ all | 0.482 | Exported HS 100630 to United Arab Emirates 3 times in the last 12 months, 2 of them to Jebel Ali. Lists “Export Quality Long grain white rice \| Pakistan Origin” at US$0.36–0.53/KG. Shipped 2,065 MT of it in the last 12 months. On the platform: accepted 2 of 2 chat requests. | SHP-0016497, SHP-0016505, SHP-0016503 |
+| 1 | Modern Foods Impex (ENT-04642) | IN | manufacturer | ✅ all | 0.853 | Exported HS 100630 to United Arab Emirates 20 times in the last 12 months. Lists “Pusa basmati rice” at US$0.36–0.47/KG. 100% of its shipments are of India origin (preferred). Shipped 11,566 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. | SHP-0001655, SHP-0001619, SHP-0001634 |
+| 2 | Prime Spices Pvt Ltd (ENT-01426) | IN | supplier | ✅ all | 0.784 | Exported HS 100630 to United Arab Emirates 10 times in the last 12 months, 1 of them to Jebel Ali. Lists “Wholesale Long grain parboiled rice (OEM available)” at US$0.40–0.55/KG. 100% of its shipments are of India origin (preferred). Shipped 6,975 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 1 chat request. | SHP-0019083, SHP-0019089, SHP-0019082 |
+| 3 | Kingsway Food Distributors Ltd (ENT-01891) | GB | trader | ✅ all | 0.760 | Exported HS 100630 to United Arab Emirates 8 times in the last 12 months, 8 of them to Jebel Ali. Lists “Pusa basmati rice - Bulk Supply” at US$0.39–0.53/KG. 100% of its shipments are of India / United Kingdom origin (preferred). Shipped 5,663 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. | SHP-0034733, SHP-0034743, SHP-0034735 |
+| 4 | Sao Mai Food Company Limited (ENT-02349) | VN | supplier | ✅ all | 0.659 | Exported HS 100630 to United Arab Emirates 8 times in the last 12 months. Lists “1121 golden sella basmati rice \| Vietnam Origin” at US$0.39–0.50/KG. Shipped 4,074 MT of it in the last 12 months. On the platform: answered 5 earlier RFQs, accepted 2 of 2 chat requests. | SHP-0013172, SHP-0013197, SHP-0013187 |
+| 5 | Crescent Seafoods (Pvt.) Ltd. (ENT-00506) | PK | manufacturer | ✅ all | 0.628 | Exported HS 100630 to United Arab Emirates 8 times in the last 12 months, 1 of them to Jebel Ali. Lists “High Quality Long grain parboiled rice for Export” at US$0.41–0.51/KG. Shipped 5,458 MT of it in the last 12 months. On the platform: accepted 0 of 2 chat requests. | SHP-0009937, SHP-0009926, SHP-0009928 |
+| 6 | Aravali Food Products Impex (ENT-03230) | IN | manufacturer | ✅ all | 0.581 | Exported HS 100630 to United Arab Emirates 3 times in the last 12 months, 1 of them to Jebel Ali. Lists “IR64 parboiled rice 5% broken - Bulk Supply” at US$0.38–0.43/KG. 100% of its shipments are of India origin (preferred). Shipped 3,162 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. | SHP-0024201, SHP-0024187, SHP-0024189 |
+| 7 | Nam Viet Seafood Company Limited (ENT-00321) | VN | manufacturer | ✅ all | 0.526 | Exported HS 100630 to United Arab Emirates 3 times in the last 12 months, 3 of them to Jebel Ali. Lists “Wholesale 1121 basmati rice (OEM available)” at US$0.37–0.50/KG. Shipped 6,929 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ. | SHP-0019795, SHP-0019791, SHP-0019790 |
+| 8 | Sialkot Star Commodities (Pvt.) Ltd. (ENT-01709) | PK | manufacturer | ✅ all | 0.482 | Exported HS 100630 to United Arab Emirates 3 times in the last 12 months, 2 of them to Jebel Ali. Lists “Export Quality Long grain white rice \| Pakistan Origin” at US$0.36–0.53/KG. Shipped 2,065 MT of it in the last 12 months. On the platform: accepted 2 of 2 chat requests. | SHP-0016505, SHP-0016500, SHP-0016495 |
 | 9 | Sri Umiya Commodities Overseas (ENT-01739) | IN | manufacturer | ✅ all | 0.460 | Exported HS 100630 to United Arab Emirates 1 time in the last 12 months. Lists “Export Quality 1121 basmati rice for Export” at US$0.40–0.45/KG. 100% of its shipments are of India origin (preferred). Shipped 2,551 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 1 chat request. | SHP-0018800 |
-| 10 | Zenith Foods Pvt Ltd (ENT-01464) | IN | manufacturer | ✅ all | 0.451 | Exported HS 100630 to United Arab Emirates 2 times in the last 12 months. Lists “Export Quality Non basmati rice \| India Origin” at US$0.38–0.48/KG. 100% of its shipments are of India origin (preferred). Shipped 638 MT of it in the last 12 months. | SHP-0013926, SHP-0013940, SHP-0013929 |
+| 10 | Zenith Foods Pvt Ltd (ENT-01464) | IN | manufacturer | ✅ all | 0.451 | Exported HS 100630 to United Arab Emirates 2 times in the last 12 months. Lists “Export Quality Non basmati rice \| India Origin” at US$0.38–0.48/KG. 100% of its shipments are of India origin (preferred). Shipped 638 MT of it in the last 12 months. | SHP-0013929, SHP-0013926, SHP-0013937 |
 
-_Run time: 58 ms_
+_Run time: 76 ms_
 
 ### RFQ-0027 (buyer CMP-02723, posted 2026-09-10)
 
@@ -391,17 +391,17 @@ Hello, our company imports halal frozen boneless beef into Malaysia. We need 420
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
 | 1 | Omkar Food Products LLP (ENT-00818) | IN | manufacturer | ✅ all | 0.544 | Exported HS 020230 to Malaysia 3 times in the last 12 months, 3 of them to Pasir Gudang. Lists “Best Price Frozen buffalo meat topside \| India Origin” at US$3.99–5.00/KG. 100% of its shipments are of India origin (preferred). Shipped 416 MT of it in the last 12 months. | SHP-0004457, SHP-0004461, SHP-0004453 |
-| 2 | Boa Vista Açúcar Ltda. (ENT-01387) | BR | supplier | ✅ all | 0.518 | Exported HS 020230 to Malaysia 2 times in the last 12 months. Lists “Wholesale Halal frozen boneless beef - Bulk Supply” at US$3.75–4.75/KG. 100% of its shipments are of Brazil origin (preferred). Shipped 940 MT of it in the last 12 months. | SHP-0004868, SHP-0004863, SHP-0004871 |
-| 3 | Costa Agropecuária Ltda. (ENT-00835) | BR | manufacturer | ✅ all | 0.515 | Exported HS 020230 to Malaysia 2 times in the last 12 months. Lists “High Quality Halal frozen boneless beef \| Brazil Origin” at US$3.88–5.35/KG. 100% of its shipments are of Brazil origin (preferred). Shipped 570 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ. | SHP-0011014, SHP-0011015, SHP-0011017 |
+| 2 | Boa Vista Açúcar Ltda. (ENT-01387) | BR | supplier | ✅ all | 0.518 | Exported HS 020230 to Malaysia 2 times in the last 12 months. Lists “Wholesale Halal frozen boneless beef - Bulk Supply” at US$3.75–4.75/KG. 100% of its shipments are of Brazil origin (preferred). Shipped 940 MT of it in the last 12 months. | SHP-0004871, SHP-0004863, SHP-0004868 |
+| 3 | Costa Agropecuária Ltda. (ENT-00835) | BR | manufacturer | ✅ all | 0.515 | Exported HS 020230 to Malaysia 2 times in the last 12 months. Lists “High Quality Halal frozen boneless beef \| Brazil Origin” at US$3.88–5.35/KG. 100% of its shipments are of Brazil origin (preferred). Shipped 570 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ. | SHP-0011015, SHP-0011014, SHP-0011017 |
 | 4 | Radiant Commodities Pvt Ltd (ENT-04075) | IN | manufacturer | ✅ all | 0.474 | Exported HS 020230 to Malaysia 2 times in the last 12 months. Lists “Frozen buffalo meat topside” at US$4.01–4.53/KG. 100% of its shipments are of India origin (preferred). Shipped 209 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 5 of 6 chat requests. | SHP-0021886, SHP-0021890, SHP-0021887 |
 | 5 | Almeida Açúcar Ltda. (ENT-02230) | BR | manufacturer | ✅ all | 0.431 | Exported HS 020230 to Malaysia 1 time in the last 12 months. Lists “High Quality Frozen boneless beef cuts \| Brazil Origin” at US$4.02–5.87/KG. 100% of its shipments are of Brazil origin (preferred). Shipped 367 MT of it in the last 12 months. On the platform: accepted 4 of 5 chat requests. | SHP-0003894 |
 | 6 | Konkan Seafoods Pvt Ltd (ENT-02525) | IN | supplier | ✅ all | 0.411 | Exported HS 020230 13 times in the last 12 months (not yet to Malaysia). Lists “Halal frozen boneless beef” at US$3.99–5.98/KG. 100% of its shipments are of India origin (preferred). Shipped 1,476 MT of it in the last 12 months. On the platform: answered 3 earlier RFQs, accepted 2 of 2 chat requests. |  |
 | 7 | Ferreira Açúcar Ltda. (ENT-01874) | BR | manufacturer | ✅ all | 0.394 | Exported HS 020230 11 times in the last 12 months (not yet to Malaysia). Lists “Export Quality Frozen boneless beef cuts” at US$4.12–5.72/KG. 100% of its shipments are of Brazil origin (preferred). Shipped 1,531 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 2 of 2 chat requests. |  |
-| 8 | Bluewater International Trading LLC (ENT-01175) | US | trader | ✅ all | 0.394 | Exported HS 020230 to Malaysia 1 time in the last 12 months. Lists “Best Price Frozen buffalo meat topside \| United States Origin” at US$4.01–5.34/KG. Shipped 910 MT of it in the last 12 months. On the platform: accepted 2 of 4 chat requests. | SHP-0031660, SHP-0031650, SHP-0031654 |
+| 8 | Bluewater International Trading LLC (ENT-01175) | US | trader | ✅ all | 0.394 | Exported HS 020230 to Malaysia 1 time in the last 12 months. Lists “Best Price Frozen buffalo meat topside \| United States Origin” at US$4.01–5.34/KG. Shipped 910 MT of it in the last 12 months. On the platform: accepted 2 of 4 chat requests. | SHP-0031654, SHP-0031660, SHP-0031650 |
 | 9 | Al Safa International LLC (ENT-03433) | AE | trader | ✅ all | 0.392 | Exported HS 020230 to Malaysia 1 time in the last 12 months, 1 of them to Pasir Gudang. Lists “Premium Frozen boneless buffalo meat for Export” at US$4.06–4.63/KG. 100% of its shipments are of India origin (preferred). Shipped 277 MT of it in the last 12 months. Already supplied this buyer (1 shipment). On the platform: accepted 1 of 1 chat request. | SHP-0036246 |
 | 10 | Ferreira Alimentos Ltda. (ENT-01907) | BR | manufacturer | ✅ all | 0.388 | Exported HS 020230 10 times in the last 12 months (not yet to Malaysia). Lists “Wholesale Frozen buffalo meat topside” at US$4.12–6.15/KG. 100% of its shipments are of Brazil origin (preferred). Shipped 1,044 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 2 of 2 chat requests. |  |
 
-_Run time: 18 ms_
+_Run time: 16 ms_
 
 ### RFQ-0052 (buyer CMP-01501, posted 2026-09-02)
 
@@ -428,9 +428,9 @@ Shipment: Need by October 2026.
 
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
-| 1 | Bach Dang Cement Company Limited (ENT-02345) | VN | manufacturer | ✅ all | 0.819 | Exported HS 252329 to Bangladesh 10 times in the last 12 months, 5 of them to Chittagong. Lists “Export Quality Grey portland cement” at US$0.04–0.05/KG. Holds ISO 14001. Shipped 156,112 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs. | SHP-0024579, SHP-0024584, SHP-0024583 |
-| 2 | Arslan Çimento San. ve Tic. A.Ş. (ENT-03091) | TR | supplier | ✅ all | 0.780 | Exported HS 252329 to Bangladesh 6 times in the last 12 months, 6 of them to Chittagong. Lists “Wholesale OPC 42.5 cement for Export” at US$0.04–0.05/KG. 100% of its shipments are of Turkey origin (preferred). Holds ISO 14001. Shipped 98,833 MT of it in the last 12 months. | SHP-0026148, SHP-0026159, SHP-0026150 |
-| 3 | Demir Çimento San. ve Tic. Ltd. Şti. (ENT-03163) | TR | manufacturer | ✅ all | 0.592 | Exported HS 252329 to Bangladesh 2 times in the last 12 months, 1 of them to Chittagong. Lists “Wholesale Ordinary portland cement OPC 53 - Bulk Supply” at US$0.04–0.05/KG. 100% of its shipments are of Turkey origin (preferred). Holds ISO 14001. Shipped 23,560 MT of it in the last 12 months. On the platform: accepted 3 of 4 chat requests. | SHP-0008072, SHP-0008071, SHP-0008070 |
+| 1 | Bach Dang Cement Company Limited (ENT-02345) | VN | manufacturer | ✅ all | 0.819 | Exported HS 252329 to Bangladesh 10 times in the last 12 months, 5 of them to Chittagong. Lists “Export Quality Grey portland cement” at US$0.04–0.05/KG. Holds ISO 14001. Shipped 156,112 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs. | SHP-0050153, SHP-0024581, SHP-0024603 |
+| 2 | Arslan Çimento San. ve Tic. A.Ş. (ENT-03091) | TR | supplier | ✅ all | 0.780 | Exported HS 252329 to Bangladesh 6 times in the last 12 months, 6 of them to Chittagong. Lists “Wholesale OPC 42.5 cement for Export” at US$0.04–0.05/KG. 100% of its shipments are of Turkey origin (preferred). Holds ISO 14001. Shipped 98,833 MT of it in the last 12 months. | SHP-0026148, SHP-0026149, SHP-0026150 |
+| 3 | Demir Çimento San. ve Tic. Ltd. Şti. (ENT-03163) | TR | manufacturer | ✅ all | 0.592 | Exported HS 252329 to Bangladesh 2 times in the last 12 months, 1 of them to Chittagong. Lists “Wholesale Ordinary portland cement OPC 53 - Bulk Supply” at US$0.04–0.05/KG. 100% of its shipments are of Turkey origin (preferred). Holds ISO 14001. Shipped 23,560 MT of it in the last 12 months. On the platform: accepted 3 of 4 chat requests. | SHP-0008070, SHP-0008071, SHP-0008072 |
 | 4 | Kılıç Seramik San. ve Tic. Ltd. Şti. (ENT-04467) | TR | manufacturer | ✅ all | 0.590 | Exported HS 252329 to Bangladesh 2 times in the last 12 months. Lists “High Quality OPC 42.5 cement for Export” at US$0.04–0.05/KG. 100% of its shipments are of Turkey origin (preferred). Holds ISO 14001. Shipped 23,447 MT of it in the last 12 months. On the platform: accepted 4 of 6 chat requests. | SHP-0005942, SHP-0005941 |
 | 5 | Delta Ceramics S.A.E. (ENT-04968) | EG | manufacturer | ✅ all | 0.485 | Exported HS 252329 7 times in the last 12 months (not yet to Bangladesh). Lists “High Quality Ordinary portland cement OPC 53 \| Egypt Origin” at US$0.04–0.05/KG. 100% of its shipments are of Egypt origin (preferred). Holds ISO 14001. Shipped 87,502 MT of it in the last 12 months. On the platform: accepted 2 of 2 chat requests. |  |
 | 6 | Çelik Seramik San. ve Tic. Ltd. Şti. (ENT-02588) | TR | manufacturer | ✅ all | 0.424 | Exported HS 252329 3 times in the last 12 months (not yet to Bangladesh). Lists “Grey portland cement” at US$0.04–0.05/KG. 100% of its shipments are of Turkey origin (preferred). Holds ISO 14001. Shipped 39,273 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ. |  |
@@ -439,7 +439,7 @@ Shipment: Need by October 2026.
 | 9 | Thanh Cong Cement Company Limited (ENT-02137) | VN | supplier | ✅ all | 0.318 | Exported HS 252329 1 time in the last 12 months (not yet to Bangladesh). Lists “Premium Portland cement in 50kg bags \| Vietnam Origin” at US$0.04–0.05/KG. Holds ISO 14001. Shipped 26,005 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 2 of 2 chat requests. |  |
 | 10 | Sao Mai Cement Company Limited (ENT-03499) | VN | manufacturer | ✅ all | 0.287 | Exported HS 252329 1 time in the last 12 months (not yet to Bangladesh). Lists “High Quality Ordinary portland cement OPC 53” at US$0.04–0.06/KG. Holds ISO 14001. Shipped 15,412 MT of it in the last 12 months. |  |
 
-_Run time: 18 ms_
+_Run time: 21 ms_
 
 ### RFQ-0257 (buyer CMP-00528, posted 2026-01-07)
 
@@ -460,9 +460,9 @@ dear supplier, kindly provide price for passenger car tyres qty 4530 pcs deliver
 
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
-| 1 | PT Mitra Usaha Ban (ENT-04646) | ID | supplier | ✅ all | 0.700 | Exported HS 401110 to South Africa 5 times in the last 12 months, 4 of them to Durban. Lists “Radial car tyres 205/55R16” at US$25.65–28.67/PCS. Holds IATF 16949. Shipped 21,140 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. | SHP-0007983, SHP-0007971, SHP-0007957 |
-| 2 | Al Rawda International Trading LLC (ENT-04391) | AE | trader | ✅ all | 0.546 | Exported HS 401110 to South Africa 2 times in the last 12 months, 2 of them to Durban. Lists “Radial car tyres 205/55R16 (OEM available)” at US$22.61–32.62/PCS. Holds IATF 16949. Shipped 14,829 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. | SHP-0033767, SHP-0033771, SHP-0033764 |
-| 3 | Yiwu Henghai Tyre Co., Ltd. (ENT-02698) | CN | supplier | ✅ all | 0.510 | Exported HS 401110 to South Africa 2 times in the last 12 months, 2 of them to Durban. Lists “PCR tyres - Bulk Supply” at US$23.98–27.79/PCS. Holds IATF 16949. Shipped 4,280 PCS of it in the last 12 months. | SHP-0020391, SHP-0020390 |
+| 1 | PT Mitra Usaha Ban (ENT-04646) | ID | supplier | ✅ all | 0.700 | Exported HS 401110 to South Africa 5 times in the last 12 months, 4 of them to Durban. Lists “Radial car tyres 205/55R16” at US$25.65–28.67/PCS. Holds IATF 16949. Shipped 21,140 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. | SHP-0007959, SHP-0007982, SHP-0007957 |
+| 2 | Al Rawda International Trading LLC (ENT-04391) | AE | trader | ✅ all | 0.546 | Exported HS 401110 to South Africa 2 times in the last 12 months, 2 of them to Durban. Lists “Radial car tyres 205/55R16 (OEM available)” at US$22.61–32.62/PCS. Holds IATF 16949. Shipped 14,829 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. | SHP-0033770, SHP-0033764, SHP-0033767 |
+| 3 | Yiwu Henghai Tyre Co., Ltd. (ENT-02698) | CN | supplier | ✅ all | 0.510 | Exported HS 401110 to South Africa 2 times in the last 12 months, 2 of them to Durban. Lists “PCR tyres - Bulk Supply” at US$23.98–27.79/PCS. Holds IATF 16949. Shipped 4,280 PCS of it in the last 12 months. | SHP-0020390, SHP-0020391 |
 | 4 | Sri Balaji Auto Components Enterprises Pvt Ltd (ENT-01822) | IN | manufacturer | ✅ all | 0.434 | Exported HS 401110 14 times in the last 12 months (not yet to South Africa). Lists “Best Price Passenger car tyres (OEM available)” at US$23.10–32.10/PCS. Holds IATF 16949. Shipped 36,265 PCS of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 0 of 3 chat requests. |  |
 | 5 | Sigiriya Commodities Trading (Pvt) Ltd (ENT-03386) | LK | trader | ✅ all | 0.398 | Exported HS 401110 7 times in the last 12 months (not yet to South Africa). Lists “Premium Passenger car tyres - Bulk Supply” at US$22.66–26.12/PCS. Holds IATF 16949. Shipped 11,234 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 2 of 4 chat requests. |  |
 | 6 | PT Sumber Rejeki Ban (ENT-04262) | ID | manufacturer | ✅ all | 0.355 | Exported HS 401110 4 times in the last 12 months (not yet to South Africa). Lists “New car tires” at US$24.60–27.46/PCS. Holds IATF 16949. Shipped 6,679 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ. |  |
@@ -471,7 +471,7 @@ dear supplier, kindly provide price for passenger car tyres qty 4530 pcs deliver
 | 9 | Jai Balaji Auto Parts Impex Pvt Ltd (ENT-03337) | IN | supplier | ✅ all | 0.340 | Exported HS 401110 3 times in the last 12 months (not yet to South Africa). Lists “Radial car tyres 205/55R16 (OEM available)” at US$23.42–27.09/PCS. Holds IATF 16949. Shipped 7,060 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 1 chat request. |  |
 | 10 | Al Noor Commodities Trading LLC (ENT-04024) | AE | trader | ✅ all | 0.340 | Exported HS 401110 3 times in the last 12 months (not yet to South Africa). Lists “Best Price PCR tyres - Bulk Supply” at US$25.41–29.11/PCS. Holds IATF 16949. Shipped 7,624 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. |  |
 
-_Run time: 20 ms_
+_Run time: 18 ms_
 
 ### RFQ-0399 (buyer CMP-04466, posted 2026-04-17)
 
@@ -492,18 +492,18 @@ Urgent!! disc brake rotors required, 47,690 kgs, CIF El Dekheila.
 
 | # | seller | country | type | requirements | score | why (from the graph) | receipts |
 |---|---|---|---|---|---|---|---|
-| 1 | Tianjin Yishun Auto Parts Co., Ltd. (ENT-00349) | CN | manufacturer | ✅ all | 0.763 | Exported HS 870830 to Egypt 15 times in the last 12 months, 3 of them to El Dekheila. Lists “Brake calipers \| China Origin” at US$2.83–3.84/KG. Shipped 314 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 3 chat requests. | SHP-0006730, SHP-0006774, SHP-0006788 |
+| 1 | Tianjin Yishun Auto Parts Co., Ltd. (ENT-00349) | CN | manufacturer | ✅ all | 0.763 | Exported HS 870830 to Egypt 15 times in the last 12 months, 3 of them to El Dekheila. Lists “Brake calipers \| China Origin” at US$2.83–3.84/KG. Shipped 314 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 3 chat requests. | SHP-0006778, SHP-0006724, SHP-0006725 |
 | 2 | Guangzhou Bosheng Brake System Co., Ltd. (ENT-03203) | CN | supplier | ✅ all | 0.407 | Exported HS 870830 to Egypt 1 time in the last 12 months. Lists “Wholesale Brake pads - Bulk Supply” at US$3.06–3.48/KG. Shipped 124 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 5 chat requests. | SHP-0026190 |
 | 3 | Deccan Auto Components International (ENT-04975) | IN | supplier | ✅ all | 0.359 | Exported HS 870830 to Egypt 2 times in the last 12 months. Lists “Export Quality Brake shoes - Bulk Supply” at US$3.13–4.62/KG. Shipped 26 MT of it in the last 12 months. On the platform: accepted 2 of 4 chat requests. | SHP-0010636, SHP-0010643 |
 | 4 | Koch Fahrzeugtechnik GmbH & Co. KG (ENT-03785) | DE | supplier | ✅ all | 0.348 | Exported HS 870830 22 times in the last 12 months (not yet to Egypt). Lists “Wholesale Brake pads \| Germany Origin” at US$2.86–3.55/KG. Shipped 234 MT of it in the last 12 months. On the platform: accepted 1 of 1 chat request. |  |
 | 5 | Cahaya Trading Sdn Bhd (ENT-00040) | MY | trader | ✅ all | 0.348 | Exported HS 870830 21 times in the last 12 months (not yet to Egypt). Lists “Best Price Brake calipers” at US$2.85–3.89/KG. Shipped 243 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 3 of 5 chat requests. |  |
 | 6 | Öztürk Otomotiv San. ve Tic. Ltd. Şti. (ENT-00170) | TR | supplier | ✅ all | 0.330 | Exported HS 870830 14 times in the last 12 months (not yet to Egypt). Lists “Premium Disc brake rotors (OEM available)” at US$3.09–4.30/KG. Shipped 153 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 2 of 2 chat requests. |  |
 | 7 | Demir Otomotiv San. ve Tic. Ltd. Şti. (ENT-03981) | TR | manufacturer | ✅ all | 0.315 | Exported HS 870830 11 times in the last 12 months (not yet to Egypt). Lists “High Quality Brake pads for Export” at US$2.90–3.43/KG. Shipped 137 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 2 of 2 chat requests. |  |
-| 8 | Al Noor Commodities Trading LLC (ENT-04024) | AE | trader | ✅ all | 0.315 | Exported HS 870830 to Egypt 1 time in the last 12 months. Lists “Brake calipers” at US$3.00–3.71/KG. Shipped 32 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. | SHP-0033709, SHP-0033700 |
+| 8 | Al Noor Commodities Trading LLC (ENT-04024) | AE | trader | ✅ all | 0.315 | Exported HS 870830 to Egypt 1 time in the last 12 months. Lists “Brake calipers” at US$3.00–3.71/KG. Shipped 32 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. | SHP-0033700, SHP-0033709 |
 | 9 | Tianjin Tianfeng Auto Parts Co., Ltd. (ENT-03539) | CN | manufacturer | ✅ all | 0.310 | Exported HS 870830 to Egypt 1 time in the last 12 months. Lists “Wholesale Brake pads” at US$2.97–3.87/KG. Shipped 35 MT of it in the last 12 months. On the platform: accepted 0 of 1 chat request. | SHP-0005713, SHP-0005714 |
 | 10 | Granite Auto Spares LLC (ENT-02361) | US | trader | ✅ all | 0.290 | Exported HS 870830 7 times in the last 12 months (not yet to Egypt). Lists “Wholesale Brake calipers - Bulk Supply” at US$3.00–3.50/KG. Shipped 91 MT of it in the last 12 months. On the platform: answered 3 earlier RFQs, accepted 1 of 1 chat request. |  |
 
-_Run time: 31 ms_
+_Run time: 18 ms_
 
 ## Supplier scorecards
 
@@ -517,8 +517,8 @@ Exports: 25 shipments, US$29,616,246 · Imports: 0 shipments, US$0 · Listings: 
 
 | flag | level | finding | evidence |
 |---|---|---|---|
-| Customer concentration | HIGH | 98% of export value (US$28,964,633 of US$29,616,246) went to one buyer, Al Dossary Wholesale Est.. Above the 60 % limit. | SHP-0000418, SHP-0000434, SHP-0000430 |
-| Trading vs manufacturing | OK | Manufacturer: its shipments are goods of its own country. Declared: Manufacturer and Exporter. 0% of its export shipments carry goods produced outside China. | SHP-0000418, SHP-0000434 |
+| Customer concentration | HIGH | 98% of export value (US$28,964,633 of US$29,616,246) went to one buyer, Al Dossary Wholesale Est.. Above the 60 % limit. | SHP-0000434, SHP-0000418, SHP-0000413 |
+| Trading vs manufacturing | OK | Manufacturer: its shipments are goods of its own country. Declared: Manufacturer and Exporter. 0% of its export shipments carry goods produced outside China. | SHP-0000412, SHP-0000434 |
 
 **Buyers**
 
@@ -552,7 +552,7 @@ Exports: 25 shipments, US$29,616,246 · Imports: 0 shipments, US$0 · Listings: 
 | 2026Q2 | 3 | 4,453,583 |
 | 2026Q3 | 4 | 3,558,220 |
 
-_Run time: 91 ms_
+_Run time: 195 ms_
 
 ### CMP-00260 → MAA KHODIYAR DIAMONDS INDUSTRIES (P) LTD (ENT-00260)
 
@@ -602,7 +602,7 @@ Exports: 11 shipments, US$24,613,774 · Imports: 0 shipments, US$0 · Listings: 
 | 2026Q2 | 1 | 3,218,651 |
 | 2026Q3 | 1 | 2,039,884 |
 
-_Run time: 69 ms_
+_Run time: 33 ms_
 
 ### CMP-04471 → Langkawi Trading Sdn Bhd (ENT-04471)
 
@@ -650,4 +650,4 @@ Exports: 8 shipments, US$6,813,286 · Imports: 5 shipments, US$1,169,655 · List
 | 2026Q1 | 1 | 297,892 |
 | 2026Q3 | 2 | 779,858 |
 
-_Run time: 77 ms_
+_Run time: 36 ms_

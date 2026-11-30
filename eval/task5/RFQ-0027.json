@@ -89,12 +89,12 @@
      "on_platform": true,
      "certifications": [
       "Kosher",
-      "BRCGS",
-      "Halal"
+      "Halal",
+      "BRCGS"
      ],
      "company_ids": [
-      "CMP-01036",
-      "CMP-00818"
+      "CMP-00818",
+      "CMP-01036"
      ],
      "n_all": 8,
      "n_12m": 5,
@@ -164,9 +164,9 @@
      "qty_12m": 940085.0,
      "last_shipment": "2026-07-08",
      "lane_shipments": [
-      "SHP-0004868",
+      "SHP-0004871",
       "SHP-0004863",
-      "SHP-0004871"
+      "SHP-0004868"
      ],
      "listings": [
       {
@@ -209,9 +209,9 @@
      "type": "MANUFACTURER",
      "on_platform": true,
      "certifications": [
-      "HACCP",
+      "Kosher",
       "Halal",
-      "Kosher"
+      "HACCP"
      ],
      "company_ids": [
       "CMP-00835"
@@ -229,8 +229,8 @@
      "qty_12m": 570120.0,
      "last_shipment": "2026-06-29",
      "lane_shipments": [
-      "SHP-0011014",
       "SHP-0011015",
+      "SHP-0011014",
       "SHP-0011017"
      ],
      "listings": [
@@ -266,8 +266,8 @@
      "type": "MANUFACTURER",
      "on_platform": true,
      "certifications": [
-      "USDA Organic",
-      "ISO 22000"
+      "ISO 22000",
+      "USDA Organic"
      ],
      "company_ids": [
       "CMP-04075"
@@ -326,8 +326,8 @@
      ],
      "company_ids": [
       "CMP-02230",
-      "CMP-03690",
-      "CMP-04402"
+      "CMP-04402",
+      "CMP-03690"
      ],
      "n_all": 9,
      "n_12m": 4,
@@ -439,9 +439,9 @@
       "USDA Organic"
      ],
      "company_ids": [
+      "CMP-01874",
       "CMP-01905",
-      "CMP-04401",
-      "CMP-01874"
+      "CMP-04401"
      ],
      "n_all": 40,
      "n_12m": 11,
@@ -509,15 +509,15 @@
      "n_excluded": 0,
      "origins": [
       "US",
-      "SA",
-      "AE"
+      "AE",
+      "SA"
      ],
      "qty_12m": 910458.0,
      "last_shipment": "2026-09-24",
      "lane_shipments": [
+      "SHP-0031654",
       "SHP-0031660",
-      "SHP-0031650",
-      "SHP-0031654"
+      "SHP-0031650"
      ],
      "listings": [
       {
@@ -613,13 +613,13 @@
      "type": "MANUFACTURER",
      "on_platform": true,
      "certifications": [
-      "ISO 22000",
-      "FSSC 22000"
+      "FSSC 22000",
+      "ISO 22000"
      ],
      "company_ids": [
       "CMP-03228",
-      "CMP-03866",
-      "CMP-01907"
+      "CMP-01907",
+      "CMP-03866"
      ],
      "n_all": 20,
      "n_12m": 10,
@@ -665,5 +665,5 @@
   }
  ],
  "buyer_entity": "ENT-02723",
- "ms": 18
+ "ms": 16
 }

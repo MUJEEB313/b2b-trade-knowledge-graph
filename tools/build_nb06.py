@@ -423,7 +423,7 @@ def by_weights(weights):
 rng = np.random.default_rng(0)
 HAND_WEIGHTS = {"product": 0.35, "lane": 0.20, "origin": 0.10, "certification": 0.15, "capacity": 0.05, "responsiveness": 0.15}
 comparison = pd.DataFrame({
-    "random order": evaluate(cases, lambda c: rng.permutation(len(c["ids"]))),
+    "random order": evaluate(cases, lambda c: np.argsort(c["ids"])[rng.permutation(len(c["ids"]))]),
     "popularity (most shipments of the HS code)": evaluate(cases, lambda c: np.lexsort((np.array(c["ids"]), -c["n_all"]))),
     "our ranking, hand-set weights": evaluate(cases, by_weights(HAND_WEIGHTS)),
     "our ranking, tuned weights (kg/matcher.py)": evaluate(cases, by_weights(matcher.WEIGHTS)),

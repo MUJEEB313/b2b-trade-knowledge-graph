@@ -74,8 +74,8 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
-     "FSSC 22000",
-     "USDA Organic"
+     "USDA Organic",
+     "FSSC 22000"
     ],
     "company_ids": [
      "CMP-04642"
@@ -118,12 +118,12 @@
      "responsiveness": 0.75
     },
     "spec_shipments": [
-     "SHP-0001658",
      "SHP-0001618",
+     "SHP-0001658",
      "SHP-0001656",
-     "SHP-0001646",
      "SHP-0001627",
      "SHP-0001633",
+     "SHP-0001646",
      "SHP-0001629",
      "SHP-0001645",
      "SHP-0001624",
@@ -146,8 +146,8 @@
      }
     ],
     "receipts": [
-     "SHP-0001658",
      "SHP-0001618",
+     "SHP-0001658",
      "SHP-0001656",
      "PRD-000188"
     ]
@@ -236,8 +236,8 @@
     "type": "TRADER",
     "on_platform": true,
     "certifications": [
-     "USDA Organic",
-     "Halal"
+     "Halal",
+     "USDA Organic"
     ],
     "company_ids": [
      "CMP-01891",
@@ -318,8 +318,8 @@
     "type": "TRADER",
     "on_platform": true,
     "certifications": [
-     "Kosher",
-     "Halal"
+     "Halal",
+     "Kosher"
     ],
     "company_ids": [
      "CMP-03320"
@@ -363,8 +363,8 @@
      "responsiveness": 0.0
     },
     "spec_shipments": [
-     "SHP-0033072",
      "SHP-0033066",
+     "SHP-0033072",
      "SHP-0033063",
      "SHP-0033081",
      "SHP-0033061",
@@ -391,8 +391,8 @@
      }
     ],
     "receipts": [
-     "SHP-0033072",
      "SHP-0033066",
+     "SHP-0033072",
      "SHP-0033063",
      "PRD-004762"
     ]
@@ -469,8 +469,8 @@
      "responsiveness": 0.658
     },
     "spec_shipments": [
-     "SHP-0019075",
      "SHP-0019079",
+     "SHP-0019075",
      "SHP-0019074",
      "SHP-0019089",
      "SHP-0019091"
@@ -500,8 +500,8 @@
      }
     ],
     "receipts": [
-     "SHP-0019075",
      "SHP-0019079",
+     "SHP-0019075",
      "SHP-0019074",
      "PRD-002629",
      "PRD-002628"
@@ -558,8 +558,8 @@
      "responsiveness": 0.908
     },
     "spec_shipments": [
-     "SHP-0013172",
-     "SHP-0013168"
+     "SHP-0013168",
+     "SHP-0013172"
     ],
     "spec_listings": [
      "PRD-001895"
@@ -580,8 +580,8 @@
      }
     ],
     "receipts": [
-     "SHP-0013172",
      "SHP-0013168",
+     "SHP-0013172",
      "PRD-001895"
     ]
    },
@@ -592,13 +592,13 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
-     "HACCP",
-     "BRCGS"
+     "BRCGS",
+     "HACCP"
     ],
     "company_ids": [
-     "CMP-00321",
+     "CMP-03024",
      "CMP-01273",
-     "CMP-03024"
+     "CMP-00321"
     ],
     "n_all": 26,
     "n_12m": 13,
@@ -646,8 +646,8 @@
      "responsiveness": 0.158
     },
     "spec_shipments": [
-     "SHP-0019802",
      "SHP-0019805",
+     "SHP-0019802",
      "SHP-0019794"
     ],
     "spec_listings": [
@@ -677,8 +677,8 @@
      }
     ],
     "receipts": [
-     "SHP-0019802",
      "SHP-0019805",
+     "SHP-0019802",
      "SHP-0019794",
      "PRD-002735",
      "PRD-002733"
@@ -783,8 +783,8 @@
     "type": "SUPPLIER",
     "on_platform": true,
     "certifications": [
-     "ISO 22000",
-     "FSSC 22000"
+     "FSSC 22000",
+     "ISO 22000"
     ],
     "company_ids": [
      "CMP-00998"
@@ -879,8 +879,8 @@
     "on_platform": true,
     "certifications": [
      "Kosher",
-     "HACCP",
-     "FDA Registered"
+     "FDA Registered",
+     "HACCP"
     ],
     "company_ids": [
      "CMP-02968"
@@ -893,9 +893,9 @@
     "n_preferred": 0,
     "n_excluded": 0,
     "origins": [
+     "AE",
      "IN",
-     "PK",
-     "AE"
+     "PK"
     ],
     "qty_12m": 0,
     "last_shipment": "2026-07-23",
@@ -2357,5 +2357,5 @@
   ],
   "shipments_used": 213
  },
- "ms": 313
+ "ms": 252
 }

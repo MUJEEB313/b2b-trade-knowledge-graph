@@ -58,6 +58,19 @@
    "buyer_country": "AE"
   },
   {
+   "shipment_id": "SHP-0000020",
+   "date": "2025-05-04",
+   "value_usd": 312795.34,
+   "origin": "IN",
+   "destination": "AE",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "ENT-00739",
+   "buyer": "Gulf Star Trading FZE",
+   "buyer_on_platform": true,
+   "buyer_country": "AE"
+  },
+  {
    "shipment_id": "SHP-0000018",
    "date": "2026-07-05",
    "value_usd": 2039884.43,
@@ -71,17 +84,17 @@
    "buyer_country": "AE"
   },
   {
-   "shipment_id": "SHP-0000020",
-   "date": "2025-05-04",
-   "value_usd": 312795.34,
+   "shipment_id": "SHP-0000021",
+   "date": "2025-02-07",
+   "value_usd": 821010.42,
    "origin": "IN",
-   "destination": "AE",
+   "destination": "IT",
    "hs6": "710239",
    "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
-   "buyer_id": "ENT-00739",
-   "buyer": "Gulf Star Trading FZE",
-   "buyer_on_platform": true,
-   "buyer_country": "AE"
+   "buyer_id": "EXT-7797b456b4",
+   "buyer": "ROSSI GIOIELLI DISTRIBUZIONE SRL",
+   "buyer_on_platform": false,
+   "buyer_country": "IT"
   },
   {
    "shipment_id": "SHP-0000013",
@@ -108,19 +121,6 @@
    "buyer": "Gulf Star Trading FZE",
    "buyer_on_platform": true,
    "buyer_country": "AE"
-  },
-  {
-   "shipment_id": "SHP-0000021",
-   "date": "2025-02-07",
-   "value_usd": 821010.42,
-   "origin": "IN",
-   "destination": "IT",
-   "hs6": "710239",
-   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
-   "buyer_id": "EXT-7797b456b4",
-   "buyer": "ROSSI GIOIELLI DISTRIBUZIONE SRL",
-   "buyer_on_platform": false,
-   "buyer_country": "IT"
   },
   {
    "shipment_id": "SHP-0000016",

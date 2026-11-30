@@ -87,9 +87,9 @@
      "type": "SUPPLIER",
      "on_platform": true,
      "certifications": [
-      "ISO 9001",
       "ECE R90",
-      "IATF 16949"
+      "IATF 16949",
+      "ISO 9001"
      ],
      "company_ids": [
       "CMP-04646"
@@ -107,8 +107,8 @@
      "qty_12m": 21140.0,
      "last_shipment": "2026-09-26",
      "lane_shipments": [
-      "SHP-0007983",
-      "SHP-0007971",
+      "SHP-0007959",
+      "SHP-0007982",
       "SHP-0007957"
      ],
      "listings": [
@@ -145,8 +145,8 @@
      "on_platform": true,
      "certifications": [
       "IATF 16949",
-      "DOT",
-      "ECE R90"
+      "ECE R90",
+      "DOT"
      ],
      "company_ids": [
       "CMP-04391"
@@ -159,15 +159,15 @@
      "n_preferred": 0,
      "n_excluded": 0,
      "origins": [
-      "CN",
-      "IN"
+      "IN",
+      "CN"
      ],
      "qty_12m": 14829.0,
      "last_shipment": "2026-07-05",
      "lane_shipments": [
-      "SHP-0033767",
-      "SHP-0033771",
-      "SHP-0033764"
+      "SHP-0033770",
+      "SHP-0033764",
+      "SHP-0033767"
      ],
      "listings": [
       {
@@ -203,8 +203,8 @@
      "on_platform": true,
      "certifications": [
       "ECE R90",
-      "IATF 16949",
-      "DOT"
+      "DOT",
+      "IATF 16949"
      ],
      "company_ids": [
       "CMP-02698"
@@ -222,8 +222,8 @@
      "qty_12m": 4280.0,
      "last_shipment": "2026-06-06",
      "lane_shipments": [
-      "SHP-0020391",
-      "SHP-0020390"
+      "SHP-0020390",
+      "SHP-0020391"
      ],
      "listings": [
       {
@@ -357,11 +357,11 @@
      "n_preferred": 0,
      "n_excluded": 0,
      "origins": [
-      "CN",
       "VN",
+      "SA",
       "IN",
-      "LK",
-      "SA"
+      "CN",
+      "LK"
      ],
      "qty_12m": 11234.0,
      "last_shipment": "2026-08-07",
@@ -423,8 +423,8 @@
      "type": "MANUFACTURER",
      "on_platform": true,
      "certifications": [
-      "DOT",
-      "IATF 16949"
+      "IATF 16949",
+      "DOT"
      ],
      "company_ids": [
       "CMP-04262"
@@ -475,8 +475,8 @@
      "type": "TRADER",
      "on_platform": true,
      "certifications": [
-      "ISO 9001",
-      "IATF 16949"
+      "IATF 16949",
+      "ISO 9001"
      ],
      "company_ids": [
       "CMP-04687",
@@ -599,9 +599,9 @@
      "type": "SUPPLIER",
      "on_platform": true,
      "certifications": [
+      "ECE R90",
       "IATF 16949",
-      "ISO 9001",
-      "ECE R90"
+      "ISO 9001"
      ],
      "company_ids": [
       "CMP-03337"
@@ -652,9 +652,9 @@
      "type": "TRADER",
      "on_platform": true,
      "certifications": [
+      "E-Mark",
       "IATF 16949",
-      "ISO 9001",
-      "E-Mark"
+      "ISO 9001"
      ],
      "company_ids": [
       "CMP-04024"
@@ -667,8 +667,8 @@
      "n_preferred": 0,
      "n_excluded": 0,
      "origins": [
-      "CN",
       "ZA",
+      "CN",
       "AE",
       "IN",
       "SA"
@@ -707,5 +707,5 @@
   }
  ],
  "buyer_entity": "ENT-00528",
- "ms": 20
+ "ms": 18
 }

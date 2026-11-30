@@ -91,8 +91,8 @@
      "ISO 9001"
     ],
     "company_ids": [
-     "CMP-02115",
-     "CMP-03381"
+     "CMP-03381",
+     "CMP-02115"
     ],
     "n_all": 38,
     "n_12m": 15,
@@ -107,9 +107,9 @@
     "qty_12m": 0,
     "last_shipment": "2026-09-10",
     "lane_shipments": [
-     "SHP-0003720",
+     "SHP-0003738",
      "SHP-0003729",
-     "SHP-0003702"
+     "SHP-0003713"
     ],
     "listings": [
      {
@@ -140,9 +140,9 @@
      "SHP-0003735",
      "SHP-0003745",
      "SHP-0003744",
+     "SHP-0003731",
      "SHP-0003740",
-     "SHP-0003747",
-     "SHP-0003731"
+     "SHP-0003747"
     ],
     "spec_listings": [],
     "requirements": {
@@ -162,9 +162,9 @@
      }
     ],
     "receipts": [
-     "SHP-0003720",
+     "SHP-0003738",
      "SHP-0003729",
-     "SHP-0003702",
+     "SHP-0003713",
      "SHP-0003723",
      "SHP-0003735",
      "SHP-0003745",
@@ -197,8 +197,8 @@
     "qty_12m": 0,
     "last_shipment": "2026-09-30",
     "lane_shipments": [
-     "SHP-0015257",
      "SHP-0015255",
+     "SHP-0015270",
      "SHP-0015243"
     ],
     "listings": [
@@ -251,8 +251,8 @@
      }
     ],
     "receipts": [
-     "SHP-0015257",
      "SHP-0015255",
+     "SHP-0015270",
      "SHP-0015243",
      "SHP-0015267",
      "SHP-0015251",
@@ -279,17 +279,17 @@
     "n_preferred": 0,
     "n_excluded": 0,
     "origins": [
-     "IT",
-     "TR",
      "CN",
+     "IT",
      "AE",
-     "US"
+     "US",
+     "TR"
     ],
     "qty_12m": 0,
     "last_shipment": "2026-08-02",
     "lane_shipments": [
-     "SHP-0030074",
-     "SHP-0030051",
+     "SHP-0030062",
+     "SHP-0030047",
      "SHP-0030058"
     ],
     "listings": [
@@ -341,12 +341,11 @@
      }
     ],
     "receipts": [
-     "SHP-0030074",
-     "SHP-0030051",
+     "SHP-0030062",
+     "SHP-0030047",
      "SHP-0030058",
      "SHP-0030053",
      "SHP-0030059",
-     "SHP-0030062",
      "PRD-004265"
     ]
    },
@@ -357,8 +356,8 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
-     "ISO 14001",
      "BIS",
+     "ISO 14001",
      "ISO 9001"
     ],
     "company_ids": [
@@ -377,8 +376,8 @@
     "qty_12m": 0,
     "last_shipment": "2026-06-27",
     "lane_shipments": [
-     "SHP-0024144",
      "SHP-0024152",
+     "SHP-0024142",
      "SHP-0024134"
     ],
     "listings": [
@@ -442,8 +441,8 @@
      }
     ],
     "receipts": [
-     "SHP-0024144",
      "SHP-0024152",
+     "SHP-0024142",
      "SHP-0024134",
      "SHP-0024153",
      "PRD-003375",
@@ -457,13 +456,13 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
+     "ISO 9001",
      "ISO 14001",
-     "BIS",
-     "ISO 9001"
+     "BIS"
     ],
     "company_ids": [
-     "CMP-00622",
-     "CMP-00394"
+     "CMP-00394",
+     "CMP-00622"
     ],
     "n_all": 15,
     "n_12m": 5,
@@ -478,8 +477,8 @@
     "qty_12m": 0,
     "last_shipment": "2026-04-30",
     "lane_shipments": [
-     "SHP-0021451",
      "SHP-0021450",
+     "SHP-0021451",
      "SHP-0021455"
     ],
     "listings": [
@@ -545,8 +544,8 @@
      }
     ],
     "receipts": [
-     "SHP-0021451",
      "SHP-0021450",
+     "SHP-0021451",
      "SHP-0021455",
      "SHP-0021442",
      "SHP-0021447",
@@ -664,8 +663,8 @@
     "qty_12m": 0,
     "last_shipment": "2026-08-01",
     "lane_shipments": [
-     "SHP-0009688",
      "SHP-0009689",
+     "SHP-0009688",
      "SHP-0009686"
     ],
     "listings": [],
@@ -696,8 +695,8 @@
     "explanation": "Exported HS 690721 to Saudi Arabia 3 times in the last 12 months. On the platform: accepted 1 of 2 chat requests. 2 shipments mention 600x600.",
     "products": [],
     "receipts": [
-     "SHP-0009688",
      "SHP-0009689",
+     "SHP-0009688",
      "SHP-0009686",
      "SHP-0009687"
     ]
@@ -729,9 +728,9 @@
     "qty_12m": 0,
     "last_shipment": "2026-05-29",
     "lane_shipments": [
-     "SHP-0028224",
      "SHP-0028220",
-     "SHP-0028217"
+     "SHP-0028223",
+     "SHP-0028224"
     ],
     "listings": [
      {
@@ -794,9 +793,9 @@
      }
     ],
     "receipts": [
-     "SHP-0028224",
      "SHP-0028220",
-     "SHP-0028217",
+     "SHP-0028223",
+     "SHP-0028224",
      "SHP-0028221",
      "PRD-003993",
      "PRD-003992"
@@ -826,8 +825,8 @@
     "last_shipment": "2026-09-17",
     "lane_shipments": [
      "SHP-0029243",
-     "SHP-0029237",
-     "SHP-0029235"
+     "SHP-0029247",
+     "SHP-0029246"
     ],
     "listings": [
      {
@@ -894,7 +893,8 @@
     ],
     "receipts": [
      "SHP-0029243",
-     "SHP-0029237",
+     "SHP-0029247",
+     "SHP-0029246",
      "SHP-0029235",
      "SHP-0029239",
      "PRD-004143",
@@ -908,9 +908,9 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
+     "ISO 14001",
      "BIS",
-     "CE",
-     "ISO 14001"
+     "CE"
     ],
     "company_ids": [
      "CMP-03988"
@@ -990,5 +990,5 @@
   "total_candidates": 64
  },
  "prices": null,
- "ms": 73
+ "ms": 189
 }

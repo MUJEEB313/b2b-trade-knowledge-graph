@@ -85,8 +85,8 @@
      "type": "MANUFACTURER",
      "on_platform": true,
      "certifications": [
-      "E-Mark",
-      "DOT"
+      "DOT",
+      "E-Mark"
      ],
      "company_ids": [
       "CMP-00349",
@@ -105,9 +105,9 @@
      "qty_12m": 313653.0,
      "last_shipment": "2026-09-27",
      "lane_shipments": [
-      "SHP-0006730",
-      "SHP-0006774",
-      "SHP-0006788"
+      "SHP-0006778",
+      "SHP-0006724",
+      "SHP-0006725"
      ],
      "listings": [
       {
@@ -265,8 +265,8 @@
      "type": "SUPPLIER",
      "on_platform": true,
      "certifications": [
-      "ISO 9001",
-      "E-Mark"
+      "E-Mark",
+      "ISO 9001"
      ],
      "company_ids": [
       "CMP-03785"
@@ -317,8 +317,8 @@
      "type": "TRADER",
      "on_platform": true,
      "certifications": [
-      "IATF 16949",
-      "DOT"
+      "DOT",
+      "IATF 16949"
      ],
      "company_ids": [
       "CMP-00040"
@@ -331,11 +331,11 @@
      "n_preferred": 0,
      "n_excluded": 0,
      "origins": [
-      "IN",
-      "MY",
-      "AE",
+      "TR",
       "CN",
-      "TR"
+      "IN",
+      "AE",
+      "MY"
      ],
      "qty_12m": 242605.0,
      "last_shipment": "2026-09-25",
@@ -381,9 +381,9 @@
      "type": "SUPPLIER",
      "on_platform": true,
      "certifications": [
+      "E-Mark",
       "IATF 16949",
-      "DOT",
-      "E-Mark"
+      "DOT"
      ],
      "company_ids": [
       "CMP-00170"
@@ -483,9 +483,9 @@
      "type": "TRADER",
      "on_platform": true,
      "certifications": [
+      "E-Mark",
       "IATF 16949",
-      "ISO 9001",
-      "E-Mark"
+      "ISO 9001"
      ],
      "company_ids": [
       "CMP-04024"
@@ -498,15 +498,15 @@
      "n_preferred": 0,
      "n_excluded": 0,
      "origins": [
-      "SA",
       "CN",
-      "AE"
+      "AE",
+      "SA"
      ],
      "qty_12m": 32361.0,
      "last_shipment": "2026-03-27",
      "lane_shipments": [
-      "SHP-0033709",
-      "SHP-0033700"
+      "SHP-0033700",
+      "SHP-0033709"
      ],
      "listings": [
       {
@@ -655,5 +655,5 @@
   }
  ],
  "buyer_entity": "ENT-04466",
- "ms": 31
+ "ms": 18
 }

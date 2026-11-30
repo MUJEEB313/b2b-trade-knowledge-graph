@@ -34,6 +34,7 @@ CALL (c, hs, as_of, since) {
   OPTIONAL MATCH (s)-[:DESTINATION]->(d:Country)
   OPTIONAL MATCH (s)-[:DISCHARGED_AT]->(p:Port)
   WITH s, o, d, p, s IS NOT NULL AND o.iso2 IN $excluded AS bad
+  ORDER BY s.date DESC, s.shipment_id          // fixed order: receipts are the most recent shipments
   RETURN count(CASE WHEN NOT bad THEN s END) AS n_all,
          count(CASE WHEN NOT bad AND s.date >= since THEN s END) AS n_12m,
          count(CASE WHEN NOT bad AND s.date >= since AND d.iso2 = $dest THEN s END) AS n_dest_12m,

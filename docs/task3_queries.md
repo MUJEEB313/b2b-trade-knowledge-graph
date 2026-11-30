@@ -39,7 +39,7 @@ LIMIT $limit
 
 **Parameters:** `{"buyer_id": "CMP-03901", "hs_code": "401120", "exclude_origin": "CN", "limit": 10}`
 
-**Run time:** 403 ms first run (server), 20.5 ms median warm run.
+**Run time:** 146 ms first run (server), 7.8 ms median warm run.
 
 **Sample output** (10 rows):
 
@@ -72,6 +72,7 @@ Query file: `queries/3b_unengaged_buyers.cypher`. Full output: `eval/task3/3b.cs
 ```cypher
 // 3b. Buyers that import category A but never interacted with any seller on the platform
 MATCH (:Category {name: $category})<-[:IN_CATEGORY]-(h:HSCode)<-[i:IMPORTS_HS]-(buyer:Company)
+WITH buyer, h, i ORDER BY h.code
 WITH buyer, sum(i.shipments) AS shipments, sum(i.value_usd) AS value_usd,
      collect(h.code) AS hs_codes, max(i.last) AS last_import
 WHERE NOT EXISTS {
@@ -87,22 +88,22 @@ ORDER BY value_usd DESC
 
 **Parameters:** `{"category": "Automotive", "seller_types": ["MANUFACTURER", "SUPPLIER", "TRADER"]}`
 
-**Run time:** 112 ms first run (server), 14.2 ms median warm run.
+**Run time:** 58 ms first run (server), 12.5 ms median warm run.
 
 **Sample output** (first 10 of 154 rows):
 
 | buyer_id | buyer | country | on_platform | shipments | value_usd | hs_codes | last_import |
 |---|---|---|---|---|---|---|---|
-| EXT-a332a8d4fa | AL GHAMDI AUTO PARTS EST. | SA | False | 71 | 8150398 | 870899, 401120, 870830 | 2026-09-30 |
-| ENT-03901 | Albion Wholesale Ltd | GB | True | 38 | 7273280 | 401120, 401110 | 2026-09-14 |
-| EXT-bd1f7c6ef7 | DESERT ROSE WHOLESALE LLC | AE | False | 51 | 6867842 | 870899, 401120, 870830, 401110 | 2026-09-29 |
-| EXT-bc1ac9de72 | LAKESHORE TRADING LLC | US | False | 48 | 5771745 | 870899, 401120, 401110 | 2026-09-09 |
+| EXT-a332a8d4fa | AL GHAMDI AUTO PARTS EST. | SA | False | 71 | 8150398 | 401120, 870830, 870899 | 2026-09-30 |
+| ENT-03901 | Albion Wholesale Ltd | GB | True | 38 | 7273280 | 401110, 401120 | 2026-09-14 |
+| EXT-bd1f7c6ef7 | DESERT ROSE WHOLESALE LLC | AE | False | 51 | 6867842 | 401110, 401120, 870830, 870899 | 2026-09-29 |
+| EXT-bc1ac9de72 | LAKESHORE TRADING LLC | US | False | 48 | 5771745 | 401110, 401120, 870899 | 2026-09-09 |
 | EXT-00f40358c5 | RIFT VALLEY AUTO SPARES LTD | KE | False | 26 | 5625357 | 401120 | 2026-08-29 |
-| EXT-32265df5b7 | WINDSOR TRADING LTD | GB | False | 44 | 5534115 | 401120, 870830, 401110 | 2026-09-17 |
-| EXT-740ba6718a | EL RASHID SUPPLIES EST | SA | False | 36 | 5382146 | 401120, 870830, 401110 | 2026-08-31 |
-| EXT-6d2c0b54b2 | AL QAHTANI INTERNATIONAL CO. | SA | False | 39 | 5335745 | 870899, 401120 | 2026-09-18 |
+| EXT-32265df5b7 | WINDSOR TRADING LTD | GB | False | 44 | 5534115 | 401110, 401120, 870830 | 2026-09-17 |
+| EXT-740ba6718a | EL RASHID SUPPLIES EST | SA | False | 36 | 5382146 | 401110, 401120, 870830 | 2026-08-31 |
+| EXT-6d2c0b54b2 | AL QAHTANI INTERNATIONAL CO. | SA | False | 39 | 5335745 | 401120, 870899 | 2026-09-18 |
 | ENT-04177 | Bluewater Distributors Inc. | US | True | 27 | 5100339 | 401120 | 2026-09-15 |
-| ENT-00905 | Al Mutairi Motors Est. | SA | True | 30 | 5038511 | 870899, 401120, 870830 | 2026-09-14 |
+| ENT-00905 | Al Mutairi Motors Est. | SA | True | 30 | 5038511 | 401120, 870830, 870899 | 2026-09-14 |
 
 **Assumptions:**
 
@@ -141,7 +142,7 @@ ORDER BY share DESC, total_value DESC
 
 **Parameters:** `{"threshold": 0.6, "min_shipments": 5}`
 
-**Run time:** 318 ms first run (server), 159.9 ms median warm run.
+**Run time:** 116 ms first run (server), 83.5 ms median warm run.
 
 **Sample output** (first 10 of 335 rows):
 
@@ -226,7 +227,7 @@ RETURN c.entity_id AS entity_id, c.name AS company, c.country_iso AS country, c.
 
 **Parameters:** `{"company_id": "CMP-00260", "k": 5}`
 
-**Run time:** 374 ms first run (server), 9.2 ms median warm run.
+**Run time:** 144 ms first run (server), 6.5 ms median warm run.
 
 **Sample output** (5 rows):
 

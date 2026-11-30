@@ -73,8 +73,8 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
-     "FSSC 22000",
      "Kosher",
+     "FSSC 22000",
      "Halal"
     ],
     "company_ids": [
@@ -120,26 +120,26 @@
     "spec_shipments": [
      "SHP-0007413",
      "SHP-0007384",
-     "SHP-0007437",
      "SHP-0007389",
+     "SHP-0007437",
      "SHP-0007427",
      "SHP-0007421",
      "SHP-0007433",
      "SHP-0007419",
      "SHP-0007414",
      "SHP-0007429",
-     "SHP-0007396",
      "SHP-0007424",
+     "SHP-0007396",
      "SHP-0007420",
      "SHP-0049710",
      "SHP-0007415",
-     "SHP-0007423",
      "SHP-0007440",
+     "SHP-0007423",
      "SHP-0007409",
-     "SHP-0007390",
-     "SHP-0007407",
      "SHP-0007410",
      "SHP-0007406",
+     "SHP-0007407",
+     "SHP-0007390",
      "SHP-0007402"
     ],
     "spec_listings": [
@@ -163,7 +163,7 @@
     "receipts": [
      "SHP-0007413",
      "SHP-0007384",
-     "SHP-0007437",
+     "SHP-0007389",
      "PRD-000989"
     ]
    },
@@ -174,8 +174,8 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
-     "Kosher",
-     "BRCGS"
+     "BRCGS",
+     "Kosher"
     ],
     "company_ids": [
      "CMP-03200"
@@ -231,16 +231,16 @@
      "SHP-0026931",
      "SHP-0026947",
      "SHP-0026918",
-     "SHP-0026936",
      "SHP-0026925",
      "SHP-0026914",
+     "SHP-0026936",
      "SHP-0026939",
      "SHP-0026945",
      "SHP-0026928",
      "SHP-0026929",
      "SHP-0026924",
-     "SHP-0026941",
-     "SHP-0026948"
+     "SHP-0026948",
+     "SHP-0026941"
     ],
     "spec_listings": [],
     "requirements": {
@@ -281,13 +281,13 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
-     "BRCGS",
      "FSSC 22000",
-     "HACCP"
+     "HACCP",
+     "BRCGS"
     ],
     "company_ids": [
-     "CMP-03549",
-     "CMP-01674"
+     "CMP-01674",
+     "CMP-03549"
     ],
     "n_all": 19,
     "n_12m": 8,
@@ -353,8 +353,8 @@
     "spec_shipments": [
      "SHP-0009326",
      "SHP-0009335",
-     "SHP-0009337",
      "SHP-0009332",
+     "SHP-0009337",
      "SHP-0009342",
      "SHP-0009341"
     ],
@@ -387,7 +387,7 @@
     "receipts": [
      "SHP-0009326",
      "SHP-0009335",
-     "SHP-0009337",
+     "SHP-0009332",
      "PRD-001319",
      "PRD-001320"
     ]
@@ -451,8 +451,8 @@
      "responsiveness": 0.5
     },
     "spec_shipments": [
-     "SHP-0033940",
      "SHP-0033933",
+     "SHP-0033940",
      "SHP-0033935",
      "SHP-0033938"
     ],
@@ -481,8 +481,8 @@
      }
     ],
     "receipts": [
-     "SHP-0033940",
      "SHP-0033933",
+     "SHP-0033940",
      "SHP-0033935",
      "PRD-004892",
      "PRD-004891"
@@ -506,9 +506,9 @@
     "n_preferred": 0,
     "n_excluded": 0,
     "origins": [
-     "SA",
+     "BR",
      "AE",
-     "BR"
+     "SA"
     ],
     "qty_12m": 0,
     "last_shipment": "2026-09-09",
@@ -621,18 +621,18 @@
     },
     "spec_shipments": [
      "SHP-0026140",
-     "SHP-0026128",
      "SHP-0026130",
      "SHP-0026126",
-     "SHP-0026131",
+     "SHP-0026128",
      "SHP-0026125",
+     "SHP-0026131",
      "SHP-0026122",
      "SHP-0026124",
      "SHP-0026129",
      "SHP-0026134",
      "SHP-0026121",
-     "SHP-0026143",
      "SHP-0026133",
+     "SHP-0026143",
      "SHP-0026127"
     ],
     "spec_listings": [
@@ -655,8 +655,8 @@
     ],
     "receipts": [
      "SHP-0026140",
-     "SHP-0026128",
      "SHP-0026130",
+     "SHP-0026126",
      "PRD-003666"
     ]
    },
@@ -667,8 +667,8 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
-     "FDA Registered",
-     "FSSC 22000"
+     "FSSC 22000",
+     "FDA Registered"
     ],
     "company_ids": [
      "CMP-01915"
@@ -765,8 +765,8 @@
     "type": "SUPPLIER",
     "on_platform": true,
     "certifications": [
-     "FDA Registered",
-     "Halal"
+     "Halal",
+     "FDA Registered"
     ],
     "company_ids": [
      "CMP-02933"
@@ -848,8 +848,8 @@
     "on_platform": true,
     "certifications": [],
     "company_ids": [
-     "CMP-00436",
-     "CMP-01516"
+     "CMP-01516",
+     "CMP-00436"
     ],
     "n_all": 15,
     "n_12m": 8,
@@ -909,11 +909,11 @@
      "SHP-0013109",
      "SHP-0013108",
      "SHP-0013097",
-     "SHP-0013101",
      "SHP-0013098",
-     "SHP-0013096",
+     "SHP-0013101",
+     "SHP-0013105",
      "SHP-0013099",
-     "SHP-0013105"
+     "SHP-0013096"
     ],
     "spec_listings": [
      "PRD-001883"
@@ -2737,5 +2737,5 @@
   ],
   "shipments_used": 332
  },
- "ms": 92
+ "ms": 98
 }

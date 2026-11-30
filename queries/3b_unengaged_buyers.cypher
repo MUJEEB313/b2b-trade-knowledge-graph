@@ -1,5 +1,6 @@
 // 3b. Buyers that import category A but never interacted with any seller on the platform
 MATCH (:Category {name: $category})<-[:IN_CATEGORY]-(h:HSCode)<-[i:IMPORTS_HS]-(buyer:Company)
+WITH buyer, h, i ORDER BY h.code
 WITH buyer, sum(i.shipments) AS shipments, sum(i.value_usd) AS value_usd,
      collect(h.code) AS hs_codes, max(i.last) AS last_import
 WHERE NOT EXISTS {

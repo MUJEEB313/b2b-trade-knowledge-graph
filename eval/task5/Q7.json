@@ -110,9 +110,9 @@
     "qty_12m": 0,
     "last_shipment": "2026-07-04",
     "lane_shipments": [
-     "SHP-0007326",
      "SHP-0007329",
-     "SHP-0007328"
+     "SHP-0007328",
+     "SHP-0007326"
     ],
     "listings": [
      {
@@ -175,9 +175,9 @@
      }
     ],
     "receipts": [
-     "SHP-0007326",
      "SHP-0007329",
      "SHP-0007328",
+     "SHP-0007326",
      "SHP-0007325",
      "PRD-000980",
      "PRD-000979"
@@ -190,8 +190,8 @@
     "type": "MANUFACTURER",
     "on_platform": true,
     "certifications": [
-     "E-Mark",
      "DOT",
+     "E-Mark",
      "ECE R90"
     ],
     "company_ids": [
@@ -210,9 +210,9 @@
     "qty_12m": 0,
     "last_shipment": "2026-08-09",
     "lane_shipments": [
-     "SHP-0008477",
-     "SHP-0008484",
-     "SHP-0008485"
+     "SHP-0008479",
+     "SHP-0008476",
+     "SHP-0008481"
     ],
     "listings": [],
     "rfqs_answered": 0,
@@ -245,10 +245,12 @@
     "explanation": "Exported HS 401110 to Kenya 4 times in the last 12 months, 4 of them to Mombasa. On the platform: accepted 2 of 5 chat requests. 6 shipments mention 205/55R16.",
     "products": [],
     "receipts": [
+     "SHP-0008479",
+     "SHP-0008476",
+     "SHP-0008481",
      "SHP-0008477",
-     "SHP-0008484",
-     "SHP-0008485",
-     "SHP-0008495"
+     "SHP-0008495",
+     "SHP-0008485"
     ]
    },
    {
@@ -273,10 +275,10 @@
     "n_excluded": 0,
     "origins": [
      "VN",
-     "MY",
      "ZA",
-     "CN",
+     "MY",
      "LK",
+     "CN",
      "SA"
     ],
     "qty_12m": 0,
@@ -325,8 +327,8 @@
     "spec_shipments": [
      "SHP-0032845",
      "SHP-0032839",
-     "SHP-0032840",
      "SHP-0032855",
+     "SHP-0032840",
      "SHP-0032848",
      "SHP-0032856",
      "SHP-0032852",
@@ -360,7 +362,7 @@
     "receipts": [
      "SHP-0032845",
      "SHP-0032839",
-     "SHP-0032840",
+     "SHP-0032855",
      "PRD-004733",
      "PRD-004732"
     ]
@@ -375,8 +377,8 @@
      "E-Mark"
     ],
     "company_ids": [
-     "CMP-04789",
-     "CMP-04501"
+     "CMP-04501",
+     "CMP-04789"
     ],
     "n_all": 6,
     "n_12m": 3,
@@ -514,8 +516,8 @@
     },
     "spec_shipments": [
      "SHP-0021978",
-     "SHP-0021924",
      "SHP-0022005",
+     "SHP-0021924",
      "SHP-0021969",
      "SHP-0021930",
      "SHP-0021997",
@@ -541,8 +543,8 @@
     ],
     "receipts": [
      "SHP-0021978",
-     "SHP-0021924",
      "SHP-0022005",
+     "SHP-0021924",
      "PRD-003073"
     ]
    },
@@ -604,8 +606,8 @@
     "spec_shipments": [
      "SHP-0013479",
      "SHP-0013472",
-     "SHP-0013468",
      "SHP-0013465",
+     "SHP-0013468",
      "SHP-0013482"
     ],
     "spec_listings": [],
@@ -635,7 +637,7 @@
     "receipts": [
      "SHP-0013479",
      "SHP-0013472",
-     "SHP-0013468",
+     "SHP-0013465",
      "PRD-001935",
      "PRD-001937"
     ]
@@ -660,10 +662,10 @@
     "n_preferred": 0,
     "n_excluded": 0,
     "origins": [
-     "IN",
      "GB",
      "CN",
-     "AE"
+     "AE",
+     "IN"
     ],
     "qty_12m": 0,
     "last_shipment": "2026-07-02",
@@ -793,8 +795,8 @@
      "SHP-0003983",
      "SHP-0003991",
      "SHP-0003978",
-     "SHP-0003995",
-     "SHP-0003980"
+     "SHP-0003980",
+     "SHP-0003995"
     ],
     "spec_listings": [],
     "requirements": {
@@ -881,8 +883,8 @@
     },
     "spec_shipments": [
      "SHP-0024386",
-     "SHP-0024390",
      "SHP-0024420",
+     "SHP-0024390",
      "SHP-0024391",
      "SHP-0024405",
      "SHP-0024395",
@@ -917,8 +919,8 @@
      "SHP-0024389",
      "SHP-0024409",
      "SHP-0024386",
-     "SHP-0024390",
      "SHP-0024420",
+     "SHP-0024390",
      "PRD-003406",
      "PRD-003407"
     ]
@@ -1044,5 +1046,5 @@
   "total_candidates": 83
  },
  "prices": null,
- "ms": 36
+ "ms": 221
 }

@@ -1,22 +1,22 @@
 {
   "3a": {
-    "first_run_server_ms": 403,
-    "median_warm_ms": 20.5,
+    "first_run_server_ms": 146,
+    "median_warm_ms": 7.8,
     "rows": 10
   },
   "3b": {
-    "first_run_server_ms": 112,
-    "median_warm_ms": 14.2,
+    "first_run_server_ms": 58,
+    "median_warm_ms": 12.5,
     "rows": 154
   },
   "3c": {
-    "first_run_server_ms": 318,
-    "median_warm_ms": 159.9,
+    "first_run_server_ms": 116,
+    "median_warm_ms": 83.5,
     "rows": 335
   },
   "3d": {
-    "first_run_server_ms": 374,
-    "median_warm_ms": 9.2,
+    "first_run_server_ms": 144,
+    "median_warm_ms": 6.5,
     "rows": 5
   }
 }

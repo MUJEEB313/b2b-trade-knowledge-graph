@@ -92,9 +92,9 @@
     "qty_12m": 0,
     "last_shipment": "2026-09-11",
     "lane_shipments": [
-     "SHP-0001502",
-     "SHP-0001493",
-     "SHP-0001505"
+     "SHP-0001497",
+     "SHP-0001509",
+     "SHP-0001502"
     ],
     "listings": [
      {
@@ -139,9 +139,9 @@
      }
     ],
     "receipts": [
+     "SHP-0001497",
+     "SHP-0001509",
      "SHP-0001502",
-     "SHP-0001493",
-     "SHP-0001505",
      "PRD-000181"
     ]
    },
@@ -171,9 +171,9 @@
     "qty_12m": 0,
     "last_shipment": "2026-09-23",
     "lane_shipments": [
-     "SHP-0022386",
-     "SHP-0022380",
-     "SHP-0022384"
+     "SHP-0022382",
+     "SHP-0022381",
+     "SHP-0022386"
     ],
     "listings": [],
     "rfqs_answered": 1,
@@ -200,9 +200,9 @@
     "explanation": "Exported HS 030617 to United States 5 times in the last 12 months. 100% of its shipments are of India origin (preferred). On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests.",
     "products": [],
     "receipts": [
-     "SHP-0022386",
-     "SHP-0022380",
-     "SHP-0022384"
+     "SHP-0022382",
+     "SHP-0022381",
+     "SHP-0022386"
     ]
    },
    {
@@ -286,12 +286,12 @@
     "type": "TRADER",
     "on_platform": true,
     "certifications": [
-     "Kosher",
-     "FDA Registered"
+     "FDA Registered",
+     "Kosher"
     ],
     "company_ids": [
-     "CMP-03626",
-     "CMP-01610"
+     "CMP-01610",
+     "CMP-03626"
     ],
     "n_all": 7,
     "n_12m": 4,
@@ -372,8 +372,8 @@
      "FDA Registered"
     ],
     "company_ids": [
-     "CMP-03619",
-     "CMP-03668"
+     "CMP-03668",
+     "CMP-03619"
     ],
     "n_all": 13,
     "n_12m": 5,
@@ -388,9 +388,9 @@
     "qty_12m": 0,
     "last_shipment": "2026-09-28",
     "lane_shipments": [
-     "SHP-0005211",
-     "SHP-0005209",
-     "SHP-0005207"
+     "SHP-0005201",
+     "SHP-0005194",
+     "SHP-0005208"
     ],
     "listings": [
      {
@@ -435,9 +435,9 @@
      }
     ],
     "receipts": [
-     "SHP-0005211",
-     "SHP-0005209",
-     "SHP-0005207",
+     "SHP-0005201",
+     "SHP-0005194",
+     "SHP-0005208",
      "PRD-000689"
     ]
    },
@@ -466,8 +466,8 @@
     "qty_12m": 0,
     "last_shipment": "2026-07-17",
     "lane_shipments": [
-     "SHP-0026326",
-     "SHP-0026331"
+     "SHP-0026331",
+     "SHP-0026326"
     ],
     "listings": [
      {
@@ -512,8 +512,8 @@
      }
     ],
     "receipts": [
-     "SHP-0026326",
      "SHP-0026331",
+     "SHP-0026326",
      "PRD-003696"
     ]
    },
@@ -542,8 +542,8 @@
     "qty_12m": 0,
     "last_shipment": "2026-09-10",
     "lane_shipments": [
-     "SHP-0025363",
      "SHP-0025373",
+     "SHP-0025363",
      "SHP-0025354"
     ],
     "listings": [
@@ -589,8 +589,8 @@
      }
     ],
     "receipts": [
-     "SHP-0025363",
      "SHP-0025373",
+     "SHP-0025363",
      "SHP-0025354",
      "PRD-003540"
     ]
@@ -602,9 +602,9 @@
     "type": "TRADER",
     "on_platform": true,
     "certifications": [
+     "USDA Organic",
      "FDA Registered",
-     "Kosher",
-     "USDA Organic"
+     "Kosher"
     ],
     "company_ids": [
      "CMP-04356"
@@ -617,16 +617,16 @@
     "n_preferred": 6,
     "n_excluded": 0,
     "origins": [
-     "IN",
      "GB",
-     "ID"
+     "ID",
+     "IN"
     ],
     "qty_12m": 0,
     "last_shipment": "2026-07-20",
     "lane_shipments": [
      "SHP-0031601",
-     "SHP-0031605",
-     "SHP-0031604"
+     "SHP-0031602",
+     "SHP-0031603"
     ],
     "listings": [
      {
@@ -672,8 +672,8 @@
     ],
     "receipts": [
      "SHP-0031601",
-     "SHP-0031605",
-     "SHP-0031604",
+     "SHP-0031602",
+     "SHP-0031603",
      "PRD-004551"
     ]
    },
@@ -761,8 +761,8 @@
     "type": "SUPPLIER",
     "on_platform": true,
     "certifications": [
-     "ISO 22000",
-     "FDA Registered"
+     "FDA Registered",
+     "ISO 22000"
     ],
     "company_ids": [
      "CMP-03133"
@@ -780,9 +780,9 @@
     "qty_12m": 0,
     "last_shipment": "2026-09-18",
     "lane_shipments": [
-     "SHP-0004687",
      "SHP-0004683",
-     "SHP-0004692"
+     "SHP-0004692",
+     "SHP-0004687"
     ],
     "listings": [],
     "rfqs_answered": 0,
@@ -809,9 +809,9 @@
     "explanation": "Exported HS 030617 to United States 2 times in the last 12 months. 100% of its shipments are of India origin (preferred). On the platform: accepted 2 of 2 chat requests.",
     "products": [],
     "receipts": [
-     "SHP-0004687",
      "SHP-0004683",
-     "SHP-0004692"
+     "SHP-0004692",
+     "SHP-0004687"
     ]
    }
   ],
@@ -819,5 +819,5 @@
   "total_candidates": 97
  },
  "prices": null,
- "ms": 151
+ "ms": 209
 }

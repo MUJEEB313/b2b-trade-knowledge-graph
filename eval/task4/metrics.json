@@ -6,9 +6,9 @@
   "ground_truth": "sellers that responded to the RFQ (RESPONDED_TO), evidence as of the RFQ date",
   "all_rfqs": {
     "random order": {
-      "recall@10": 0.194,
-      "hit@10": 0.498,
-      "MRR": 0.208,
+      "recall@10": 0.158,
+      "hit@10": 0.438,
+      "MRR": 0.173,
       "coverage": 0.977
     },
     "popularity (most shipments of the HS code)": {
@@ -76,10 +76,10 @@
     "origin parsed": 0.416
   },
   "run_time_ms_test_rfqs": {
-    "RFQ-0007": 76,
-    "RFQ-0027": 33,
-    "RFQ-0052": 34,
-    "RFQ-0257": 34,
-    "RFQ-0399": 34
+    "RFQ-0007": 62,
+    "RFQ-0027": 193,
+    "RFQ-0052": 21,
+    "RFQ-0257": 189,
+    "RFQ-0399": 229
   }
 }

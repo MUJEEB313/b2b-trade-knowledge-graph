@@ -110,9 +110,9 @@
      "qty_12m": 156111584.0,
      "last_shipment": "2026-09-18",
      "lane_shipments": [
-      "SHP-0024579",
-      "SHP-0024584",
-      "SHP-0024583"
+      "SHP-0050153",
+      "SHP-0024581",
+      "SHP-0024603"
      ],
      "listings": [
       {
@@ -125,19 +125,19 @@
       },
       {
        "unit": "KG",
-       "origin": null,
-       "id": "PRD-003428",
-       "price_min": 0.03805,
-       "title": "Best Price Grey portland cement for Export",
-       "price_max": 0.04507
-      },
-      {
-       "unit": "KG",
        "origin": "VN",
        "id": "PRD-003427",
        "price_min": 0.038520000000000006,
        "title": "OPC 42.5 cement | Vietnam Origin",
        "price_max": 0.046729999999999994
+      },
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-003428",
+       "price_min": 0.03805,
+       "title": "Best Price Grey portland cement for Export",
+       "price_max": 0.04507
       }
      ],
      "rfqs_answered": 2,
@@ -182,7 +182,7 @@
      "last_shipment": "2026-07-29",
      "lane_shipments": [
       "SHP-0026148",
-      "SHP-0026159",
+      "SHP-0026149",
       "SHP-0026150"
      ],
      "listings": [
@@ -218,8 +218,8 @@
      "type": "MANUFACTURER",
      "on_platform": true,
      "certifications": [
-      "CE",
-      "ISO 14001"
+      "ISO 14001",
+      "CE"
      ],
      "company_ids": [
       "CMP-03163"
@@ -237,9 +237,9 @@
      "qty_12m": 23559630.0,
      "last_shipment": "2026-07-28",
      "lane_shipments": [
-      "SHP-0008072",
+      "SHP-0008070",
       "SHP-0008071",
-      "SHP-0008070"
+      "SHP-0008072"
      ],
      "listings": [
       {
@@ -397,8 +397,8 @@
      "type": "MANUFACTURER",
      "on_platform": true,
      "certifications": [
-      "ISO 14001",
-      "ISO 9001"
+      "ISO 9001",
+      "ISO 14001"
      ],
      "company_ids": [
       "CMP-02588"
@@ -627,9 +627,9 @@
      "type": "MANUFACTURER",
      "on_platform": true,
      "certifications": [
+      "BIS",
       "CE",
-      "ISO 14001",
-      "BIS"
+      "ISO 14001"
      ],
      "company_ids": [
       "CMP-03499"
@@ -686,5 +686,5 @@
   }
  ],
  "buyer_entity": "ENT-01501",
- "ms": 18
+ "ms": 21
 }

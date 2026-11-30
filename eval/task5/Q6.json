@@ -271,8 +271,8 @@
     "type": "TRADER",
     "on_platform": true,
     "certifications": [
-     "FSSC 22000",
-     "Halal"
+     "Halal",
+     "FSSC 22000"
     ],
     "company_ids": [
      "CMP-01724"
@@ -340,8 +340,8 @@
     "type": "SUPPLIER",
     "on_platform": true,
     "certifications": [
-     "FSSC 22000",
-     "BRCGS"
+     "BRCGS",
+     "FSSC 22000"
     ],
     "company_ids": [
      "CMP-00357"
@@ -423,8 +423,8 @@
     "n_excluded": 0,
     "origins": [
      "AE",
-     "IN",
      "US",
+     "IN",
      "SA"
     ],
     "qty_12m": 0,
@@ -548,8 +548,8 @@
     "type": "TRADER",
     "on_platform": true,
     "certifications": [
-     "FSSC 22000",
-     "USDA Organic"
+     "USDA Organic",
+     "FSSC 22000"
     ],
     "company_ids": [
      "CMP-04977"
@@ -562,10 +562,10 @@
     "n_preferred": 0,
     "n_excluded": 0,
     "origins": [
-     "SA",
      "IN",
      "AE",
-     "GB"
+     "GB",
+     "SA"
     ],
     "qty_12m": 0,
     "last_shipment": "2026-08-09",
@@ -755,5 +755,5 @@
   "total_candidates": 45
  },
  "prices": null,
- "ms": 39
+ "ms": 19
 }

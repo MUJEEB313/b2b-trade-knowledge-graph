@@ -4,118 +4,118 @@
   "HS": "030617",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 151
+  "ms": 209
  },
  {
   "test": "Q2",
   "HS": "390120",
   "results": 10,
   "meeting every requirement": "9 of 10",
-  "ms": 74
+  "ms": 223
  },
  {
   "test": "Q3",
   "HS": "870830",
   "results": 10,
   "meeting every requirement": "3 of 10",
-  "ms": 59
+  "ms": 211
  },
  {
   "test": "Q4",
   "HS": "690721",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 73
+  "ms": 189
  },
  {
   "test": "Q5",
   "HS": "100630",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 313
+  "ms": 252
  },
  {
   "test": "Q6",
   "HS": "030616",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 39
+  "ms": 19
  },
  {
   "test": "Q7",
   "HS": "401110",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 36
+  "ms": 221
  },
  {
   "test": "Q8",
   "HS": "170199",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 92
+  "ms": 98
  },
  {
   "test": "RFQ-0007 \u00b7 packaged black tea 100 g",
   "HS": "090230",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 58
+  "ms": 76
  },
  {
   "test": "RFQ-0007 \u00b7 long grain parboiled rice",
   "HS": "100630",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 58
+  "ms": 76
  },
  {
   "test": "RFQ-0027 \u00b7 halal frozen boneless beef",
   "HS": "020230",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 18
+  "ms": 16
  },
  {
   "test": "RFQ-0052 \u00b7 grey portland cement",
   "HS": "252329",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 18
+  "ms": 21
  },
  {
   "test": "RFQ-0257 \u00b7 passenger car tyres",
   "HS": "401110",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 20
+  "ms": 18
  },
  {
   "test": "RFQ-0399 \u00b7 disc brake rotors",
   "HS": "870830",
   "results": 10,
   "meeting every requirement": "10 of 10",
-  "ms": 31
+  "ms": 18
  },
  {
   "test": "scorecard CMP-04013",
   "HS": "-",
   "results": 2,
   "meeting every requirement": "-",
-  "ms": 91
+  "ms": 195
  },
  {
   "test": "scorecard CMP-00260",
   "HS": "-",
   "results": 3,
   "meeting every requirement": "-",
-  "ms": 69
+  "ms": 33
  },
  {
   "test": "scorecard CMP-04471",
   "HS": "-",
   "results": 2,
   "meeting every requirement": "-",
-  "ms": 77
+  "ms": 36
  }
 ]
