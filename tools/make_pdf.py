@@ -123,18 +123,18 @@ story = []
 story += [
     Spacer(1, 0.6 * cm),
     P("Building a Trade Knowledge Graph", "title"),
-    P("How we are approaching the B2B trade assignment, explained without code or technical background", "subtitle"),
+    P("How we approached the B2B trade assignment, explained without code or technical background", "subtitle"),
     callout(
         "<b>In one paragraph.</b> A trading platform has messy records about companies, products and shipments. "
-        "We are turning them into one clean, connected <b>map of world trade</b>: who sells what, who buys from whom, "
-        "and where goods travel. On top of that map we will answer two business questions: <i>“Which buyer should this "
-        "seller talk to next?”</i> and <i>“Who can supply what this buyer needs?”</i>, and build an AI assistant that "
+        "We turned them into one clean, connected <b>map of world trade</b>: who sells what, who buys from whom, "
+        "and where goods travel. On top of that map we answer two business questions: <i>“Which buyer should this "
+        "seller talk to next?”</i> and <i>“Who can supply what this buyer needs?”</i>, and built an assistant that "
         "answers buyers in plain language without ever making up a supplier, a price or a certificate."),
     Spacer(1, 0.3 * cm),
     picture(ROOT / "docs/approach_flow.png", 16.6, "The seven steps, all done: the data foundation, the map, the business questions, the request matching and, on top of them, the assistant."),
     Spacer(1, 0.4 * cm),
     table([
-        ["Where we are", "Result so far"],
+        ["Step", "Result"],
         ["Raw records cleaned", "70 ways of writing country names reduced to 19 real countries; 26 units of measure to 5"],
         ["Duplicate companies found", f"{er['registrations']:,} sign-ups turn out to be {er['companies']:,} real companies "
                                       f"({pct(er['precision'])} of merges correct, {pct(er['recall'])} of duplicates found)"],
