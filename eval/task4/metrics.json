@@ -6,9 +6,9 @@
   "ground_truth": "sellers that responded to the RFQ (RESPONDED_TO), evidence as of the RFQ date",
   "all_rfqs": {
     "random order": {
-      "recall@10": 0.183,
-      "hit@10": 0.468,
-      "MRR": 0.202,
+      "recall@10": 0.194,
+      "hit@10": 0.498,
+      "MRR": 0.208,
       "coverage": 0.977
     },
     "popularity (most shipments of the HS code)": {
@@ -18,14 +18,14 @@
       "coverage": 0.977
     },
     "our ranking, hand-set weights": {
-      "recall@10": 0.482,
-      "hit@10": 0.857,
+      "recall@10": 0.485,
+      "hit@10": 0.86,
       "MRR": 0.397,
       "coverage": 0.977
     },
     "our ranking, tuned weights (kg/matcher.py)": {
-      "recall@10": 0.544,
-      "hit@10": 0.879,
+      "recall@10": 0.545,
+      "hit@10": 0.882,
       "MRR": 0.404,
       "coverage": 0.977
     }
@@ -37,13 +37,13 @@
       "MRR": 0.4
     },
     "dev / tuned": {
-      "recall@10": 0.522,
-      "hit@10": 0.889,
+      "recall@10": 0.524,
+      "hit@10": 0.893,
       "MRR": 0.411
     },
     "test / hand-set": {
-      "recall@10": 0.5,
-      "hit@10": 0.834,
+      "recall@10": 0.509,
+      "hit@10": 0.84,
       "MRR": 0.393
     },
     "test / tuned": {
@@ -76,10 +76,10 @@
     "origin parsed": 0.416
   },
   "run_time_ms_test_rfqs": {
-    "RFQ-0007": 64,
-    "RFQ-0027": 14,
-    "RFQ-0052": 24,
-    "RFQ-0257": 25,
-    "RFQ-0399": 18
+    "RFQ-0007": 76,
+    "RFQ-0027": 33,
+    "RFQ-0052": 34,
+    "RFQ-0257": 34,
+    "RFQ-0399": 34
   }
 }

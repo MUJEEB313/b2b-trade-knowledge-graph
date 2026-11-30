@@ -1,0 +1,711 @@
+{
+ "rfq": {
+  "rfq_id": "RFQ-0257",
+  "buyer_company_id": "CMP-00528",
+  "created_at": "2026-01-07T06:43:21",
+  "status": "expired",
+  "text": "dear supplier, kindly provide price for passenger car tyres qty 4530 pcs delivery ZADUR (CFR). Only TS 16949/IATF certified suppliers. thanks"
+ },
+ "parsed": {
+  "items": [
+   {
+    "product": "passenger car tyres",
+    "hs6": "401110",
+    "confidence": 1.0,
+    "method": "model",
+    "alternatives": [
+     [
+      "401110",
+      1.0
+     ],
+     [
+      "401120",
+      0.0
+     ],
+     [
+      "870899",
+      0.0
+     ]
+    ],
+    "quantity": 4530.0,
+    "unit": "pcs",
+    "quantity_canonical": 4530.0,
+    "canonical_unit": "PCS",
+    "quantity_text": "4530 pcs"
+   }
+  ],
+  "destination": {
+   "text": "ZADUR",
+   "kind": "port",
+   "port": "Durban",
+   "country_iso": "ZA"
+  },
+  "destination_country": "ZA",
+  "incoterm": "CFR",
+  "certifications": [
+   "IATF 16949"
+  ],
+  "preferred_origins": [],
+  "excluded_origins": [],
+  "export_experience_to": null,
+  "target_price": null,
+  "frequency": null,
+  "missing": []
+ },
+ "results": [
+  {
+   "item": {
+    "product": "passenger car tyres",
+    "hs6": "401110",
+    "confidence": 1.0,
+    "method": "model",
+    "alternatives": [
+     [
+      "401110",
+      1.0
+     ],
+     [
+      "401120",
+      0.0
+     ],
+     [
+      "870899",
+      0.0
+     ]
+    ],
+    "quantity": 4530.0,
+    "unit": "pcs",
+    "quantity_canonical": 4530.0,
+    "canonical_unit": "PCS",
+    "quantity_text": "4530 pcs"
+   },
+   "sellers": [
+    {
+     "entity_id": "ENT-04646",
+     "name": "PT Mitra Usaha Ban",
+     "country": "ID",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "ISO 9001",
+      "ECE R90",
+      "IATF 16949"
+     ],
+     "company_ids": [
+      "CMP-04646"
+     ],
+     "n_all": 27,
+     "n_12m": 10,
+     "n_dest_12m": 5,
+     "n_dest_all": 6,
+     "n_port_12m": 4,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "ID"
+     ],
+     "qty_12m": 21140.0,
+     "last_shipment": "2026-09-26",
+     "lane_shipments": [
+      "SHP-0007983",
+      "SHP-0007971",
+      "SHP-0007957"
+     ],
+     "listings": [
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-001060",
+       "price_min": 25.65,
+       "title": "Radial car tyres 205/55R16",
+       "price_max": 28.67
+      }
+     ],
+     "rfqs_answered": 1,
+     "chats_in": 2,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.7002,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.809,
+      "lane": 0.699,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.158
+     },
+     "explanation": "Exported HS 401110 to South Africa 5 times in the last 12 months, 4 of them to Durban. Lists \u201cRadial car tyres 205/55R16\u201d at US$25.65\u201328.67/PCS. Holds IATF 16949. Shipped 21,140 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests."
+    },
+    {
+     "entity_id": "ENT-04391",
+     "name": "Al Rawda International Trading LLC",
+     "country": "AE",
+     "type": "TRADER",
+     "on_platform": true,
+     "certifications": [
+      "IATF 16949",
+      "DOT",
+      "ECE R90"
+     ],
+     "company_ids": [
+      "CMP-04391"
+     ],
+     "n_all": 11,
+     "n_12m": 5,
+     "n_dest_12m": 2,
+     "n_dest_all": 4,
+     "n_port_12m": 2,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "CN",
+      "IN"
+     ],
+     "qty_12m": 14829.0,
+     "last_shipment": "2026-07-05",
+     "lane_shipments": [
+      "SHP-0033767",
+      "SHP-0033771",
+      "SHP-0033764"
+     ],
+     "listings": [
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-004842",
+       "price_min": 22.61,
+       "title": "Radial car tyres 205/55R16 (OEM available)",
+       "price_max": 32.62
+      }
+     ],
+     "rfqs_answered": 1,
+     "chats_in": 2,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.5464,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.667,
+      "lane": 0.428,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.158
+     },
+     "explanation": "Exported HS 401110 to South Africa 2 times in the last 12 months, 2 of them to Durban. Lists \u201cRadial car tyres 205/55R16 (OEM available)\u201d at US$22.61\u201332.62/PCS. Holds IATF 16949. Shipped 14,829 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests."
+    },
+    {
+     "entity_id": "ENT-02698",
+     "name": "Yiwu Henghai Tyre Co., Ltd.",
+     "country": "CN",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "ECE R90",
+      "IATF 16949",
+      "DOT"
+     ],
+     "company_ids": [
+      "CMP-02698"
+     ],
+     "n_all": 5,
+     "n_12m": 3,
+     "n_dest_12m": 2,
+     "n_dest_all": 2,
+     "n_port_12m": 2,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "CN"
+     ],
+     "qty_12m": 4280.0,
+     "last_shipment": "2026-06-06",
+     "lane_shipments": [
+      "SHP-0020391",
+      "SHP-0020390"
+     ],
+     "listings": [
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-002830",
+       "price_min": 23.98,
+       "title": "PCR tyres - Bulk Supply",
+       "price_max": 27.79
+      },
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-002831",
+       "price_min": 25.31,
+       "title": "New car tires for Export",
+       "price_max": 32.22
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 0,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.51,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.573,
+      "lane": 0.428,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 0.945,
+      "responsiveness": 0.0
+     },
+     "explanation": "Exported HS 401110 to South Africa 2 times in the last 12 months, 2 of them to Durban. Lists \u201cPCR tyres - Bulk Supply\u201d at US$23.98\u201327.79/PCS. Holds IATF 16949. Shipped 4,280 PCS of it in the last 12 months."
+    },
+    {
+     "entity_id": "ENT-01822",
+     "name": "Sri Balaji Auto Components Enterprises Pvt Ltd",
+     "country": "IN",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "IATF 16949",
+      "DOT",
+      "E-Mark"
+     ],
+     "company_ids": [
+      "CMP-01822"
+     ],
+     "n_all": 24,
+     "n_12m": 14,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "IN"
+     ],
+     "qty_12m": 36265.0,
+     "last_shipment": "2026-09-29",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-002064",
+       "price_min": 23.1,
+       "title": "Best Price Passenger car tyres (OEM available)",
+       "price_max": 32.1
+      },
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-002062",
+       "price_min": 24.91,
+       "title": "PCR tyres - Bulk Supply",
+       "price_max": 32.3
+      },
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-002061",
+       "price_min": 23.5,
+       "title": "Export Quality PCR tyres for Export",
+       "price_max": 30.91
+      },
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-002063",
+       "price_min": 23.1,
+       "title": "Best Price Radial car tyres 205/55R16",
+       "price_max": 30.76
+      }
+     ],
+     "rfqs_answered": 2,
+     "chats_in": 3,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.434,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.881,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.25
+     },
+     "explanation": "Exported HS 401110 14 times in the last 12 months (not yet to South Africa). Lists \u201cBest Price Passenger car tyres (OEM available)\u201d at US$23.10\u201332.10/PCS. Holds IATF 16949. Shipped 36,265 PCS of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 0 of 3 chat requests."
+    },
+    {
+     "entity_id": "ENT-03386",
+     "name": "Sigiriya Commodities Trading (Pvt) Ltd",
+     "country": "LK",
+     "type": "TRADER",
+     "on_platform": true,
+     "certifications": [
+      "IATF 16949",
+      "DOT"
+     ],
+     "company_ids": [
+      "CMP-03386"
+     ],
+     "n_all": 18,
+     "n_12m": 7,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "CN",
+      "VN",
+      "IN",
+      "LK",
+      "SA"
+     ],
+     "qty_12m": 11234.0,
+     "last_shipment": "2026-08-07",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-004722",
+       "price_min": 25.58,
+       "title": "Wholesale Radial car tyres 205/55R16 - Bulk Supply",
+       "price_max": 28.22
+      },
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-004723",
+       "price_min": 22.66,
+       "title": "Premium Passenger car tyres - Bulk Supply",
+       "price_max": 26.12
+      },
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-004724",
+       "price_min": 26.08,
+       "title": "New car tires - Bulk Supply",
+       "price_max": 36.79
+      },
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-004725",
+       "price_min": 22.68,
+       "title": "Best Price Radial car tyres 205/55R16 (OEM available)",
+       "price_max": 25.94
+      }
+     ],
+     "rfqs_answered": 1,
+     "chats_in": 4,
+     "chats_accepted": 2,
+     "shipments_to_buyer": 0,
+     "score": 0.3979,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.735,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.408
+     },
+     "explanation": "Exported HS 401110 7 times in the last 12 months (not yet to South Africa). Lists \u201cPremium Passenger car tyres - Bulk Supply\u201d at US$22.66\u201326.12/PCS. Holds IATF 16949. Shipped 11,234 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 2 of 4 chat requests."
+    },
+    {
+     "entity_id": "ENT-04262",
+     "name": "PT Sumber Rejeki Ban",
+     "country": "ID",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "DOT",
+      "IATF 16949"
+     ],
+     "company_ids": [
+      "CMP-04262"
+     ],
+     "n_all": 9,
+     "n_12m": 4,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "ID"
+     ],
+     "qty_12m": 6679.0,
+     "last_shipment": "2026-07-04",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-003629",
+       "price_min": 24.6,
+       "title": "New car tires",
+       "price_max": 27.46
+      }
+     ],
+     "rfqs_answered": 1,
+     "chats_in": 0,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.3555,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.625,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.158
+     },
+     "explanation": "Exported HS 401110 4 times in the last 12 months (not yet to South Africa). Lists \u201cNew car tires\u201d at US$24.60\u201327.46/PCS. Holds IATF 16949. Shipped 6,679 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ."
+    },
+    {
+     "entity_id": "ENT-04093",
+     "name": "Al Shehri Tyres Co.",
+     "country": "SA",
+     "type": "TRADER",
+     "on_platform": true,
+     "certifications": [
+      "ISO 9001",
+      "IATF 16949"
+     ],
+     "company_ids": [
+      "CMP-04687",
+      "CMP-04093"
+     ],
+     "n_all": 6,
+     "n_12m": 3,
+     "n_dest_12m": 0,
+     "n_dest_all": 2,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "CN",
+      "IN"
+     ],
+     "qty_12m": 5643.0,
+     "last_shipment": "2026-07-04",
+     "lane_shipments": [
+      "SHP-0032596",
+      "SHP-0032601"
+     ],
+     "listings": [
+      {
+       "unit": "PCS",
+       "origin": "SA",
+       "id": "PRD-004679",
+       "price_min": 25.39,
+       "title": "Wholesale Passenger car tyres | Saudi Arabia Origin",
+       "price_max": 32.28
+      },
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-004677",
+       "price_min": 23.0,
+       "title": "Premium PCR tyres (OEM available)",
+       "price_max": 27.74
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 1,
+     "chats_accepted": 1,
+     "shipments_to_buyer": 0,
+     "score": 0.3546,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.573,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.5
+     },
+     "explanation": "Exported HS 401110 3 times in the last 12 months (not yet to South Africa). Lists \u201cWholesale Passenger car tyres | Saudi Arabia Origin\u201d at US$25.39\u201332.28/PCS. Holds IATF 16949. Shipped 5,643 PCS of it in the last 12 months. On the platform: accepted 1 of 1 chat request."
+    },
+    {
+     "entity_id": "ENT-01631",
+     "name": "Tianjin Yuanjin Brake System Co., Ltd.",
+     "country": "CN",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "IATF 16949"
+     ],
+     "company_ids": [
+      "CMP-01631"
+     ],
+     "n_all": 7,
+     "n_12m": 3,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "CN"
+     ],
+     "qty_12m": 7680.0,
+     "last_shipment": "2026-09-29",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-003300",
+       "price_min": 25.15,
+       "title": "High Quality Passenger car tyres for Export",
+       "price_max": 33.31
+      },
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-003298",
+       "price_min": 23.65,
+       "title": "Wholesale Passenger car tyres",
+       "price_max": 30.67
+      }
+     ],
+     "rfqs_answered": 2,
+     "chats_in": 0,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.3442,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.573,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.25
+     },
+     "explanation": "Exported HS 401110 3 times in the last 12 months (not yet to South Africa). Lists \u201cHigh Quality Passenger car tyres for Export\u201d at US$25.15\u201333.31/PCS. Holds IATF 16949. Shipped 7,680 PCS of it in the last 12 months. On the platform: answered 2 earlier RFQs."
+    },
+    {
+     "entity_id": "ENT-03337",
+     "name": "Jai Balaji Auto Parts Impex Pvt Ltd",
+     "country": "IN",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "IATF 16949",
+      "ISO 9001",
+      "ECE R90"
+     ],
+     "company_ids": [
+      "CMP-03337"
+     ],
+     "n_all": 6,
+     "n_12m": 3,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "IN"
+     ],
+     "qty_12m": 7060.0,
+     "last_shipment": "2026-06-24",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-001731",
+       "price_min": 23.42,
+       "title": "Radial car tyres 205/55R16 (OEM available)",
+       "price_max": 27.09
+      }
+     ],
+     "rfqs_answered": 1,
+     "chats_in": 1,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.3404,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.573,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.158
+     },
+     "explanation": "Exported HS 401110 3 times in the last 12 months (not yet to South Africa). Lists \u201cRadial car tyres 205/55R16 (OEM available)\u201d at US$23.42\u201327.09/PCS. Holds IATF 16949. Shipped 7,060 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 1 chat request."
+    },
+    {
+     "entity_id": "ENT-04024",
+     "name": "Al Noor Commodities Trading LLC",
+     "country": "AE",
+     "type": "TRADER",
+     "on_platform": true,
+     "certifications": [
+      "IATF 16949",
+      "ISO 9001",
+      "E-Mark"
+     ],
+     "company_ids": [
+      "CMP-04024"
+     ],
+     "n_all": 7,
+     "n_12m": 3,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "CN",
+      "ZA",
+      "AE",
+      "IN",
+      "SA"
+     ],
+     "qty_12m": 7624.0,
+     "last_shipment": "2026-05-09",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "PCS",
+       "origin": null,
+       "id": "PRD-004832",
+       "price_min": 25.41,
+       "title": "Best Price PCR tyres - Bulk Supply",
+       "price_max": 29.11
+      }
+     ],
+     "rfqs_answered": 1,
+     "chats_in": 2,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.3404,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.573,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.158
+     },
+     "explanation": "Exported HS 401110 3 times in the last 12 months (not yet to South Africa). Lists \u201cBest Price PCR tyres - Bulk Supply\u201d at US$25.41\u201329.11/PCS. Holds IATF 16949. Shipped 7,624 PCS of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests."
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "buyer_entity": "ENT-00528",
+ "ms": 20
+}

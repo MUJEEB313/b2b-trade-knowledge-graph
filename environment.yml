@@ -16,3 +16,6 @@ dependencies:
   - matplotlib
   - joblib
   - nbconvert
+  - pip
+  - pip:
+      - streamlit==1.67.0

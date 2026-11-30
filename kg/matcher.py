@@ -128,7 +128,7 @@ def explain(e, item, rfq, names):
         s = f"Exported HS {hs} to {dest} {_times(e['n_dest_12m'], 'time')} in the last 12 months"
         parts.append(s + (f", {e['n_port_12m']} of them to {port}" if e["n_port_12m"] else ""))
     elif e["n_12m"]:
-        parts.append(f"Exported HS {hs} {_times(e['n_12m'], 'time')} in the last 12 months (not yet to {dest})")
+        parts.append(f"Exported HS {hs} {_times(e['n_12m'], 'time')} in the last 12 months" + (f" (not yet to {dest})" if dest else ""))
     elif e["n_all"]:
         parts.append(f"Exported HS {hs} {_times(e['n_all'], 'time')} before, last on {e['last_shipment']}")
     if e["listings"]:
@@ -179,11 +179,11 @@ def gather(item, rfq, buyer_entity=None, as_of=None, include_off_platform=False)
     excluded = set(rfq["excluded_origins"])
     candidates = []
     for e in evidence:
-        # evidence left after removing excluded-origin goods: a shipment, or a listing not of an excluded origin
-        has_evidence = e["n_all"] > 0 or any(l["origin"] not in excluded for l in e["listings"])
-        # a listing with no stated origin from a seller based in an excluded country isn't evidence either
-        only_excluded_country = not e["n_all"] and e["country"] in excluded and not any(l["origin"] for l in e["listings"])
-        if has_evidence and not only_excluded_country:
+        # evidence left after removing excluded-origin goods: a shipment, or a listing not of an excluded origin.
+        # A listing that states no origin is taken to be of the seller's own country (in this data no stated
+        # listing origin differs from the seller's country: 0 of 885).
+        e["listings"] = [l for l in e["listings"] if (l["origin"] or e["country"]) not in excluded]
+        if e["n_all"] > 0 or e["listings"]:
             candidates.append(e)
     return candidates
 

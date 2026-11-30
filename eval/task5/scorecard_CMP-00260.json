@@ -1,0 +1,382 @@
+{
+ "identity": {
+  "entity_id": "ENT-00260",
+  "name": "MAA KHODIYAR DIAMONDS INDUSTRIES (P) LTD",
+  "country": "IN",
+  "country_name": "India",
+  "type": "MANUFACTURER",
+  "on_platform": true,
+  "certifications": [],
+  "registrations": [
+   {
+    "company_type": "Manufacturer & Exporter",
+    "website": null,
+    "company_id": "CMP-00260",
+    "city": "New Delhi",
+    "employee_range": "1-10",
+    "name": "Maa Khodiyar Diamonds Industries Pvt Ltd",
+    "registered_on": "2026-03-18",
+    "year_established": "1976"
+   },
+   {
+    "company_type": "Supplier",
+    "website": "maakhodiyardiamonds.com",
+    "company_id": "CMP-02827",
+    "city": "New Delhi",
+    "employee_range": null,
+    "name": "MAA KHODIYAR DIAMONDS INDUSTRIES (P) LTD",
+    "registered_on": "2025-05-09",
+    "year_established": null
+   }
+  ]
+ },
+ "exports": [
+  {
+   "shipment_id": "SHP-0000017",
+   "date": "2025-11-09",
+   "value_usd": 870262.77,
+   "origin": "IN",
+   "destination": "GB",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "EXT-c8ce134b31",
+   "buyer": "Windsor Gems Ltd",
+   "buyer_on_platform": false,
+   "buyer_country": "GB"
+  },
+  {
+   "shipment_id": "SHP-0000022",
+   "date": "2026-05-16",
+   "value_usd": 3218651.41,
+   "origin": "IN",
+   "destination": "AE",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "ENT-00739",
+   "buyer": "Gulf Star Trading FZE",
+   "buyer_on_platform": true,
+   "buyer_country": "AE"
+  },
+  {
+   "shipment_id": "SHP-0000018",
+   "date": "2026-07-05",
+   "value_usd": 2039884.43,
+   "origin": "IN",
+   "destination": "AE",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "ENT-03218",
+   "buyer": "Al Shams Distributors LLC",
+   "buyer_on_platform": true,
+   "buyer_country": "AE"
+  },
+  {
+   "shipment_id": "SHP-0000020",
+   "date": "2025-05-04",
+   "value_usd": 312795.34,
+   "origin": "IN",
+   "destination": "AE",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "ENT-00739",
+   "buyer": "Gulf Star Trading FZE",
+   "buyer_on_platform": true,
+   "buyer_country": "AE"
+  },
+  {
+   "shipment_id": "SHP-0000013",
+   "date": "2026-03-20",
+   "value_usd": 5559494.16,
+   "origin": "IN",
+   "destination": "AE",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "ENT-03218",
+   "buyer": "Al Shams Distributors LLC",
+   "buyer_on_platform": true,
+   "buyer_country": "AE"
+  },
+  {
+   "shipment_id": "SHP-0000015",
+   "date": "2026-02-01",
+   "value_usd": 1532231.59,
+   "origin": "IN",
+   "destination": "AE",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "ENT-00739",
+   "buyer": "Gulf Star Trading FZE",
+   "buyer_on_platform": true,
+   "buyer_country": "AE"
+  },
+  {
+   "shipment_id": "SHP-0000021",
+   "date": "2025-02-07",
+   "value_usd": 821010.42,
+   "origin": "IN",
+   "destination": "IT",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "EXT-7797b456b4",
+   "buyer": "ROSSI GIOIELLI DISTRIBUZIONE SRL",
+   "buyer_on_platform": false,
+   "buyer_country": "IT"
+  },
+  {
+   "shipment_id": "SHP-0000016",
+   "date": "2025-08-30",
+   "value_usd": 3327063.12,
+   "origin": "IN",
+   "destination": "AE",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "ENT-00739",
+   "buyer": "Gulf Star Trading FZE",
+   "buyer_on_platform": true,
+   "buyer_country": "AE"
+  },
+  {
+   "shipment_id": "SHP-0000012",
+   "date": "2025-05-06",
+   "value_usd": 794942.22,
+   "origin": "IN",
+   "destination": "IT",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "EXT-7797b456b4",
+   "buyer": "ROSSI GIOIELLI DISTRIBUZIONE SRL",
+   "buyer_on_platform": false,
+   "buyer_country": "IT"
+  },
+  {
+   "shipment_id": "SHP-0000014",
+   "date": "2025-07-05",
+   "value_usd": 4664486.04,
+   "origin": "IN",
+   "destination": "GB",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "ENT-03365",
+   "buyer": "Mercia Supplies Ltd",
+   "buyer_on_platform": true,
+   "buyer_country": "GB"
+  },
+  {
+   "shipment_id": "SHP-0000019",
+   "date": "2026-01-14",
+   "value_usd": 1472952.04,
+   "origin": "IN",
+   "destination": "GB",
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "buyer_id": "EXT-c8ce134b31",
+   "buyer": "Windsor Gems Ltd",
+   "buyer_on_platform": false,
+   "buyer_country": "GB"
+  }
+ ],
+ "imports": [],
+ "export_value": 24613773.539999995,
+ "import_value": 0.0,
+ "listings": [
+  {
+   "product_id": "PRD-000005",
+   "title": "Polished diamonds - Bulk Supply",
+   "hs6": "710239",
+   "price_min": 186.21,
+   "price_max": 242.61,
+   "unit": "CT",
+   "listed_on": "2026-08-17"
+  },
+  {
+   "product_id": "PRD-000006",
+   "title": "Best Price Loose natural diamonds (OEM available)",
+   "hs6": "710239",
+   "price_min": 184.57,
+   "price_max": 245.01,
+   "unit": "CT",
+   "listed_on": "2026-08-03"
+  }
+ ],
+ "platform": {
+  "chat_requests_received": 1,
+  "chats_accepted": 0,
+  "chats_rejected": 0,
+  "quotations_sent": 0,
+  "profile_views_received": 2,
+  "product_views_received": 0,
+  "rfqs_answered": 1,
+  "rfq_examples": [
+   "RFQ-0378"
+  ],
+  "rfqs_posted": 0
+ },
+ "data_end": "2026-09-30",
+ "country_names": {
+  "AE": "United Arab Emirates",
+  "BD": "Bangladesh",
+  "BR": "Brazil",
+  "CN": "China",
+  "DE": "Germany",
+  "EG": "Egypt",
+  "GB": "United Kingdom",
+  "ID": "Indonesia",
+  "IN": "India",
+  "IT": "Italy",
+  "KE": "Kenya",
+  "LK": "Sri Lanka",
+  "MY": "Malaysia",
+  "PK": "Pakistan",
+  "SA": "Saudi Arabia",
+  "TR": "Turkey",
+  "US": "United States",
+  "VN": "Vietnam",
+  "ZA": "South Africa"
+ },
+ "history": [
+  {
+   "quarter": "2025Q1",
+   "shipments": 1,
+   "value_usd": 821010.42
+  },
+  {
+   "quarter": "2025Q2",
+   "shipments": 2,
+   "value_usd": 1107737.56
+  },
+  {
+   "quarter": "2025Q3",
+   "shipments": 2,
+   "value_usd": 7991549.16
+  },
+  {
+   "quarter": "2025Q4",
+   "shipments": 1,
+   "value_usd": 870262.77
+  },
+  {
+   "quarter": "2026Q1",
+   "shipments": 3,
+   "value_usd": 8564677.790000001
+  },
+  {
+   "quarter": "2026Q2",
+   "shipments": 1,
+   "value_usd": 3218651.41
+  },
+  {
+   "quarter": "2026Q3",
+   "shipments": 1,
+   "value_usd": 2039884.43
+  }
+ ],
+ "buyers": [
+  {
+   "buyer_id": "ENT-00739",
+   "buyer": "Gulf Star Trading FZE",
+   "buyer_country": "AE",
+   "buyer_on_platform": true,
+   "shipments": 4,
+   "value_usd": 8390741.46,
+   "share_of_value": 0.34089618344640066
+  },
+  {
+   "buyer_id": "ENT-03218",
+   "buyer": "Al Shams Distributors LLC",
+   "buyer_country": "AE",
+   "buyer_on_platform": true,
+   "shipments": 2,
+   "value_usd": 7599378.59,
+   "share_of_value": 0.30874496255725287
+  },
+  {
+   "buyer_id": "ENT-03365",
+   "buyer": "Mercia Supplies Ltd",
+   "buyer_country": "GB",
+   "buyer_on_platform": true,
+   "shipments": 1,
+   "value_usd": 4664486.04,
+   "share_of_value": 0.1895071486060321
+  },
+  {
+   "buyer_id": "EXT-c8ce134b31",
+   "buyer": "Windsor Gems Ltd",
+   "buyer_country": "GB",
+   "buyer_on_platform": false,
+   "shipments": 2,
+   "value_usd": 2343214.81,
+   "share_of_value": 0.09519933244660869
+  },
+  {
+   "buyer_id": "EXT-7797b456b4",
+   "buyer": "ROSSI GIOIELLI DISTRIBUZIONE SRL",
+   "buyer_country": "IT",
+   "buyer_on_platform": false,
+   "shipments": 2,
+   "value_usd": 1615952.6400000001,
+   "share_of_value": 0.0656523729437059
+  }
+ ],
+ "destinations": [
+  {
+   "destination": "AE",
+   "country": "United Arab Emirates",
+   "shipments": 6,
+   "value_usd": 15990120.05,
+   "share_of_value": 0.6496411460036535
+  },
+  {
+   "destination": "GB",
+   "country": "United Kingdom",
+   "shipments": 3,
+   "value_usd": 7007700.85,
+   "share_of_value": 0.2847064810526408
+  },
+  {
+   "destination": "IT",
+   "country": "Italy",
+   "shipments": 2,
+   "value_usd": 1615952.6400000001,
+   "share_of_value": 0.0656523729437059
+  }
+ ],
+ "origins": [
+  {
+   "origin": "IN",
+   "country": "India",
+   "shipments": 11,
+   "value_usd": 24613773.539999995,
+   "share_of_value": 1.0
+  }
+ ],
+ "products_shipped": [
+  {
+   "hs6": "710239",
+   "hs_description": "Diamonds, non-industrial, worked (cut and polished), not mounted or set",
+   "shipments": 11,
+   "value_usd": 24613773.539999995,
+   "share_of_value": 1.0
+  }
+ ],
+ "suppliers": [],
+ "flags": [
+  {
+   "flag": "Customer concentration",
+   "level": "OK",
+   "finding": "34% of export value (US$8,390,741 of US$24,613,774) went to one buyer, Gulf Star Trading FZE.",
+   "evidence": "SHP-0000022, SHP-0000020, SHP-0000015"
+  },
+  {
+   "flag": "Trading vs manufacturing",
+   "level": "OK",
+   "finding": "Manufacturer: its shipments are goods of its own country. Declared: Manufacturer & Exporter, Supplier. 0% of its export shipments carry goods produced outside India.",
+   "evidence": "SHP-0000017, SHP-0000022"
+  },
+  {
+   "flag": "Inconsistent registrations",
+   "level": "MEDIUM",
+   "finding": "2 registrations declare different types: Manufacturer & Exporter, Supplier.",
+   "evidence": "CMP-00260, CMP-02827"
+  }
+ ]
+}

@@ -1,0 +1,690 @@
+{
+ "rfq": {
+  "rfq_id": "RFQ-0052",
+  "buyer_company_id": "CMP-01501",
+  "created_at": "2026-09-02T21:56:58",
+  "status": "closed",
+  "text": "Requirement: grey portland cement\nQty - 9,140 metric tons\nPort - BDCGP\nTerms - DAP\nCerts - ISO 14001 certification required.\nOrigin - Prefer Egypt or Turkey origin. United Arab Emirates origin not acceptable.\nShipment: Need by October 2026."
+ },
+ "parsed": {
+  "items": [
+   {
+    "product": "grey portland cement",
+    "hs6": "252329",
+    "confidence": 1.0,
+    "method": "model",
+    "alternatives": [
+     [
+      "252329",
+      1.0
+     ],
+     [
+      "310210",
+      0.0
+     ],
+     [
+      "100630",
+      0.0
+     ]
+    ],
+    "quantity": 9140.0,
+    "unit": "metric tons",
+    "quantity_canonical": 9140000.0,
+    "canonical_unit": "KG",
+    "quantity_text": "9,140 metric tons"
+   }
+  ],
+  "destination": {
+   "text": "BDCGP",
+   "kind": "port",
+   "port": "Chittagong",
+   "country_iso": "BD"
+  },
+  "destination_country": "BD",
+  "incoterm": "DAP",
+  "certifications": [
+   "ISO 14001"
+  ],
+  "preferred_origins": [
+   "EG",
+   "TR"
+  ],
+  "excluded_origins": [
+   "AE"
+  ],
+  "export_experience_to": null,
+  "target_price": null,
+  "frequency": null,
+  "missing": []
+ },
+ "results": [
+  {
+   "item": {
+    "product": "grey portland cement",
+    "hs6": "252329",
+    "confidence": 1.0,
+    "method": "model",
+    "alternatives": [
+     [
+      "252329",
+      1.0
+     ],
+     [
+      "310210",
+      0.0
+     ],
+     [
+      "100630",
+      0.0
+     ]
+    ],
+    "quantity": 9140.0,
+    "unit": "metric tons",
+    "quantity_canonical": 9140000.0,
+    "canonical_unit": "KG",
+    "quantity_text": "9,140 metric tons"
+   },
+   "sellers": [
+    {
+     "entity_id": "ENT-02345",
+     "name": "Bach Dang Cement Company Limited",
+     "country": "VN",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "ISO 14001"
+     ],
+     "company_ids": [
+      "CMP-02345"
+     ],
+     "n_all": 26,
+     "n_12m": 13,
+     "n_dest_12m": 10,
+     "n_dest_all": 21,
+     "n_port_12m": 5,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "VN"
+     ],
+     "qty_12m": 156111584.0,
+     "last_shipment": "2026-09-18",
+     "lane_shipments": [
+      "SHP-0024579",
+      "SHP-0024584",
+      "SHP-0024583"
+     ],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-003429",
+       "price_min": 0.038119999999999994,
+       "title": "Export Quality Grey portland cement",
+       "price_max": 0.048060000000000005
+      },
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-003428",
+       "price_min": 0.03805,
+       "title": "Best Price Grey portland cement for Export",
+       "price_max": 0.04507
+      },
+      {
+       "unit": "KG",
+       "origin": "VN",
+       "id": "PRD-003427",
+       "price_min": 0.038520000000000006,
+       "title": "OPC 42.5 cement | Vietnam Origin",
+       "price_max": 0.046729999999999994
+      }
+     ],
+     "rfqs_answered": 2,
+     "chats_in": 0,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.8189,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.865,
+      "lane": 0.935,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.25
+     },
+     "explanation": "Exported HS 252329 to Bangladesh 10 times in the last 12 months, 5 of them to Chittagong. Lists \u201cExport Quality Grey portland cement\u201d at US$0.04\u20130.05/KG. Holds ISO 14001. Shipped 156,112 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs."
+    },
+    {
+     "entity_id": "ENT-03091",
+     "name": "Arslan \u00c7imento San. ve Tic. A.\u015e.",
+     "country": "TR",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "ISO 14001"
+     ],
+     "company_ids": [
+      "CMP-03091"
+     ],
+     "n_all": 17,
+     "n_12m": 7,
+     "n_dest_12m": 6,
+     "n_dest_all": 15,
+     "n_port_12m": 6,
+     "n_preferred": 17,
+     "n_excluded": 0,
+     "origins": [
+      "TR"
+     ],
+     "qty_12m": 98833495.0,
+     "last_shipment": "2026-07-29",
+     "lane_shipments": [
+      "SHP-0026148",
+      "SHP-0026159",
+      "SHP-0026150"
+     ],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-003667",
+       "price_min": 0.03626,
+       "title": "Wholesale OPC 42.5 cement for Export",
+       "price_max": 0.04523
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 0,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.7803,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.735,
+      "lane": 0.759,
+      "origin": 1.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.0
+     },
+     "explanation": "Exported HS 252329 to Bangladesh 6 times in the last 12 months, 6 of them to Chittagong. Lists \u201cWholesale OPC 42.5 cement for Export\u201d at US$0.04\u20130.05/KG. 100% of its shipments are of Turkey origin (preferred). Holds ISO 14001. Shipped 98,833 MT of it in the last 12 months."
+    },
+    {
+     "entity_id": "ENT-03163",
+     "name": "Demir \u00c7imento San. ve Tic. Ltd. \u015eti.",
+     "country": "TR",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "CE",
+      "ISO 14001"
+     ],
+     "company_ids": [
+      "CMP-03163"
+     ],
+     "n_all": 5,
+     "n_12m": 2,
+     "n_dest_12m": 2,
+     "n_dest_all": 3,
+     "n_port_12m": 1,
+     "n_preferred": 5,
+     "n_excluded": 0,
+     "origins": [
+      "TR"
+     ],
+     "qty_12m": 23559630.0,
+     "last_shipment": "2026-07-28",
+     "lane_shipments": [
+      "SHP-0008072",
+      "SHP-0008071",
+      "SHP-0008070"
+     ],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-001086",
+       "price_min": 0.039009999999999996,
+       "title": "Wholesale Ordinary portland cement OPC 53 - Bulk Supply",
+       "price_max": 0.05472
+      },
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-001085",
+       "price_min": 0.04177,
+       "title": "OPC 42.5 cement - Bulk Supply",
+       "price_max": 0.05625
+      },
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-001084",
+       "price_min": 0.03976,
+       "title": "Wholesale OPC 42.5 cement for Export",
+       "price_max": 0.053840000000000006
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 4,
+     "chats_accepted": 3,
+     "shipments_to_buyer": 0,
+     "score": 0.5917,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.506,
+      "lane": 0.428,
+      "origin": 1.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.375
+     },
+     "explanation": "Exported HS 252329 to Bangladesh 2 times in the last 12 months, 1 of them to Chittagong. Lists \u201cWholesale Ordinary portland cement OPC 53 - Bulk Supply\u201d at US$0.04\u20130.05/KG. 100% of its shipments are of Turkey origin (preferred). Holds ISO 14001. Shipped 23,560 MT of it in the last 12 months. On the platform: accepted 3 of 4 chat requests."
+    },
+    {
+     "entity_id": "ENT-04467",
+     "name": "K\u0131l\u0131\u00e7 Seramik San. ve Tic. Ltd. \u015eti.",
+     "country": "TR",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "ISO 14001"
+     ],
+     "company_ids": [
+      "CMP-04467"
+     ],
+     "n_all": 2,
+     "n_12m": 2,
+     "n_dest_12m": 2,
+     "n_dest_all": 2,
+     "n_port_12m": 0,
+     "n_preferred": 2,
+     "n_excluded": 0,
+     "origins": [
+      "TR"
+     ],
+     "qty_12m": 23447230.0,
+     "last_shipment": "2026-07-29",
+     "lane_shipments": [
+      "SHP-0005942",
+      "SHP-0005941"
+     ],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-000781",
+       "price_min": 0.03793,
+       "title": "High Quality OPC 42.5 cement for Export",
+       "price_max": 0.047810000000000005
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 6,
+     "chats_accepted": 4,
+     "shipments_to_buyer": 0,
+     "score": 0.5899,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.506,
+      "lane": 0.428,
+      "origin": 1.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.333
+     },
+     "explanation": "Exported HS 252329 to Bangladesh 2 times in the last 12 months. Lists \u201cHigh Quality OPC 42.5 cement for Export\u201d at US$0.04\u20130.05/KG. 100% of its shipments are of Turkey origin (preferred). Holds ISO 14001. Shipped 23,447 MT of it in the last 12 months. On the platform: accepted 4 of 6 chat requests."
+    },
+    {
+     "entity_id": "ENT-04968",
+     "name": "Delta Ceramics S.A.E.",
+     "country": "EG",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "ISO 14001",
+      "ISO 9001",
+      "CE"
+     ],
+     "company_ids": [
+      "CMP-04968"
+     ],
+     "n_all": 19,
+     "n_12m": 7,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 19,
+     "n_excluded": 0,
+     "origins": [
+      "EG"
+     ],
+     "qty_12m": 87502216.0,
+     "last_shipment": "2026-07-09",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": "EG",
+       "id": "PRD-002030",
+       "price_min": 0.039869999999999996,
+       "title": "High Quality Ordinary portland cement OPC 53 | Egypt Origin",
+       "price_max": 0.047060000000000005
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 2,
+     "chats_accepted": 2,
+     "shipments_to_buyer": 0,
+     "score": 0.4851,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.735,
+      "lane": 0.0,
+      "origin": 1.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.5
+     },
+     "explanation": "Exported HS 252329 7 times in the last 12 months (not yet to Bangladesh). Lists \u201cHigh Quality Ordinary portland cement OPC 53 | Egypt Origin\u201d at US$0.04\u20130.05/KG. 100% of its shipments are of Egypt origin (preferred). Holds ISO 14001. Shipped 87,502 MT of it in the last 12 months. On the platform: accepted 2 of 2 chat requests."
+    },
+    {
+     "entity_id": "ENT-02588",
+     "name": "\u00c7elik Seramik San. ve Tic. Ltd. \u015eti.",
+     "country": "TR",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "ISO 14001",
+      "ISO 9001"
+     ],
+     "company_ids": [
+      "CMP-02588"
+     ],
+     "n_all": 4,
+     "n_12m": 3,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 4,
+     "n_excluded": 0,
+     "origins": [
+      "TR"
+     ],
+     "qty_12m": 39273240.0,
+     "last_shipment": "2026-09-30",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-002291",
+       "price_min": 0.04125,
+       "title": "Grey portland cement",
+       "price_max": 0.05075
+      }
+     ],
+     "rfqs_answered": 1,
+     "chats_in": 0,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.4237,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.573,
+      "lane": 0.0,
+      "origin": 1.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.158
+     },
+     "explanation": "Exported HS 252329 3 times in the last 12 months (not yet to Bangladesh). Lists \u201cGrey portland cement\u201d at US$0.04\u20130.05/KG. 100% of its shipments are of Turkey origin (preferred). Holds ISO 14001. Shipped 39,273 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ."
+    },
+    {
+     "entity_id": "ENT-01778",
+     "name": "Tan Thanh Cement Joint Stock Company",
+     "country": "VN",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "ISO 14001"
+     ],
+     "company_ids": [
+      "CMP-01778"
+     ],
+     "n_all": 28,
+     "n_12m": 8,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "VN"
+     ],
+     "qty_12m": 139066480.0,
+     "last_shipment": "2026-07-29",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": "VN",
+       "id": "PRD-003592",
+       "price_min": 0.037520000000000005,
+       "title": "Portland cement in 50kg bags | Vietnam Origin",
+       "price_max": 0.0465
+      },
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-003593",
+       "price_min": 0.03889,
+       "title": "Wholesale Portland cement in 50kg bags",
+       "price_max": 0.05218
+      },
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-003594",
+       "price_min": 0.03972,
+       "title": "Ordinary portland cement OPC 53 - Bulk Supply",
+       "price_max": 0.04782
+      }
+     ],
+     "rfqs_answered": 3,
+     "chats_in": 1,
+     "chats_accepted": 1,
+     "shipments_to_buyer": 0,
+     "score": 0.4229,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.762,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.815
+     },
+     "explanation": "Exported HS 252329 8 times in the last 12 months (not yet to Bangladesh). Lists \u201cPortland cement in 50kg bags | Vietnam Origin\u201d at US$0.04\u20130.05/KG. Holds ISO 14001. Shipped 139,066 MT of it in the last 12 months. On the platform: answered 3 earlier RFQs, accepted 1 of 1 chat request."
+    },
+    {
+     "entity_id": "ENT-02476",
+     "name": "Jai Vinayak Granite & Marble Impex",
+     "country": "IN",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "BIS",
+      "ISO 14001"
+     ],
+     "company_ids": [
+      "CMP-02476"
+     ],
+     "n_all": 10,
+     "n_12m": 6,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "IN"
+     ],
+     "qty_12m": 104731400.0,
+     "last_shipment": "2026-08-11",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-002086",
+       "price_min": 0.04079,
+       "title": "High Quality Ordinary portland cement OPC 53 (OEM available)",
+       "price_max": 0.049159999999999995
+      },
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-002085",
+       "price_min": 0.03908,
+       "title": "Wholesale Grey portland cement",
+       "price_max": 0.05286
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 0,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.3718,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.703,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.0
+     },
+     "explanation": "Exported HS 252329 6 times in the last 12 months (not yet to Bangladesh). Lists \u201cWholesale Grey portland cement\u201d at US$0.04\u20130.05/KG. Holds ISO 14001. Shipped 104,731 MT of it in the last 12 months."
+    },
+    {
+     "entity_id": "ENT-02137",
+     "name": "Thanh Cong Cement Company Limited",
+     "country": "VN",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "ISO 14001"
+     ],
+     "company_ids": [
+      "CMP-02137"
+     ],
+     "n_all": 9,
+     "n_12m": 1,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "VN"
+     ],
+     "qty_12m": 26005210.0,
+     "last_shipment": "2026-07-24",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": "VN",
+       "id": "PRD-002614",
+       "price_min": 0.03743,
+       "title": "Premium Portland cement in 50kg bags | Vietnam Origin",
+       "price_max": 0.04591
+      }
+     ],
+     "rfqs_answered": 2,
+     "chats_in": 2,
+     "chats_accepted": 2,
+     "shipments_to_buyer": 0,
+     "score": 0.3179,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.412,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.75
+     },
+     "explanation": "Exported HS 252329 1 time in the last 12 months (not yet to Bangladesh). Lists \u201cPremium Portland cement in 50kg bags | Vietnam Origin\u201d at US$0.04\u20130.05/KG. Holds ISO 14001. Shipped 26,005 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 2 of 2 chat requests."
+    },
+    {
+     "entity_id": "ENT-03499",
+     "name": "Sao Mai Cement Company Limited",
+     "country": "VN",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "CE",
+      "ISO 14001",
+      "BIS"
+     ],
+     "company_ids": [
+      "CMP-03499"
+     ],
+     "n_all": 5,
+     "n_12m": 1,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "VN"
+     ],
+     "qty_12m": 15411780.0,
+     "last_shipment": "2026-02-28",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-003915",
+       "price_min": 0.04195,
+       "title": "High Quality Ordinary portland cement OPC 53",
+       "price_max": 0.05788
+      },
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-003916",
+       "price_min": 0.0385,
+       "title": "High Quality Ordinary portland cement OPC 53 (OEM available)",
+       "price_max": 0.0499
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 0,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.2867,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.412,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 1.0,
+      "capacity": 1.0,
+      "responsiveness": 0.0
+     },
+     "explanation": "Exported HS 252329 1 time in the last 12 months (not yet to Bangladesh). Lists \u201cHigh Quality Ordinary portland cement OPC 53\u201d at US$0.04\u20130.06/KG. Holds ISO 14001. Shipped 15,412 MT of it in the last 12 months."
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "buyer_entity": "ENT-01501",
+ "ms": 18
+}

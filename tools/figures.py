@@ -44,7 +44,7 @@ fig.savefig(DOCS + "example_graph.png", dpi=170, bbox_inches="tight"); plt.close
 # ---------------------------------------------------------------- 2. the approach as steps
 STEPS = [("1", "Clean up\nthe data", True), ("2", "Recognise\nthe same\ncompany", True), ("3", "Give products\ncustoms\ncodes", True),
          ("4", "Build the\nmap (graph)", True), ("5", "Answer\nbusiness\nquestions", True),
-         ("6", "Match buyer\nrequests to\nsellers", True), ("7", "AI sourcing\nassistant", False)]
+         ("6", "Match buyer\nrequests to\nsellers", True), ("7", "AI sourcing\nassistant", True)]
 fig, ax = plt.subplots(figsize=(13, 2.9))
 w, gap = 1.62, 0.28
 for i, (num, text, done) in enumerate(STEPS):

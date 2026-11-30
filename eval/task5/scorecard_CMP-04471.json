@@ -1,0 +1,410 @@
+{
+ "identity": {
+  "entity_id": "ENT-04471",
+  "name": "Langkawi Trading Sdn Bhd",
+  "country": "MY",
+  "country_name": "Malaysia",
+  "type": "TRADER",
+  "on_platform": true,
+  "certifications": [
+   "Kosher"
+  ],
+  "registrations": [
+   {
+    "company_type": "Trading Company",
+    "website": "https://www.langkawitrading.my",
+    "company_id": "CMP-04471",
+    "city": "Shah Alam",
+    "employee_range": "11-50",
+    "name": "Langkawi Trading Sdn Bhd",
+    "registered_on": "2025-10-11",
+    "year_established": "2003"
+   }
+  ]
+ },
+ "exports": [
+  {
+   "shipment_id": "SHP-0028702",
+   "date": "2026-09-18",
+   "value_usd": 368744.97,
+   "origin": "VN",
+   "destination": "US",
+   "hs6": "090411",
+   "hs_description": "Pepper of the genus Piper, neither crushed nor ground",
+   "buyer_id": "ENT-00794",
+   "buyer": "Prairie Commodities Trading Inc.",
+   "buyer_on_platform": true,
+   "buyer_country": "US"
+  },
+  {
+   "shipment_id": "SHP-0028703",
+   "date": "2025-07-24",
+   "value_usd": 2881777.24,
+   "origin": "MY",
+   "destination": "EG",
+   "hs6": "080131",
+   "hs_description": "Cashew nuts, fresh or dried, in shell",
+   "buyer_id": "ENT-04005",
+   "buyer": "Misr Star Provisions for Import & Export",
+   "buyer_on_platform": true,
+   "buyer_country": "EG"
+  },
+  {
+   "shipment_id": "SHP-0028699",
+   "date": "2025-07-21",
+   "value_usd": 975827.6,
+   "origin": "MY",
+   "destination": "IN",
+   "hs6": "080131",
+   "hs_description": "Cashew nuts, fresh or dried, in shell",
+   "buyer_id": "EXT-02a38fbb65",
+   "buyer": "SHREE GAYATRI IMPORTS PVT LTD",
+   "buyer_on_platform": false,
+   "buyer_country": "IN"
+  },
+  {
+   "shipment_id": "SHP-0028701",
+   "date": "2026-02-16",
+   "value_usd": 297892.34,
+   "origin": "VN",
+   "destination": "US",
+   "hs6": "090411",
+   "hs_description": "Pepper of the genus Piper, neither crushed nor ground",
+   "buyer_id": "ENT-00584",
+   "buyer": "Northstar Provisions Inc.",
+   "buyer_on_platform": true,
+   "buyer_country": "US"
+  },
+  {
+   "shipment_id": "SHP-0028694",
+   "date": "2025-08-22",
+   "value_usd": 969056.76,
+   "origin": "MY",
+   "destination": "IN",
+   "hs6": "080131",
+   "hs_description": "Cashew nuts, fresh or dried, in shell",
+   "buyer_id": "EXT-02a38fbb65",
+   "buyer": "SHREE GAYATRI IMPORTS PVT LTD",
+   "buyer_on_platform": false,
+   "buyer_country": "IN"
+  },
+  {
+   "shipment_id": "SHP-0028695",
+   "date": "2025-09-20",
+   "value_usd": 278858.16,
+   "origin": "MY",
+   "destination": "US",
+   "hs6": "090411",
+   "hs_description": "Pepper of the genus Piper, neither crushed nor ground",
+   "buyer_id": "EXT-010adc6adb",
+   "buyer": "Union Foods L.L.C.",
+   "buyer_on_platform": false,
+   "buyer_country": "US"
+  },
+  {
+   "shipment_id": "SHP-0028693",
+   "date": "2026-09-22",
+   "value_usd": 411113.26,
+   "origin": "BR",
+   "destination": "US",
+   "hs6": "090411",
+   "hs_description": "Pepper of the genus Piper, neither crushed nor ground",
+   "buyer_id": "ENT-00584",
+   "buyer": "Northstar Provisions Inc.",
+   "buyer_on_platform": true,
+   "buyer_country": "US"
+  },
+  {
+   "shipment_id": "SHP-0028700",
+   "date": "2025-05-31",
+   "value_usd": 630015.54,
+   "origin": "BR",
+   "destination": "US",
+   "hs6": "090411",
+   "hs_description": "Pepper of the genus Piper, neither crushed nor ground",
+   "buyer_id": "ENT-00584",
+   "buyer": "Northstar Provisions Inc.",
+   "buyer_on_platform": true,
+   "buyer_country": "US"
+  }
+ ],
+ "imports": [
+  {
+   "shipment_id": "SHP-0040369",
+   "date": "2025-02-10",
+   "value_usd": 200322.18,
+   "hs6": "090411",
+   "origin": "BR",
+   "seller_id": "EXT-c94eadd1b8",
+   "seller": "ALMEIDA CARNES LTDA."
+  },
+  {
+   "shipment_id": "SHP-0040374",
+   "date": "2025-06-10",
+   "value_usd": 531291.42,
+   "hs6": "090411",
+   "origin": "BR",
+   "seller_id": "EXT-c94eadd1b8",
+   "seller": "ALMEIDA CARNES LTDA."
+  },
+  {
+   "shipment_id": "SHP-0034708",
+   "date": "2025-01-28",
+   "value_usd": 121023.88,
+   "hs6": "090411",
+   "origin": "ID",
+   "seller_id": "EXT-dbf5e6a491",
+   "seller": "Prairie Commodities Trading Corp."
+  },
+  {
+   "shipment_id": "SHP-0000617",
+   "date": "2026-05-22",
+   "value_usd": 128203.01,
+   "hs6": "090411",
+   "origin": "VN",
+   "seller_id": "ENT-01195",
+   "seller": "Tan Thanh Food Company Limited"
+  },
+  {
+   "shipment_id": "SHP-0000604",
+   "date": "2025-07-07",
+   "value_usd": 188814.96,
+   "hs6": "090411",
+   "origin": "VN",
+   "seller_id": "ENT-01195",
+   "seller": "Tan Thanh Food Company Limited"
+  }
+ ],
+ "export_value": 6813285.87,
+ "import_value": 1169655.4500000002,
+ "listings": [
+  {
+   "product_id": "PRD-004054",
+   "title": "High Quality White pepper whole - Bulk Supply",
+   "hs6": "090411",
+   "price_min": 3.7717199999999997,
+   "price_max": 5.43094,
+   "unit": "KG",
+   "listed_on": "2026-07-26"
+  },
+  {
+   "product_id": "PRD-004053",
+   "title": "High Quality RCN raw cashew nuts for Export",
+   "hs6": "080131",
+   "price_min": 0.9242100000000001,
+   "price_max": 1.14439,
+   "unit": "KG",
+   "listed_on": "2026-03-16"
+  },
+  {
+   "product_id": "PRD-004052",
+   "title": "Export Quality Whole black pepper 500 GL ASTA for Export",
+   "hs6": "090411",
+   "price_min": 3.73036,
+   "price_max": 5.2382,
+   "unit": "KG",
+   "listed_on": "2025-12-26"
+  }
+ ],
+ "platform": {
+  "chat_requests_received": 5,
+  "chats_accepted": 4,
+  "chats_rejected": 0,
+  "quotations_sent": 2,
+  "profile_views_received": 7,
+  "product_views_received": 1,
+  "rfqs_answered": 0,
+  "rfq_examples": [],
+  "rfqs_posted": 0
+ },
+ "data_end": "2026-09-30",
+ "country_names": {
+  "AE": "United Arab Emirates",
+  "BD": "Bangladesh",
+  "BR": "Brazil",
+  "CN": "China",
+  "DE": "Germany",
+  "EG": "Egypt",
+  "GB": "United Kingdom",
+  "ID": "Indonesia",
+  "IN": "India",
+  "IT": "Italy",
+  "KE": "Kenya",
+  "LK": "Sri Lanka",
+  "MY": "Malaysia",
+  "PK": "Pakistan",
+  "SA": "Saudi Arabia",
+  "TR": "Turkey",
+  "US": "United States",
+  "VN": "Vietnam",
+  "ZA": "South Africa"
+ },
+ "history": [
+  {
+   "quarter": "2025Q2",
+   "shipments": 1,
+   "value_usd": 630015.54
+  },
+  {
+   "quarter": "2025Q3",
+   "shipments": 4,
+   "value_usd": 5105519.76
+  },
+  {
+   "quarter": "2026Q1",
+   "shipments": 1,
+   "value_usd": 297892.34
+  },
+  {
+   "quarter": "2026Q3",
+   "shipments": 2,
+   "value_usd": 779858.23
+  }
+ ],
+ "buyers": [
+  {
+   "buyer_id": "ENT-04005",
+   "buyer": "Misr Star Provisions for Import & Export",
+   "buyer_country": "EG",
+   "buyer_on_platform": true,
+   "shipments": 1,
+   "value_usd": 2881777.24,
+   "share_of_value": 0.42296438091478467
+  },
+  {
+   "buyer_id": "EXT-02a38fbb65",
+   "buyer": "SHREE GAYATRI IMPORTS PVT LTD",
+   "buyer_country": "IN",
+   "buyer_on_platform": false,
+   "shipments": 2,
+   "value_usd": 1944884.3599999999,
+   "share_of_value": 0.2854546832628351
+  },
+  {
+   "buyer_id": "ENT-00584",
+   "buyer": "Northstar Provisions Inc.",
+   "buyer_country": "US",
+   "buyer_on_platform": true,
+   "shipments": 3,
+   "value_usd": 1339021.1400000001,
+   "share_of_value": 0.19653089060829326
+  },
+  {
+   "buyer_id": "ENT-00794",
+   "buyer": "Prairie Commodities Trading Inc.",
+   "buyer_country": "US",
+   "buyer_on_platform": true,
+   "shipments": 1,
+   "value_usd": 368744.97,
+   "share_of_value": 0.0541214587257587
+  },
+  {
+   "buyer_id": "EXT-010adc6adb",
+   "buyer": "Union Foods L.L.C.",
+   "buyer_country": "US",
+   "buyer_on_platform": false,
+   "shipments": 1,
+   "value_usd": 278858.16,
+   "share_of_value": 0.04092858648832828
+  }
+ ],
+ "destinations": [
+  {
+   "destination": "EG",
+   "country": "Egypt",
+   "shipments": 1,
+   "value_usd": 2881777.24,
+   "share_of_value": 0.42296438091478467
+  },
+  {
+   "destination": "US",
+   "country": "United States",
+   "shipments": 5,
+   "value_usd": 1986624.27,
+   "share_of_value": 0.2915809358223802
+  },
+  {
+   "destination": "IN",
+   "country": "India",
+   "shipments": 2,
+   "value_usd": 1944884.3599999999,
+   "share_of_value": 0.2854546832628351
+  }
+ ],
+ "origins": [
+  {
+   "origin": "MY",
+   "country": "Malaysia",
+   "shipments": 4,
+   "value_usd": 5105519.76,
+   "share_of_value": 0.749347650665948
+  },
+  {
+   "origin": "BR",
+   "country": "Brazil",
+   "shipments": 2,
+   "value_usd": 1041128.8,
+   "share_of_value": 0.15280861831796294
+  },
+  {
+   "origin": "VN",
+   "country": "Vietnam",
+   "shipments": 2,
+   "value_usd": 666637.31,
+   "share_of_value": 0.09784373101608902
+  }
+ ],
+ "products_shipped": [
+  {
+   "hs6": "080131",
+   "hs_description": "Cashew nuts, fresh or dried, in shell",
+   "shipments": 3,
+   "value_usd": 4826661.600000001,
+   "share_of_value": 0.7084190641776198
+  },
+  {
+   "hs6": "090411",
+   "hs_description": "Pepper of the genus Piper, neither crushed nor ground",
+   "shipments": 5,
+   "value_usd": 1986624.27,
+   "share_of_value": 0.2915809358223802
+  }
+ ],
+ "suppliers": [
+  {
+   "seller_id": "EXT-c94eadd1b8",
+   "seller": "ALMEIDA CARNES LTDA.",
+   "shipments": 2,
+   "value_usd": 731613.6000000001,
+   "share_of_value": 0.6254949694801148
+  },
+  {
+   "seller_id": "ENT-01195",
+   "seller": "Tan Thanh Food Company Limited",
+   "shipments": 2,
+   "value_usd": 317017.97,
+   "share_of_value": 0.27103534634921755
+  },
+  {
+   "seller_id": "EXT-dbf5e6a491",
+   "seller": "Prairie Commodities Trading Corp.",
+   "shipments": 1,
+   "value_usd": 121023.88,
+   "share_of_value": 0.10346968417066751
+  }
+ ],
+ "flags": [
+  {
+   "flag": "Customer concentration",
+   "level": "MEDIUM",
+   "finding": "42% of export value (US$2,881,777 of US$6,813,286) went to one buyer, Misr Star Provisions for Import & Export.",
+   "evidence": "SHP-0028703"
+  },
+  {
+   "flag": "Trading vs manufacturing",
+   "level": "INFO",
+   "finding": "Trader: sells goods made by others. Declared: Trading Company. 50% of its export shipments carry goods produced outside Malaysia; origins: Vietnam, Brazil; it also imports HS 090411, which it exports (re-export).",
+   "evidence": "SHP-0028702, SHP-0028701, SHP-0028693"
+  }
+ ]
+}

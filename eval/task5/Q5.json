@@ -1,0 +1,2361 @@
+{
+ "request": {
+  "text": "Who sells 1121 basmati rice and what is the going price by origin?",
+  "intent": [
+   "suppliers",
+   "prices"
+  ],
+  "items": [
+   {
+    "product": "1121 basmati rice",
+    "hs6": "100630",
+    "confidence": 1.0,
+    "method": "model",
+    "alternatives": [
+     [
+      "100630",
+      1.0
+     ],
+     [
+      "310210",
+      0.0
+     ],
+     [
+      "850440",
+      0.0
+     ]
+    ],
+    "quantity": null
+   }
+  ],
+  "destination": null,
+  "destination_country": null,
+  "certifications": [],
+  "preferred_origins": [],
+  "excluded_origins": [],
+  "require_lane": false,
+  "must_be": null,
+  "specs": [
+   "1121"
+  ],
+  "spec_words": [
+   "1121"
+  ],
+  "understood": [
+   [
+    "product",
+    "1121 basmati rice",
+    "1121 basmati rice"
+   ],
+   [
+    "HS code",
+    "100630",
+    "confidence 1.00, model"
+   ],
+   [
+    "grade / size",
+    "1121",
+    "1121"
+   ],
+   [
+    "question type",
+    "suppliers + prices",
+    ""
+   ]
+  ]
+ },
+ "suppliers": {
+  "hs6": "100630",
+  "sellers": [
+   {
+    "entity_id": "ENT-04642",
+    "name": "Modern Foods Impex",
+    "country": "IN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "FSSC 22000",
+     "USDA Organic"
+    ],
+    "company_ids": [
+     "CMP-04642"
+    ],
+    "n_all": 50,
+    "n_12m": 20,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-08",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000188",
+      "price_min": 0.3614,
+      "title": "Pusa basmati rice",
+      "price_max": 0.47343
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 3,
+    "chats_accepted": 3,
+    "shipments_to_buyer": 0,
+    "score": 0.3111,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.959,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.75
+    },
+    "spec_shipments": [
+     "SHP-0001658",
+     "SHP-0001618",
+     "SHP-0001656",
+     "SHP-0001646",
+     "SHP-0001627",
+     "SHP-0001633",
+     "SHP-0001629",
+     "SHP-0001645",
+     "SHP-0001624",
+     "SHP-0001620"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 100630 20 times in the last 12 months. Lists \u201cPusa basmati rice\u201d at US$0.36\u20130.47/KG. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. 10 shipments mention 1121.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000188",
+      "price_min": 0.3614,
+      "title": "Pusa basmati rice",
+      "price_max": 0.47343
+     }
+    ],
+    "receipts": [
+     "SHP-0001658",
+     "SHP-0001618",
+     "SHP-0001656",
+     "PRD-000188"
+    ]
+   },
+   {
+    "entity_id": "ENT-03782",
+    "name": "Tanjung Trading Sdn Bhd",
+    "country": "MY",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "BRCGS"
+    ],
+    "company_ids": [
+     "CMP-03782"
+    ],
+    "n_all": 25,
+    "n_12m": 12,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "MY"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-06",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004474",
+      "price_min": 0.37233999999999995,
+      "title": "High Quality IR64 parboiled rice 5% broken",
+      "price_max": 0.47326999999999997
+     }
+    ],
+    "rfqs_answered": 4,
+    "chats_in": 1,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2833,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.848,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.866
+    },
+    "spec_shipments": [
+     "SHP-0031129",
+     "SHP-0031111",
+     "SHP-0031093"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 100630 12 times in the last 12 months. Lists \u201cHigh Quality IR64 parboiled rice 5% broken\u201d at US$0.37\u20130.47/KG. On the platform: answered 4 earlier RFQs, accepted 1 of 1 chat request. 3 shipments mention 1121.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004474",
+      "price_min": 0.37233999999999995,
+      "title": "High Quality IR64 parboiled rice 5% broken",
+      "price_max": 0.47326999999999997
+     }
+    ],
+    "receipts": [
+     "SHP-0031129",
+     "SHP-0031111",
+     "SHP-0031093",
+     "PRD-004474"
+    ]
+   },
+   {
+    "entity_id": "ENT-01891",
+    "name": "Kingsway Food Distributors Ltd",
+    "country": "GB",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "USDA Organic",
+     "Halal"
+    ],
+    "company_ids": [
+     "CMP-01891",
+     "CMP-04026"
+    ],
+    "n_all": 16,
+    "n_12m": 12,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN",
+     "GB"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-07-24",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-005042",
+      "price_min": 0.38922,
+      "title": "Pusa basmati rice - Bulk Supply",
+      "price_max": 0.53238
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 3,
+    "chats_accepted": 3,
+    "shipments_to_buyer": 0,
+    "score": 0.2785,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.848,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.75
+    },
+    "spec_shipments": [
+     "SHP-0034736",
+     "SHP-0034726",
+     "SHP-0034741",
+     "SHP-0034749",
+     "SHP-0034730"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 100630 12 times in the last 12 months. Lists \u201cPusa basmati rice - Bulk Supply\u201d at US$0.39\u20130.53/KG. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. 5 shipments mention 1121.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-005042",
+      "price_min": 0.38922,
+      "title": "Pusa basmati rice - Bulk Supply",
+      "price_max": 0.53238
+     }
+    ],
+    "receipts": [
+     "SHP-0034736",
+     "SHP-0034726",
+     "SHP-0034741",
+     "PRD-005042"
+    ]
+   },
+   {
+    "entity_id": "ENT-03320",
+    "name": "Gulf Star General Trading LLC",
+    "country": "AE",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "Kosher",
+     "Halal"
+    ],
+    "company_ids": [
+     "CMP-03320"
+    ],
+    "n_all": 34,
+    "n_12m": 17,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "LK",
+     "AE"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-17",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004762",
+      "price_min": 0.39796,
+      "title": "High Quality Jasmine rice - Bulk Supply",
+      "price_max": 0.48719999999999997
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 4,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2693,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.923,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.0
+    },
+    "spec_shipments": [
+     "SHP-0033072",
+     "SHP-0033066",
+     "SHP-0033063",
+     "SHP-0033081",
+     "SHP-0033061",
+     "SHP-0033057",
+     "SHP-0033065",
+     "SHP-0033068",
+     "SHP-0033064",
+     "SHP-0033084"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 100630 17 times in the last 12 months. Lists \u201cHigh Quality Jasmine rice - Bulk Supply\u201d at US$0.40\u20130.49/KG. On the platform: accepted 0 of 4 chat requests. 10 shipments mention 1121.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004762",
+      "price_min": 0.39796,
+      "title": "High Quality Jasmine rice - Bulk Supply",
+      "price_max": 0.48719999999999997
+     }
+    ],
+    "receipts": [
+     "SHP-0033072",
+     "SHP-0033066",
+     "SHP-0033063",
+     "PRD-004762"
+    ]
+   },
+   {
+    "entity_id": "ENT-01426",
+    "name": "Prime Spices Pvt Ltd",
+    "country": "IN",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [],
+    "company_ids": [
+     "CMP-01426"
+    ],
+    "n_all": 23,
+    "n_12m": 11,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-01",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002629",
+      "price_min": 0.41616000000000003,
+      "title": "Jasmine rice - Bulk Supply",
+      "price_max": 0.5240900000000001
+     },
+     {
+      "unit": "KG",
+      "origin": "IN",
+      "id": "PRD-002628",
+      "price_min": 0.36321,
+      "title": "High Quality Sona masoori rice | India Origin",
+      "price_max": 0.43897
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002627",
+      "price_min": 0.40842,
+      "title": "Best Price Long grain white rice - Bulk Supply",
+      "price_max": 0.49482
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002630",
+      "price_min": 0.39861,
+      "title": "Wholesale Long grain parboiled rice (OEM available)",
+      "price_max": 0.54887
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 1,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2692,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.829,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.658
+    },
+    "spec_shipments": [
+     "SHP-0019075",
+     "SHP-0019079",
+     "SHP-0019074",
+     "SHP-0019089",
+     "SHP-0019091"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 100630 11 times in the last 12 months. Lists \u201cJasmine rice - Bulk Supply\u201d at US$0.42\u20130.52/KG. On the platform: answered 1 earlier RFQ, accepted 1 of 1 chat request. 5 shipments mention 1121.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002629",
+      "price_min": 0.41616000000000003,
+      "title": "Jasmine rice - Bulk Supply",
+      "price_max": 0.5240900000000001
+     },
+     {
+      "unit": "KG",
+      "origin": "IN",
+      "id": "PRD-002628",
+      "price_min": 0.36321,
+      "title": "High Quality Sona masoori rice | India Origin",
+      "price_max": 0.43897
+     }
+    ],
+    "receipts": [
+     "SHP-0019075",
+     "SHP-0019079",
+     "SHP-0019074",
+     "PRD-002629",
+     "PRD-002628"
+    ]
+   },
+   {
+    "entity_id": "ENT-02349",
+    "name": "Sao Mai Food Company Limited",
+    "country": "VN",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "Halal",
+     "ISO 22000"
+    ],
+    "company_ids": [
+     "CMP-02349"
+    ],
+    "n_all": 13,
+    "n_12m": 8,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "VN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-11",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": "VN",
+      "id": "PRD-001895",
+      "price_min": 0.39205,
+      "title": "1121 golden sella basmati rice | Vietnam Origin",
+      "price_max": 0.50419
+     }
+    ],
+    "rfqs_answered": 5,
+    "chats_in": 2,
+    "chats_accepted": 2,
+    "shipments_to_buyer": 0,
+    "score": 0.2601,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.762,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.908
+    },
+    "spec_shipments": [
+     "SHP-0013172",
+     "SHP-0013168"
+    ],
+    "spec_listings": [
+     "PRD-001895"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 100630 8 times in the last 12 months. Lists \u201c1121 golden sella basmati rice | Vietnam Origin\u201d at US$0.39\u20130.50/KG. On the platform: answered 5 earlier RFQs, accepted 2 of 2 chat requests. 2 shipments mention 1121. 1 listing mentions 1121.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": "VN",
+      "id": "PRD-001895",
+      "price_min": 0.39205,
+      "title": "1121 golden sella basmati rice | Vietnam Origin",
+      "price_max": 0.50419
+     }
+    ],
+    "receipts": [
+     "SHP-0013172",
+     "SHP-0013168",
+     "PRD-001895"
+    ]
+   },
+   {
+    "entity_id": "ENT-00321",
+    "name": "Nam Viet Seafood Company Limited",
+    "country": "VN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "HACCP",
+     "BRCGS"
+    ],
+    "company_ids": [
+     "CMP-00321",
+     "CMP-01273",
+     "CMP-03024"
+    ],
+    "n_all": 26,
+    "n_12m": 13,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "VN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-06",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002735",
+      "price_min": 0.37059,
+      "title": "Wholesale 1121 basmati rice (OEM available)",
+      "price_max": 0.49995999999999996
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002733",
+      "price_min": 0.37589999999999996,
+      "title": "High Quality Sona masoori rice",
+      "price_max": 0.44731
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 0,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2588,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.865,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.158
+    },
+    "spec_shipments": [
+     "SHP-0019802",
+     "SHP-0019805",
+     "SHP-0019794"
+    ],
+    "spec_listings": [
+     "PRD-002735"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 100630 13 times in the last 12 months. Lists \u201cWholesale 1121 basmati rice (OEM available)\u201d at US$0.37\u20130.50/KG. On the platform: answered 1 earlier RFQ. 3 shipments mention 1121. 1 listing mentions 1121.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002735",
+      "price_min": 0.37059,
+      "title": "Wholesale 1121 basmati rice (OEM available)",
+      "price_max": 0.49995999999999996
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002733",
+      "price_min": 0.37589999999999996,
+      "title": "High Quality Sona masoori rice",
+      "price_max": 0.44731
+     }
+    ],
+    "receipts": [
+     "SHP-0019802",
+     "SHP-0019805",
+     "SHP-0019794",
+     "PRD-002735",
+     "PRD-002733"
+    ]
+   },
+   {
+    "entity_id": "ENT-04000",
+    "name": "Shri Krishna Agri Foods LLP",
+    "country": "IN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [],
+    "company_ids": [
+     "CMP-04000"
+    ],
+    "n_all": 16,
+    "n_12m": 10,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-07-23",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002941",
+      "price_min": 0.40691000000000005,
+      "title": "Wholesale 1121 basmati rice - Bulk Supply",
+      "price_max": 0.53199
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002944",
+      "price_min": 0.36318,
+      "title": "Premium Long grain white rice",
+      "price_max": 0.47811000000000003
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 1,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2567,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.809,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.5
+    },
+    "spec_shipments": [
+     "SHP-0021040",
+     "SHP-0021020"
+    ],
+    "spec_listings": [
+     "PRD-002941"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 100630 10 times in the last 12 months. Lists \u201cWholesale 1121 basmati rice - Bulk Supply\u201d at US$0.41\u20130.53/KG. On the platform: accepted 1 of 1 chat request. 2 shipments mention 1121. 1 listing mentions 1121.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002941",
+      "price_min": 0.40691000000000005,
+      "title": "Wholesale 1121 basmati rice - Bulk Supply",
+      "price_max": 0.53199
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002944",
+      "price_min": 0.36318,
+      "title": "Premium Long grain white rice",
+      "price_max": 0.47811000000000003
+     }
+    ],
+    "receipts": [
+     "SHP-0021040",
+     "SHP-0021020",
+     "PRD-002941",
+     "PRD-002944"
+    ]
+   },
+   {
+    "entity_id": "ENT-00998",
+    "name": "Maa Balaji Agro Pvt Ltd",
+    "country": "IN",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "ISO 22000",
+     "FSSC 22000"
+    ],
+    "company_ids": [
+     "CMP-00998"
+    ],
+    "n_all": 22,
+    "n_12m": 8,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-03",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001033",
+      "price_min": 0.3808,
+      "title": "Pusa basmati rice (OEM available)",
+      "price_max": 0.52976
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001035",
+      "price_min": 0.37379,
+      "title": "Wholesale Long grain white rice",
+      "price_max": 0.44787
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 3,
+    "chats_accepted": 3,
+    "shipments_to_buyer": 0,
+    "score": 0.2535,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.762,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.75
+    },
+    "spec_shipments": [
+     "SHP-0007839",
+     "SHP-0007805",
+     "SHP-0007841"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 100630 8 times in the last 12 months. Lists \u201cPusa basmati rice (OEM available)\u201d at US$0.38\u20130.53/KG. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. 3 shipments mention 1121.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001033",
+      "price_min": 0.3808,
+      "title": "Pusa basmati rice (OEM available)",
+      "price_max": 0.52976
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001035",
+      "price_min": 0.37379,
+      "title": "Wholesale Long grain white rice",
+      "price_max": 0.44787
+     }
+    ],
+    "receipts": [
+     "SHP-0007839",
+     "SHP-0007805",
+     "SHP-0007841",
+     "PRD-001033",
+     "PRD-001035"
+    ]
+   },
+   {
+    "entity_id": "ENT-02968",
+    "name": "Dune Line Foodstuff LLC",
+    "country": "AE",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "Kosher",
+     "HACCP",
+     "FDA Registered"
+    ],
+    "company_ids": [
+     "CMP-02968"
+    ],
+    "n_all": 26,
+    "n_12m": 8,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN",
+     "PK",
+     "AE"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-07-23",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004644",
+      "price_min": 0.38835000000000003,
+      "title": "Export Quality IR64 parboiled rice 5% broken (OEM available)",
+      "price_max": 0.57492
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 2,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2392,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.762,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.408
+    },
+    "spec_shipments": [
+     "SHP-0032236",
+     "SHP-0032215",
+     "SHP-0032204",
+     "SHP-0032235",
+     "SHP-0032201"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 100630 8 times in the last 12 months. Lists \u201cExport Quality IR64 parboiled rice 5% broken (OEM available)\u201d at US$0.39\u20130.57/KG. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. 5 shipments mention 1121.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004644",
+      "price_min": 0.38835000000000003,
+      "title": "Export Quality IR64 parboiled rice 5% broken (OEM available)",
+      "price_max": 0.57492
+     }
+    ],
+    "receipts": [
+     "SHP-0032236",
+     "SHP-0032215",
+     "SHP-0032204",
+     "PRD-004644"
+    ]
+   }
+  ],
+  "notes": [],
+  "total_candidates": 108
+ },
+ "prices": {
+  "unit": "KG",
+  "by_origin": [
+   {
+    "origin": "PK",
+    "country": "Pakistan",
+    "shipments": 13,
+    "sellers": 9,
+    "median": 0.672706309061679,
+    "p25": 0.5719019402887567,
+    "p75": 0.875044365609349,
+    "last_shipment": "2026-08-12",
+    "example_shipments": "SHP-0033723, SHP-0042692",
+    "listings": 6,
+    "listing_median": 0.4348775,
+    "listing_low": 0.36397,
+    "listing_high": 0.50726
+   },
+   {
+    "origin": "IN",
+    "country": "India",
+    "shipments": 136,
+    "sellers": 57,
+    "median": 0.681513679076224,
+    "p25": 0.5353329933216512,
+    "p75": 0.883402600800808,
+    "last_shipment": "2026-09-14",
+    "example_shipments": "SHP-0045242, SHP-0047512",
+    "listings": 12,
+    "listing_median": 0.441595,
+    "listing_low": 0.3625,
+    "listing_high": 0.61813
+   },
+   {
+    "origin": "VN",
+    "country": "Vietnam",
+    "shipments": 40,
+    "sellers": 17,
+    "median": 0.7204807313236836,
+    "p25": 0.5807197042296892,
+    "p75": 0.8752266317570512,
+    "last_shipment": "2026-09-16",
+    "example_shipments": "SHP-0046641, SHP-0046646",
+    "listings": 6,
+    "listing_median": 0.45601499999999995,
+    "listing_low": 0.37059,
+    "listing_high": 0.58893
+   },
+   {
+    "origin": "MY",
+    "country": "Malaysia",
+    "shipments": 8,
+    "sellers": 4,
+    "median": 0.7380746865357476,
+    "p25": 0.5463993575029864,
+    "p75": 1.0061719619838274,
+    "last_shipment": "2026-06-20",
+    "example_shipments": "SHP-0031137, SHP-0035562",
+    "listings": 0,
+    "listing_median": NaN,
+    "listing_low": NaN,
+    "listing_high": NaN
+   },
+   {
+    "origin": "AE",
+    "country": "United Arab Emirates",
+    "shipments": 5,
+    "sellers": 4,
+    "median": 0.7668103342483449,
+    "p25": 0.728403389111192,
+    "p75": 0.8459810589154206,
+    "last_shipment": "2026-09-28",
+    "example_shipments": "SHP-0031349, SHP-0033064",
+    "listings": 4,
+    "listing_median": 0.42567,
+    "listing_low": 0.37577,
+    "listing_high": 0.53916
+   },
+   {
+    "origin": "LK",
+    "country": "Sri Lanka",
+    "shipments": 9,
+    "sellers": 1,
+    "median": 0.8844293515883394,
+    "p25": 0.8127865627214742,
+    "p75": 0.9007219383995677,
+    "last_shipment": "2026-03-04",
+    "example_shipments": "SHP-0033081, SHP-0033084",
+    "listings": 0,
+    "listing_median": NaN,
+    "listing_low": NaN,
+    "listing_high": NaN
+   },
+   {
+    "origin": "KE",
+    "country": "Kenya",
+    "shipments": 1,
+    "sellers": 1,
+    "median": 0.9875104931024361,
+    "p25": 0.9875104931024361,
+    "p75": 0.9875104931024361,
+    "last_shipment": "2025-01-09",
+    "example_shipments": "SHP-0035573",
+    "listings": 0,
+    "listing_median": NaN,
+    "listing_low": NaN,
+    "listing_high": NaN
+   },
+   {
+    "origin": "GB",
+    "country": "United Kingdom",
+    "shipments": 1,
+    "sellers": 1,
+    "median": 1.020708931575447,
+    "p25": 1.020708931575447,
+    "p75": 1.020708931575447,
+    "last_shipment": "2026-04-10",
+    "example_shipments": "SHP-0034730",
+    "listings": 0,
+    "listing_median": NaN,
+    "listing_low": NaN,
+    "listing_high": NaN
+   }
+  ],
+  "by_supplier": [
+   {
+    "seller_id": "EXT-db30cabd84",
+    "seller": "SHUBH AGRO PRODUCTS PVT LTD",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 12,
+    "median": 0.6149390734708968,
+    "min": 0.42469970591765693,
+    "max": 0.9938891819840044,
+    "last_shipment": "2026-09-10"
+   },
+   {
+    "seller_id": "ENT-03920",
+    "seller": "Crystal Agri Foods Impex",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 11,
+    "median": 0.6661724041682173,
+    "min": 0.48278368733486604,
+    "max": 1.0301299780935798,
+    "last_shipment": "2026-09-14"
+   },
+   {
+    "seller_id": "ENT-04642",
+    "seller": "Modern Foods Impex",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 10,
+    "median": 0.6099040744182396,
+    "min": 0.39928400670146275,
+    "max": 0.9101522895359707,
+    "last_shipment": "2026-05-13"
+   },
+   {
+    "seller_id": "ENT-01067",
+    "seller": "An Phat Agricultural Products Joint Stock Company",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 10,
+    "median": 0.7012560042422378,
+    "min": 0.4460135359818477,
+    "max": 1.0230526079077211,
+    "last_shipment": "2026-06-06"
+   },
+   {
+    "seller_id": "ENT-03320",
+    "seller": "Gulf Star General Trading LLC",
+    "on_platform": true,
+    "origins": "AE, LK",
+    "shipments": 10,
+    "median": 0.8527111808551799,
+    "min": 0.47834508206888,
+    "max": 1.0942938155938922,
+    "last_shipment": "2026-08-11"
+   },
+   {
+    "seller_id": "EXT-8726354732",
+    "seller": "TRUONG THINH COFFEE COMPANY LIMITED",
+    "on_platform": false,
+    "origins": "VN",
+    "shipments": 6,
+    "median": 0.5715826490889464,
+    "min": 0.41136345281333037,
+    "max": 0.8918938379296371,
+    "last_shipment": "2026-09-10"
+   },
+   {
+    "seller_id": "ENT-01663",
+    "seller": "Omkar Agro Products Exports",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 5,
+    "median": 0.6146710762210029,
+    "min": 0.5176426891443765,
+    "max": 0.8141069756113761,
+    "last_shipment": "2026-07-20"
+   },
+   {
+    "seller_id": "ENT-01426",
+    "seller": "Prime Spices Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 5,
+    "median": 0.6871743148401029,
+    "min": 0.5022161826985236,
+    "max": 1.200786008285988,
+    "last_shipment": "2026-08-02"
+   },
+   {
+    "seller_id": "ENT-01891",
+    "seller": "Kingsway Food Distributors Ltd",
+    "on_platform": true,
+    "origins": "GB, IN",
+    "shipments": 5,
+    "median": 0.8202689365770742,
+    "min": 0.4991919059602192,
+    "max": 1.0683502428777734,
+    "last_shipment": "2026-05-27"
+   },
+   {
+    "seller_id": "ENT-02968",
+    "seller": "Dune Line Foodstuff LLC",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 5,
+    "median": 0.8735251603685126,
+    "min": 0.5391870572325405,
+    "max": 0.9700484584112289,
+    "last_shipment": "2026-06-14"
+   },
+   {
+    "seller_id": "ENT-04667",
+    "seller": "Orient Foods Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 4,
+    "median": 0.5073215387664841,
+    "min": 0.4353554703791234,
+    "max": 0.8687781059525308,
+    "last_shipment": "2026-07-08"
+   },
+   {
+    "seller_id": "ENT-00544",
+    "seller": "Metro Commodities Enterprises Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 4,
+    "median": 0.5474248531514878,
+    "min": 0.4470558227548687,
+    "max": 0.7431885164288086,
+    "last_shipment": "2025-08-21"
+   },
+   {
+    "seller_id": "ENT-03230",
+    "seller": "Aravali Food Products Impex",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 4,
+    "median": 0.6769781710577971,
+    "min": 0.5151622337198142,
+    "max": 0.7788024554914812,
+    "last_shipment": "2026-08-15"
+   },
+   {
+    "seller_id": "ENT-02895",
+    "seller": "Thanh Cong Seafood Company Limited",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 4,
+    "median": 0.6913187663401739,
+    "min": 0.5122592933088177,
+    "max": 0.9619872860635698,
+    "last_shipment": "2026-09-16"
+   },
+   {
+    "seller_id": "ENT-03025",
+    "seller": "Al Safa Trading LLC",
+    "on_platform": true,
+    "origins": "AE, IN",
+    "shipments": 4,
+    "median": 0.9275717396094809,
+    "min": 0.7364686127785544,
+    "max": 0.9961705299557173,
+    "last_shipment": "2026-06-06"
+   },
+   {
+    "seller_id": "ENT-00598",
+    "seller": "Indus Agro Exim Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 3,
+    "median": 0.5105934292450541,
+    "min": 0.4590432650706663,
+    "max": 0.6992432429259129,
+    "last_shipment": "2026-03-18"
+   },
+   {
+    "seller_id": "ENT-00998",
+    "seller": "Maa Balaji Agro Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 3,
+    "median": 0.5771850741326662,
+    "min": 0.5429508882251218,
+    "max": 0.8679226153579133,
+    "last_shipment": "2026-09-03"
+   },
+   {
+    "seller_id": "ENT-03782",
+    "seller": "Tanjung Trading Sdn Bhd",
+    "on_platform": true,
+    "origins": "MY",
+    "shipments": 3,
+    "median": 0.6169525568774785,
+    "min": 0.44786681289583147,
+    "max": 0.9717944596927082,
+    "last_shipment": "2026-05-29"
+   },
+   {
+    "seller_id": "ENT-00556",
+    "seller": "Samrat Foods Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 3,
+    "median": 0.6662700136014768,
+    "min": 0.5916239335428828,
+    "max": 0.9511160565723794,
+    "last_shipment": "2026-08-25"
+   },
+   {
+    "seller_id": "ENT-00849",
+    "seller": "Al Barakah Commodities Trading LLC",
+    "on_platform": true,
+    "origins": "AE, IN",
+    "shipments": 3,
+    "median": 0.7110379917079583,
+    "min": 0.5121560581252558,
+    "max": 0.728403389111192,
+    "last_shipment": "2026-07-31"
+   },
+   {
+    "seller_id": "ENT-00321",
+    "seller": "Nam Viet Seafood Company Limited",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 3,
+    "median": 0.7278848566185533,
+    "min": 0.7121469986953083,
+    "max": 1.0651131479140328,
+    "last_shipment": "2026-08-05"
+   },
+   {
+    "seller_id": "ENT-02662",
+    "seller": "Permata International Trading Sdn Bhd",
+    "on_platform": true,
+    "origins": "AE, VN",
+    "shipments": 3,
+    "median": 0.7668103342483449,
+    "min": 0.6962597884680997,
+    "max": 0.8459810589154206,
+    "last_shipment": "2026-09-28"
+   },
+   {
+    "seller_id": "EXT-f3f89eeb9e",
+    "seller": "METRO AGRO PRODUCTS PVT LTD",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 3,
+    "median": 0.7776100034756233,
+    "min": 0.47824894770224297,
+    "max": 0.811319034418567,
+    "last_shipment": "2026-08-06"
+   },
+   {
+    "seller_id": "EXT-71231ed174",
+    "seller": "SRI ANNAPURNA FOOD PRODUCTS LLP",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 3,
+    "median": 0.7920429189435337,
+    "min": 0.6328022646257078,
+    "max": 0.9964077001660069,
+    "last_shipment": "2025-11-12"
+   },
+   {
+    "seller_id": "ENT-00318",
+    "seller": "Hilal Food Products (Pvt.) Ltd.",
+    "on_platform": true,
+    "origins": "PK",
+    "shipments": 3,
+    "median": 0.8378010229057133,
+    "min": 0.6775215673469388,
+    "max": 0.8885153818516606,
+    "last_shipment": "2026-06-03"
+   },
+   {
+    "seller_id": "ENT-00506",
+    "seller": "Crescent Seafoods (Pvt.) Ltd.",
+    "on_platform": true,
+    "origins": "PK",
+    "shipments": 3,
+    "median": 0.875044365609349,
+    "min": 0.5269096077460945,
+    "max": 1.0376191600307008,
+    "last_shipment": "2025-09-05"
+   },
+   {
+    "seller_id": "ENT-00190",
+    "seller": "Bintang International Sendirian Berhad",
+    "on_platform": true,
+    "origins": "IN, KE, MY",
+    "shipments": 3,
+    "median": 0.8866670704494741,
+    "min": 0.4604748812291519,
+    "max": 0.9875104931024361,
+    "last_shipment": "2025-07-24"
+   },
+   {
+    "seller_id": "EXT-74f0240e0f",
+    "seller": "JAI AMBICA COMMODITIES OVERSEAS PVT LTD",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 3,
+    "median": 0.9852899974683239,
+    "min": 0.5766491673762231,
+    "max": 1.1195103302732932,
+    "last_shipment": "2026-04-02"
+   },
+   {
+    "seller_id": "ENT-00157",
+    "seller": "Satpura Agri Foods Industries",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.57463926190881,
+    "min": 0.5202979240999027,
+    "max": 0.6289805997177172,
+    "last_shipment": "2026-05-06"
+   },
+   {
+    "seller_id": "ENT-02349",
+    "seller": "Sao Mai Food Company Limited",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 2,
+    "median": 0.6002193905382632,
+    "min": 0.45729686325428825,
+    "max": 0.7431419178222382,
+    "last_shipment": "2026-09-11"
+   },
+   {
+    "seller_id": "ENT-02780",
+    "seller": "An Phat Coffee Company Limited",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 2,
+    "median": 0.6125796804218688,
+    "min": 0.5969814738729317,
+    "max": 0.6281778869708061,
+    "last_shipment": "2025-10-07"
+   },
+   {
+    "seller_id": "ENT-03269",
+    "seller": "Om Ganesh Spices Overseas Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.6314881806172774,
+    "min": 0.4829025429872126,
+    "max": 0.7800738182473422,
+    "last_shipment": "2026-05-03"
+   },
+   {
+    "seller_id": "ENT-04181",
+    "seller": "Paramount Seafoods Exports",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.651595061891092,
+    "min": 0.5626442901234567,
+    "max": 0.7405458336587271,
+    "last_shipment": "2026-06-27"
+   },
+   {
+    "seller_id": "EXT-51e9ad5e3a",
+    "seller": "CRYSTAL",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.69198727901601,
+    "min": 0.6314104672184017,
+    "max": 0.7525640908136182,
+    "last_shipment": "2026-01-29"
+   },
+   {
+    "seller_id": "ENT-00712",
+    "seller": "Maa Annapurna Agro Products Industries",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.6948386556539441,
+    "min": 0.6261957243513664,
+    "max": 0.7634815869565218,
+    "last_shipment": "2026-03-29"
+   },
+   {
+    "seller_id": "EXT-db6d229adf",
+    "seller": "JYOTI SEAFOODS PVT LIMITED",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.7232526313101197,
+    "min": 0.4463003639331995,
+    "max": 1.00020489868704,
+    "last_shipment": "2026-03-08"
+   },
+   {
+    "seller_id": "ENT-01739",
+    "seller": "Sri Umiya Commodities Overseas",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.8136307552207848,
+    "min": 0.6223382858930246,
+    "max": 1.0049232245485449,
+    "last_shipment": "2025-08-22"
+   },
+   {
+    "seller_id": "EXT-7ae0b407e2",
+    "seller": "TANJUNG TRADING SENDIRIAN BERHAD",
+    "on_platform": false,
+    "origins": "MY",
+    "shipments": 2,
+    "median": 0.842172659225725,
+    "min": 0.5750408495942646,
+    "max": 1.1093044688571854,
+    "last_shipment": "2026-06-20"
+   },
+   {
+    "seller_id": "ENT-03723",
+    "seller": "Jyoti Food Products International Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.8570034808529491,
+    "min": 0.6686329989778381,
+    "max": 1.04537396272806,
+    "last_shipment": "2026-07-03"
+   },
+   {
+    "seller_id": "ENT-01231",
+    "seller": "Minh Phat Seafood Joint Stock Company",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 2,
+    "median": 0.8693080859214797,
+    "min": 0.8615594980137233,
+    "max": 0.8770566738292359,
+    "last_shipment": "2026-07-22"
+   },
+   {
+    "seller_id": "EXT-3acc6026ee",
+    "seller": "HOANG LONG COFFEE JOINT STOCK COMPANY",
+    "on_platform": false,
+    "origins": "VN",
+    "shipments": 2,
+    "median": 0.9018945865706229,
+    "min": 0.6015704749822917,
+    "max": 1.2022186981589542,
+    "last_shipment": "2026-02-04"
+   },
+   {
+    "seller_id": "EXT-5c2fd5bf61",
+    "seller": "SHREE SARASWATI AGRO PRODUCTS PVT LTD",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.9417432239572298,
+    "min": 0.8900412648791631,
+    "max": 0.9934451830352964,
+    "last_shipment": "2025-11-05"
+   },
+   {
+    "seller_id": "EXT-a425001282",
+    "seller": "TANJUNG SDN. BHD.",
+    "on_platform": false,
+    "origins": "MY",
+    "shipments": 2,
+    "median": 0.9861196302054126,
+    "min": 0.8591968161940167,
+    "max": 1.1130424442168085,
+    "last_shipment": "2025-09-27"
+   },
+   {
+    "seller_id": "ENT-04000",
+    "seller": "Shri Krishna Agri Foods LLP",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.9892218172897911,
+    "min": 0.9644947145877378,
+    "max": 1.0139489199918443,
+    "last_shipment": "2026-04-10"
+   },
+   {
+    "seller_id": "ENT-04475",
+    "seller": "Lakeshore General Trading Inc.",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.40127517430985743,
+    "min": 0.40127517430985743,
+    "max": 0.40127517430985743,
+    "last_shipment": "2024-10-11"
+   },
+   {
+    "seller_id": "ENT-02940",
+    "seller": "Viet Hung Agricultural Products Joint Stock Company",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 1,
+    "median": 0.43214301461052995,
+    "min": 0.43214301461052995,
+    "max": 0.43214301461052995,
+    "last_shipment": "2026-05-10"
+   },
+   {
+    "seller_id": "ENT-00667",
+    "seller": "Shri Ram Foods Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.43744341846556106,
+    "min": 0.43744341846556106,
+    "max": 0.43744341846556106,
+    "last_shipment": "2024-10-21"
+   },
+   {
+    "seller_id": "ENT-00015",
+    "seller": "Allied Agri Foods Impex",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.4447653617882363,
+    "min": 0.4447653617882363,
+    "max": 0.4447653617882363,
+    "last_shipment": "2025-12-20"
+   },
+   {
+    "seller_id": "ENT-00975",
+    "seller": "Sialkot Star Agro (Pvt.) Ltd.",
+    "on_platform": true,
+    "origins": "PK",
+    "shipments": 1,
+    "median": 0.450410926820257,
+    "min": 0.450410926820257,
+    "max": 0.450410926820257,
+    "last_shipment": "2025-02-11"
+   },
+   {
+    "seller_id": "ENT-04075",
+    "seller": "Radiant Commodities Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.4674858669544331,
+    "min": 0.4674858669544331,
+    "max": 0.4674858669544331,
+    "last_shipment": "2026-03-26"
+   },
+   {
+    "seller_id": "ENT-03837",
+    "seller": "Chenab Food Products (Pvt.) Ltd.",
+    "on_platform": true,
+    "origins": "PK",
+    "shipments": 1,
+    "median": 0.4824371411984777,
+    "min": 0.4824371411984777,
+    "max": 0.4824371411984777,
+    "last_shipment": "2025-03-25"
+   },
+   {
+    "seller_id": "ENT-01072",
+    "seller": "New Era Foods LLP",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.4827731015710153,
+    "min": 0.4827731015710153,
+    "max": 0.4827731015710153,
+    "last_shipment": "2026-07-07"
+   },
+   {
+    "seller_id": "ENT-01337",
+    "seller": "Al Khaleej General Trading LLC",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.4939438342731062,
+    "min": 0.4939438342731062,
+    "max": 0.4939438342731062,
+    "last_shipment": "2026-01-26"
+   },
+   {
+    "seller_id": "ENT-03561",
+    "seller": "Golden Agri Foods International",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.5200445901909829,
+    "min": 0.5200445901909829,
+    "max": 0.5200445901909829,
+    "last_shipment": "2026-08-26"
+   },
+   {
+    "seller_id": "ENT-03891",
+    "seller": "Jai Hanuman Food Products Impex",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.5570534419517188,
+    "min": 0.5570534419517188,
+    "max": 0.5570534419517188,
+    "last_shipment": "2026-02-18"
+   },
+   {
+    "seller_id": "ENT-02992",
+    "seller": "Mahavir Spices Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.5579851740438333,
+    "min": 0.5579851740438333,
+    "max": 0.5579851740438333,
+    "last_shipment": "2026-02-21"
+   },
+   {
+    "seller_id": "EXT-40d202c882",
+    "seller": "JAI DURGA SPICES",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.5660730282135783,
+    "min": 0.5660730282135783,
+    "max": 0.5660730282135783,
+    "last_shipment": "2026-02-01"
+   },
+   {
+    "seller_id": "EXT-76a9d80c41",
+    "seller": "EL KARAM FOOD PRODUCTS",
+    "on_platform": false,
+    "origins": "PK",
+    "shipments": 1,
+    "median": 0.5719019402887567,
+    "min": 0.5719019402887567,
+    "max": 0.5719019402887567,
+    "last_shipment": "2025-05-11"
+   },
+   {
+    "seller_id": "ENT-01709",
+    "seller": "Sialkot Star Commodities (Pvt.) Ltd.",
+    "on_platform": true,
+    "origins": "PK",
+    "shipments": 1,
+    "median": 0.5891520564395076,
+    "min": 0.5891520564395076,
+    "max": 0.5891520564395076,
+    "last_shipment": "2026-08-08"
+   },
+   {
+    "seller_id": "ENT-01731",
+    "seller": "Maa Annappurna Agro Products Industries",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.5976174186677815,
+    "min": 0.5976174186677815,
+    "max": 0.5976174186677815,
+    "last_shipment": "2025-12-10"
+   },
+   {
+    "seller_id": "ENT-02769",
+    "seller": "Oasis Trading LLC",
+    "on_platform": true,
+    "origins": "PK",
+    "shipments": 1,
+    "median": 0.5987061133996633,
+    "min": 0.5987061133996633,
+    "max": 0.5987061133996633,
+    "last_shipment": "2026-08-12"
+   },
+   {
+    "seller_id": "ENT-00261",
+    "seller": "Om Hanuman Agro Enterprises Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.6071444415991806,
+    "min": 0.6071444415991806,
+    "max": 0.6071444415991806,
+    "last_shipment": "2024-11-13"
+   },
+   {
+    "seller_id": "EXT-81b5e6d11f",
+    "seller": "MAA HANUMAN AGRO PVT LTD",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.6696491047275538,
+    "min": 0.6696491047275538,
+    "max": 0.6696491047275538,
+    "last_shipment": "2025-01-03"
+   },
+   {
+    "seller_id": "ENT-04444",
+    "seller": "Al Karam Commodities (Pvt.) Ltd.",
+    "on_platform": true,
+    "origins": "PK",
+    "shipments": 1,
+    "median": 0.672706309061679,
+    "min": 0.672706309061679,
+    "max": 0.672706309061679,
+    "last_shipment": "2024-11-21"
+   },
+   {
+    "seller_id": "ENT-01336",
+    "seller": "Nam Viet Agricultural Products Company Limited",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 1,
+    "median": 0.695296749068307,
+    "min": 0.695296749068307,
+    "max": 0.695296749068307,
+    "last_shipment": "2025-11-01"
+   },
+   {
+    "seller_id": "ENT-02270",
+    "seller": "Hoang Long Seafood Joint Stock Company",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 1,
+    "median": 0.7603579968052174,
+    "min": 0.7603579968052174,
+    "max": 0.7603579968052174,
+    "last_shipment": "2026-07-04"
+   },
+   {
+    "seller_id": "ENT-03600",
+    "seller": "Sao Mai Seafood Joint Stock Company",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 1,
+    "median": 0.7761762433543724,
+    "min": 0.7761762433543724,
+    "max": 0.7761762433543724,
+    "last_shipment": "2024-11-05"
+   },
+   {
+    "seller_id": "ENT-01252",
+    "seller": "Narmada Food Products Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.7789286156385393,
+    "min": 0.7789286156385393,
+    "max": 0.7789286156385393,
+    "last_shipment": "2025-06-09"
+   },
+   {
+    "seller_id": "ENT-02767",
+    "seller": "Jai Durga Commodities Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.7910728759528759,
+    "min": 0.7910728759528759,
+    "max": 0.7910728759528759,
+    "last_shipment": "2026-06-05"
+   },
+   {
+    "seller_id": "ENT-01702",
+    "seller": "Kijani International Trading Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.8263221540299804,
+    "min": 0.8263221540299804,
+    "max": 0.8263221540299804,
+    "last_shipment": "2025-03-09"
+   },
+   {
+    "seller_id": "ENT-04898",
+    "seller": "Bach Dang Seafood Company Limited",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 1,
+    "median": 0.8746166177329896,
+    "min": 0.8746166177329896,
+    "max": 0.8746166177329896,
+    "last_shipment": "2025-01-31"
+   },
+   {
+    "seller_id": "EXT-68b36f82a5",
+    "seller": "ZENITH PVT LTD",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.8831125098522441,
+    "min": 0.8831125098522441,
+    "max": 0.8831125098522441,
+    "last_shipment": "2024-11-12"
+   },
+   {
+    "seller_id": "EXT-6fbbce55e0",
+    "seller": "Nuwara (Private) Limited",
+    "on_platform": false,
+    "origins": "VN",
+    "shipments": 1,
+    "median": 0.897598115347701,
+    "min": 0.897598115347701,
+    "max": 0.897598115347701,
+    "last_shipment": "2026-04-14"
+   },
+   {
+    "seller_id": "EXT-a3b5bedb89",
+    "seller": "Konkan Commodities Industries",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.9335125147564033,
+    "min": 0.9335125147564033,
+    "max": 0.9335125147564033,
+    "last_shipment": "2024-12-19"
+   },
+   {
+    "seller_id": "EXT-c7b7477246",
+    "seller": "AN PHAT AGRICULTURAL PRODUCTS COMPANY LIMITED",
+    "on_platform": false,
+    "origins": "VN",
+    "shipments": 1,
+    "median": 0.9558508110035054,
+    "min": 0.9558508110035054,
+    "max": 0.9558508110035054,
+    "last_shipment": "2026-03-08"
+   },
+   {
+    "seller_id": "EXT-cdd7896634",
+    "seller": "JM Food Products International",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.9685335776352683,
+    "min": 0.9685335776352683,
+    "max": 0.9685335776352683,
+    "last_shipment": "2026-08-28"
+   },
+   {
+    "seller_id": "ENT-02408",
+    "seller": "Omkar Agri Foods Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.9899473134820349,
+    "min": 0.9899473134820349,
+    "max": 0.9899473134820349,
+    "last_shipment": "2024-10-09"
+   },
+   {
+    "seller_id": "EXT-60fdbed6a7",
+    "seller": "Deccan Food Products Pvt Ltd",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.9931483072211537,
+    "min": 0.9931483072211537,
+    "max": 0.9931483072211537,
+    "last_shipment": "2025-01-07"
+   },
+   {
+    "seller_id": "EXT-ce48b7ccf1",
+    "seller": "Golden",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 1.0035157383938822,
+    "min": 1.0035157383938822,
+    "max": 1.0035157383938822,
+    "last_shipment": "2025-01-02"
+   },
+   {
+    "seller_id": "ENT-04544",
+    "seller": "Sunshine Agro Products Enterprises Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 1.0135504634651415,
+    "min": 1.0135504634651415,
+    "max": 1.0135504634651415,
+    "last_shipment": "2025-11-01"
+   },
+   {
+    "seller_id": "EXT-667ee7cf93",
+    "seller": "SHRI ANNAPURNA",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 1.025133014427899,
+    "min": 1.025133014427899,
+    "max": 1.025133014427899,
+    "last_shipment": "2025-08-18"
+   },
+   {
+    "seller_id": "ENT-02153",
+    "seller": "Brgiht Commodities Impex",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 1.0341423220973782,
+    "min": 1.0341423220973782,
+    "max": 1.0341423220973782,
+    "last_shipment": "2024-10-05"
+   },
+   {
+    "seller_id": "ENT-00419",
+    "seller": "Punjab Agro Products (Pvt.) Ltd.",
+    "on_platform": true,
+    "origins": "PK",
+    "shipments": 1,
+    "median": 1.0544701146980382,
+    "min": 1.0544701146980382,
+    "max": 1.0544701146980382,
+    "last_shipment": "2026-05-03"
+   },
+   {
+    "seller_id": "ENT-02880",
+    "seller": "National Food Products Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 1.076247447428723,
+    "min": 1.076247447428723,
+    "max": 1.076247447428723,
+    "last_shipment": "2026-01-13"
+   },
+   {
+    "seller_id": "ENT-03709",
+    "seller": "Shree Krishna Agro Products Impex",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 1.0864368691919626,
+    "min": 1.0864368691919626,
+    "max": 1.0864368691919626,
+    "last_shipment": "2024-11-23"
+   },
+   {
+    "seller_id": "ENT-01464",
+    "seller": "Zenith Foods Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 1.0868450705993098,
+    "min": 1.0868450705993098,
+    "max": 1.0868450705993098,
+    "last_shipment": "2024-11-03"
+   },
+   {
+    "seller_id": "ENT-01120",
+    "seller": "Dai Viet Food Joint Stock Company",
+    "on_platform": true,
+    "origins": "VN",
+    "shipments": 1,
+    "median": 1.1010772532682747,
+    "min": 1.1010772532682747,
+    "max": 1.1010772532682747,
+    "last_shipment": "2026-02-22"
+   }
+  ],
+  "listings": [
+   {
+    "product_id": "PRD-003654",
+    "seller_id": "ENT-00270",
+    "seller": "Konkan Food Products Overseas",
+    "title": "Best Price 1121 basmati rice | India Origin",
+    "origin": "IN",
+    "origin_from": "listing",
+    "price_min": 0.37076,
+    "price_max": 0.4152,
+    "listed_on": "2026-01-09"
+   },
+   {
+    "product_id": "PRD-003560",
+    "seller_id": "ENT-00598",
+    "seller": "Indus Agro Exim Pvt Ltd",
+    "title": "1121 golden sella basmati rice",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.3625,
+    "price_max": 0.43125,
+    "listed_on": "2026-09-06"
+   },
+   {
+    "product_id": "PRD-001897",
+    "seller_id": "ENT-02333",
+    "seller": "Al Noor Foods (Pvt.) Ltd.",
+    "title": "Export Quality 1121 basmati rice for Export",
+    "origin": "PK",
+    "origin_from": "seller country",
+    "price_min": 0.36899,
+    "price_max": 0.42837000000000003,
+    "listed_on": "2026-10-06"
+   },
+   {
+    "product_id": "PRD-004216",
+    "seller_id": "ENT-03025",
+    "seller": "Al Safa Trading LLC",
+    "title": "1121 basmati rice",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.37577,
+    "price_max": 0.42178,
+    "listed_on": "2025-09-12"
+   },
+   {
+    "product_id": "PRD-002026",
+    "seller_id": "ENT-04739",
+    "seller": "Deccan Agro Products Pvt Ltd",
+    "title": "1121 golden sella basmati rice for Export",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.37257999999999997,
+    "price_max": 0.44412,
+    "listed_on": "2025-10-28"
+   },
+   {
+    "product_id": "PRD-004400",
+    "seller_id": "ENT-00107",
+    "seller": "Al Sahra Food Distributors LLC",
+    "title": "Best Price 1121 basmati rice - Bulk Supply",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.38185,
+    "price_max": 0.45863,
+    "listed_on": "2024-12-21"
+   },
+   {
+    "product_id": "PRD-002584",
+    "seller_id": "ENT-01739",
+    "seller": "Sri Umiya Commodities Overseas",
+    "title": "Export Quality 1121 basmati rice for Export",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.39643,
+    "price_max": 0.45398,
+    "listed_on": "2025-10-12"
+   },
+   {
+    "product_id": "PRD-004398",
+    "seller_id": "ENT-00107",
+    "seller": "Al Sahra Food Distributors LLC",
+    "title": "High Quality 1121 basmati rice",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.38913,
+    "price_max": 0.47307,
+    "listed_on": "2024-10-17"
+   },
+   {
+    "product_id": "PRD-003409",
+    "seller_id": "ENT-00296",
+    "seller": "Punjab Commodities (Pvt.) Ltd.",
+    "title": "1121 golden sella basmati rice",
+    "origin": "PK",
+    "origin_from": "seller country",
+    "price_min": 0.36397,
+    "price_max": 0.49917,
+    "listed_on": "2026-07-07"
+   },
+   {
+    "product_id": "PRD-001587",
+    "seller_id": "ENT-04444",
+    "seller": "Al Karam Commodities (Pvt.) Ltd.",
+    "title": "Wholesale 1121 golden sella basmati rice - Bulk Supply",
+    "origin": "PK",
+    "origin_from": "seller country",
+    "price_min": 0.38581,
+    "price_max": 0.48277,
+    "listed_on": "2025-11-26"
+   },
+   {
+    "product_id": "PRD-002735",
+    "seller_id": "ENT-00321",
+    "seller": "Nam Viet Seafood Company Limited",
+    "title": "Wholesale 1121 basmati rice (OEM available)",
+    "origin": "VN",
+    "origin_from": "seller country",
+    "price_min": 0.37059,
+    "price_max": 0.49995999999999996,
+    "listed_on": "2026-09-27"
+   },
+   {
+    "product_id": "PRD-000333",
+    "seller_id": "ENT-02416",
+    "seller": "Hilal Agri Inputs (Pvt.) Ltd.",
+    "title": "1121 golden sella basmati rice for Export",
+    "origin": "PK",
+    "origin_from": "seller country",
+    "price_min": 0.36613,
+    "price_max": 0.5048,
+    "listed_on": "2025-10-16"
+   },
+   {
+    "product_id": "PRD-000527",
+    "seller_id": "ENT-01072",
+    "seller": "New Era Foods LLP",
+    "title": "Premium 1121 golden sella basmati rice for Export",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.39252,
+    "price_max": 0.48546,
+    "listed_on": "2025-08-16"
+   },
+   {
+    "product_id": "PRD-002901",
+    "seller_id": "ENT-02992",
+    "seller": "Mahavir Spices Pvt Ltd",
+    "title": "Best Price 1121 basmati rice",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.40844,
+    "price_max": 0.47457,
+    "listed_on": "2026-02-21"
+   },
+   {
+    "product_id": "PRD-003059",
+    "seller_id": "ENT-04075",
+    "seller": "Radiant Commodities Pvt Ltd",
+    "title": "1121 golden sella basmati rice",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.38167,
+    "price_max": 0.5017,
+    "listed_on": "2025-02-24"
+   },
+   {
+    "product_id": "PRD-002860",
+    "seller_id": "ENT-03222",
+    "seller": "Samrat Spices LLP",
+    "title": "1121 basmati rice - Bulk Supply",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.4121,
+    "price_max": 0.47393,
+    "listed_on": "2026-04-13"
+   },
+   {
+    "product_id": "PRD-001895",
+    "seller_id": "ENT-02349",
+    "seller": "Sao Mai Food Company Limited",
+    "title": "1121 golden sella basmati rice | Vietnam Origin",
+    "origin": "VN",
+    "origin_from": "listing",
+    "price_min": 0.39205,
+    "price_max": 0.50419,
+    "listed_on": "2026-06-03"
+   },
+   {
+    "product_id": "PRD-003410",
+    "seller_id": "ENT-00296",
+    "seller": "Punjab Commodities (Pvt.) Ltd.",
+    "title": "1121 golden sella basmati rice (OEM available)",
+    "origin": "PK",
+    "origin_from": "seller country",
+    "price_min": 0.39392,
+    "price_max": 0.50726,
+    "listed_on": "2026-03-16"
+   },
+   {
+    "product_id": "PRD-001106",
+    "seller_id": "ENT-01120",
+    "seller": "Dai Viet Food Joint Stock Company",
+    "title": "Premium 1121 basmati rice | Vietnam Origin",
+    "origin": "VN",
+    "origin_from": "listing",
+    "price_min": 0.39011,
+    "price_max": 0.51128,
+    "listed_on": "2026-09-13"
+   },
+   {
+    "product_id": "PRD-001896",
+    "seller_id": "ENT-02333",
+    "seller": "Al Noor Foods (Pvt.) Ltd.",
+    "title": "1121 basmati rice - Bulk Supply",
+    "origin": "PK",
+    "origin_from": "seller country",
+    "price_min": 0.41511000000000003,
+    "price_max": 0.49416000000000004,
+    "listed_on": "2025-04-22"
+   },
+   {
+    "product_id": "PRD-000820",
+    "seller_id": "ENT-02940",
+    "seller": "Viet Hung Agricultural Products Joint Stock Company",
+    "title": "Wholesale 1121 golden sella basmati rice for Export",
+    "origin": "VN",
+    "origin_from": "seller country",
+    "price_min": 0.39675,
+    "price_max": 0.5259199999999999,
+    "listed_on": "2026-06-08"
+   },
+   {
+    "product_id": "PRD-002582",
+    "seller_id": "ENT-01739",
+    "seller": "Sri Umiya Commodities Overseas",
+    "title": "1121 basmati rice (OEM available)",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.41455000000000003,
+    "price_max": 0.51539,
+    "listed_on": "2025-09-12"
+   },
+   {
+    "product_id": "PRD-002941",
+    "seller_id": "ENT-04000",
+    "seller": "Shri Krishna Agri Foods LLP",
+    "title": "Wholesale 1121 basmati rice - Bulk Supply",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.40691000000000005,
+    "price_max": 0.53199,
+    "listed_on": "2026-08-20"
+   },
+   {
+    "product_id": "PRD-002493",
+    "seller_id": "ENT-01663",
+    "seller": "Omkar Agro Products Exports",
+    "title": "Export Quality 1121 golden sella basmati rice",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.41213,
+    "price_max": 0.54273,
+    "listed_on": "2026-07-08"
+   },
+   {
+    "product_id": "PRD-004354",
+    "seller_id": "ENT-00133",
+    "seller": "Al Majd General Trading LLC",
+    "title": "1121 golden sella basmati rice - Bulk Supply",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.41820999999999997,
+    "price_max": 0.53916,
+    "listed_on": "2025-08-05"
+   },
+   {
+    "product_id": "PRD-002648",
+    "seller_id": "ENT-02270",
+    "seller": "Hoang Long Seafood Joint Stock Company",
+    "title": "High Quality 1121 basmati rice (OEM available)",
+    "origin": "VN",
+    "origin_from": "seller country",
+    "price_min": 0.38689999999999997,
+    "price_max": 0.5730700000000001,
+    "listed_on": "2024-09-02"
+   },
+   {
+    "product_id": "PRD-000429",
+    "seller_id": "ENT-01336",
+    "seller": "Nam Viet Agricultural Products Company Limited",
+    "title": "1121 golden sella basmati rice (OEM available)",
+    "origin": "VN",
+    "origin_from": "seller country",
+    "price_min": 0.40843,
+    "price_max": 0.58893,
+    "listed_on": "2026-05-30"
+   },
+   {
+    "product_id": "PRD-003767",
+    "seller_id": "ENT-04573",
+    "seller": "Maa Saraswati Agro Products Industries Pvt Ltd",
+    "title": "Premium 1121 golden sella basmati rice | India Origin",
+    "origin": "IN",
+    "origin_from": "listing",
+    "price_min": 0.41691,
+    "price_max": 0.61813,
+    "listed_on": "2025-10-09"
+   }
+  ],
+  "notes": [
+   "Limited to the 213 of 994 shipments whose description mentions 1121, and to listings that mention it.",
+   "Shipment prices mix incoterms (FOB 34%, CIF 29%, CFR 19%); CIF/CFR prices include freight, FOB prices don't."
+  ],
+  "shipments_used": 213
+ },
+ "ms": 313
+}

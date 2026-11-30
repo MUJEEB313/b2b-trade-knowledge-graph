@@ -1,6 +1,7 @@
 """Plain-language explainer PDF of the approach (docs/approach_explained.pdf). Needs reportlab: python tools/make_pdf.py"""
 import csv
 import json
+import math
 from pathlib import Path
 
 from reportlab.lib import colors
@@ -39,6 +40,9 @@ m4 = json.loads((T4 / "metrics.json").read_text())
 ours, rand, pop = (m4["all_rfqs"][k]["hit@10"] for k in ["our ranking, tuned weights (kg/matcher.py)", "random order",
                                                           "popularity (most shipments of the HS code)"])
 held_out = m4["test_split"]["test / tuned"]["hit@10"]
+s5 = json.loads((ROOT / "eval/task5/summary.json").read_text())
+n_tests = len({row["test"].split(" · ")[0] for row in s5})            # 8 questions + 5 requests + 3 supplier checks
+slowest5 = math.ceil(max(row["ms"] for row in s5) / 100) / 10       # round up: "under 0.4 s" must be true
 with open(T4 / "RFQ-0052.csv", newline="") as f:
     rfq52 = list(csv.DictReader(f))
 per100 = lambda x: f"{x * 100:.0f}"
@@ -117,7 +121,7 @@ story = []
 
 # ------------------------------------------------------------------ cover
 story += [
-    Spacer(1, 2.2 * cm),
+    Spacer(1, 0.6 * cm),
     P("Building a Trade Knowledge Graph", "title"),
     P("How we are approaching the B2B trade assignment, explained without code or technical background", "subtitle"),
     callout(
@@ -126,8 +130,8 @@ story += [
         "and where goods travel. On top of that map we will answer two business questions: <i>“Which buyer should this "
         "seller talk to next?”</i> and <i>“Who can supply what this buyer needs?”</i>, and build an AI assistant that "
         "answers buyers in plain language without ever making up a supplier, a price or a certificate."),
-    Spacer(1, 0.6 * cm),
-    picture(ROOT / "docs/approach_flow.png", 16.6, "The seven steps. Steps 1 to 6 are done: the data foundation, the map, the business questions and the request matching. Step 7, the assistant, builds on them."),
+    Spacer(1, 0.3 * cm),
+    picture(ROOT / "docs/approach_flow.png", 16.6, "The seven steps, all done: the data foundation, the map, the business questions, the request matching and, on top of them, the assistant."),
     Spacer(1, 0.4 * cm),
     table([
         ["Where we are", "Result so far"],
@@ -138,6 +142,8 @@ story += [
         ["Knowledge graph built", f"{sum(load['nodes'].values()):,} items and {n_links:,} connections, rebuilt in under a minute"],
         ["Business questions answered", f"4 of 4, each answered in under {slowest / 1000:.1f} seconds"],
         ["Buyer requests matched", f"In {per100(ours)} of 100 past requests, a seller who really answered is in our top 10"],
+        ["Sourcing assistant built", f"All {n_tests} test cases from the assignment answered, each in under {slowest5:.1f} seconds, "
+                                     "at no cost per question"],
     ], [5 * cm, 11.6 * cm]),
     PageBreak(),
 ]
@@ -170,7 +176,7 @@ story += [
         ["4. Match buyer requests", "15%", "For a buyer's request, rank the 10 best sellers and explain each choice in one sentence."],
         ["5. AI sourcing assistant", "25%", "A working app: a buyer types a need in plain language and gets matched suppliers, supplier checks and price comparisons."],
         ["Design note", "10%", "Two pages on how this would work at a much larger scale, and what we would do next."],
-    ], [4.2 * cm, 1.6 * cm, 10.8 * cm]),
+    ], [4.2 * cm, 1.9 * cm, 10.5 * cm]),
     PageBreak(),
 ]
 
@@ -451,16 +457,39 @@ story += [
 ]
 
 story += [
-    P("11. What comes next", "h1"),
-    P("Step 7: The AI sourcing assistant", "h2"),
-    P("A simple web app where a buyer types a need in everyday language (“brake pads with IATF 16949, no China origin”) and gets "
-      "matched suppliers, a supplier check (trade history, buyers, certificates, warning signs such as depending on one customer "
-      "or re-selling others' goods) and price comparisons by country."),
-    callout("<b>How the AI is kept honest.</b> An AI language model is used for only two jobs: understanding the buyer's sentence, "
-            "and writing the answer in readable words. <b>Every supplier, price and certificate comes from the map</b>, never from the AI's "
-            "memory, and the system checks that the AI's wording mentions nothing that isn't in the results. If nothing matches, "
-            "it says so, then shows the closest alternatives and which requirement it relaxed. The cost per question will be recorded."),
-    Spacer(1, 0.5 * cm),
+    P("11. Step 7: The sourcing assistant (done)", "h1"),
+    Table([[
+        [P("A small web app on top of the map. A buyer types a need in everyday words and gets suppliers, supplier checks "
+           "and prices. It has four screens:"),
+         *bullets(["<b>Search:</b> matched suppliers and their products.",
+                  "<b>Supplier check:</b> all sign-ups of one company together: trade history, buyers, countries, "
+                  "certificates, how responsive it is, and warning signs such as depending on one customer or re-selling "
+                  "goods made by others.",
+                  "<b>Prices:</b> real shipment prices by country next to the prices sellers advertise, all in the same unit.",
+                  "<b>Post a request:</b> the system reads it, the buyer corrects anything misread, then gets matched "
+                  "sellers with reasons."])],
+        list(picture(ROOT / "docs/app_search.png", 7.2, "The search screen: what the system understood, then each seller "
+                     "with a tick or cross for every requirement and the reasons read from the map.")._content),
+    ]], colWidths=[8.7 * cm, 7.4 * cm], style=TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"),
+                                                          ("LEFTPADDING", (0, 0), (-1, -1), 0),
+                                                          ("RIGHTPADDING", (0, 0), (0, -1), 10)])),
+    callout("<b>How it is kept honest: no AI writing at all.</b> We chose not to use an AI language model. The buyer's sentence is "
+            "read with fixed rules and the reference lists (as in step 6) plus the product-code model from step 3. Every sentence "
+            "on screen is a fill-in-the-blanks template whose blanks come from the map, so the assistant has <b>no way</b> to "
+            "invent a supplier, a price or a certificate. It costs nothing per question and gives the same answer every time. If "
+            "nothing fully matches, it says so, shows the closest alternatives and writes on each row what was relaxed. The "
+            "trade-off: unusual wording that the rules don't cover is missed. An AI model could later be added for that first "
+            "reading step only.", colour=colors.HexColor("#eef8f2"), border=GREEN),
+    Spacer(1, 0.2 * cm),
+    table([
+        ["Test from the assignment", "Result"],
+        ["8 buyer questions", "All read correctly, product code right in 8 of 8. Cold-water and warm-water shrimp, two "
+                              "look-alike codes, are told apart"],
+        ["5 posted requests", "10 sellers each, every one with its reasons and shipment records"],
+        ["3 supplier checks", "A Chinese steel maker flagged: 98% of its sales go to one buyer. A Malaysian trader flagged as "
+                              "re-selling pepper it imports. The diamond maker's two sign-ups shown as one company"],
+    ], [4.6 * cm, 12 * cm]),
+    PageBreak(),
 ]
 
 # ------------------------------------------------------------------ 10 progress + glossary
@@ -472,12 +501,12 @@ story += [
         ["Design the map (step 4)", "15%", "Done: design, diagram and reasoning"],
         ["Business questions (step 5)", "15%", "Done: four questions with sample answers, answer times and the assumptions behind them"],
         ["Match buyer requests (step 6)", "15%", "Done: request reader, ranking with reasons, tested on 406 past requests"],
-        ["AI sourcing assistant (step 7)", "25%", "Next; request reader, matcher and business questions ready to plug in"],
-        ["Design note, write-up, 5-minute demo video", "10%", "At the end, using the measurements collected so far"],
+        ["AI sourcing assistant (step 7)", "25%", "Done: four screens, all assignment test cases run and saved"],
+        ["Design note, write-up, 5-minute demo video", "10%", "Next; the write-up (README) is done"],
     ], [7.9 * cm, 2.0 * cm, 6.7 * cm]),
     Spacer(1, 0.2 * cm),
-    P("The hardest and most error-prone part, making the data trustworthy and <b>measuring</b> how trustworthy it is, is complete. "
-      "Everything left builds on it. Roughly 8–10 hours of work remain."),
+    P("All seven steps are built and measured. What is left is the short design note (how the system would grow to 50 million "
+      "records with daily updates, and what was skipped and why) and a demo video of up to 5 minutes. Roughly 3–4 hours of work remain."),
     P("Glossary", "h1"),
     table([
         ["Term", "Meaning"],
@@ -492,7 +521,7 @@ story += [
         ["Precision", "Of the answers the system gave, the share that were correct."],
         ["Recall", "Of the correct answers that exist, the share the system found."],
         ["Test set", "Examples with known answers, kept aside to grade the system fairly."],
-        ["AI language model (LLM)", "Software that reads and writes human language; here only used to understand questions and phrase answers."],
+        ["AI language model (LLM)", "Software that reads and writes human language. Deliberately not used here (see step 7)."],
     ], [4.2 * cm, 12.4 * cm]),
 ]
 

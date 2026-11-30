@@ -1,0 +1,891 @@
+{
+ "request": {
+  "text": "Brake pads manufacturer with IATF 16949, no China origin",
+  "intent": [
+   "suppliers"
+  ],
+  "items": [
+   {
+    "product": "Brake pads",
+    "hs6": "870830",
+    "confidence": 0.999,
+    "method": "model",
+    "alternatives": [
+     [
+      "870830",
+      0.999
+     ],
+     [
+      "100630",
+      0.0
+     ],
+     [
+      "310210",
+      0.0
+     ]
+    ],
+    "quantity": null
+   }
+  ],
+  "destination": null,
+  "destination_country": null,
+  "certifications": [
+   "IATF 16949"
+  ],
+  "preferred_origins": [],
+  "excluded_origins": [
+   "CN"
+  ],
+  "require_lane": false,
+  "must_be": "MANUFACTURER",
+  "specs": [],
+  "spec_words": [],
+  "understood": [
+   [
+    "certification",
+    "IATF 16949",
+    "IATF 16949"
+   ],
+   [
+    "product",
+    "Brake pads",
+    "Brake pads"
+   ],
+   [
+    "HS code",
+    "870830",
+    "confidence 1.00, model"
+   ],
+   [
+    "excluded origin",
+    "China",
+    "China"
+   ],
+   [
+    "seller type",
+    "manufacturer",
+    "manufacturer"
+   ],
+   [
+    "question type",
+    "suppliers",
+    ""
+   ]
+  ]
+ },
+ "suppliers": {
+  "hs6": "870830",
+  "sellers": [
+   {
+    "entity_id": "ENT-00716",
+    "name": "Shree Gayatri Motors Industries Pvt Ltd",
+    "country": "IN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "IATF 16949"
+    ],
+    "company_ids": [
+     "CMP-00716"
+    ],
+    "n_all": 4,
+    "n_12m": 3,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-08-26",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002686",
+      "price_min": 2.91,
+      "title": "Export Quality Brake shoes (OEM available)",
+      "price_max": 3.4
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 5,
+    "chats_accepted": 3,
+    "shipments_to_buyer": 0,
+    "score": 0.3046,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.573,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.3
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "manufacturer": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 870830 3 times in the last 12 months. Lists \u201cExport Quality Brake shoes (OEM available)\u201d at US$2.91\u20133.40/KG. Holds IATF 16949. On the platform: accepted 3 of 5 chat requests. Registered as a manufacturer.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002686",
+      "price_min": 2.91,
+      "title": "Export Quality Brake shoes (OEM available)",
+      "price_max": 3.4
+     }
+    ],
+    "receipts": [
+     "PRD-002686"
+    ]
+   },
+   {
+    "entity_id": "ENT-02178",
+    "name": "Shree Mahalaxmi Automotive Pvt Ltd",
+    "country": "IN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "IATF 16949",
+     "ECE R90",
+     "E-Mark"
+    ],
+    "company_ids": [
+     "CMP-02178"
+    ],
+    "n_all": 9,
+    "n_12m": 3,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-17",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-003042",
+      "price_min": 3.01,
+      "title": "High Quality Brake discs",
+      "price_max": 4.31
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 0,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2921,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.573,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.0
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "manufacturer": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 870830 3 times in the last 12 months. Lists \u201cHigh Quality Brake discs\u201d at US$3.01\u20134.31/KG. Holds IATF 16949. Registered as a manufacturer.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-003042",
+      "price_min": 3.01,
+      "title": "High Quality Brake discs",
+      "price_max": 4.31
+     }
+    ],
+    "receipts": [
+     "PRD-003042"
+    ]
+   },
+   {
+    "entity_id": "ENT-02011",
+    "name": "Sri Bhagwati Auto Components Pvt Ltd",
+    "country": "IN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "DOT",
+     "ISO 9001",
+     "IATF 16949"
+    ],
+    "company_ids": [
+     "CMP-02011"
+    ],
+    "n_all": 3,
+    "n_12m": 2,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-01-19",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000118",
+      "price_min": 2.94,
+      "title": "Disc brake rotors (OEM available)",
+      "price_max": 3.62
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000117",
+      "price_min": 2.72,
+      "title": "Disc brake rotors (OEM available)",
+      "price_max": 3.9
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 0,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2791,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.506,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.158
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "manufacturer": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 870830 2 times in the last 12 months. Lists \u201cDisc brake rotors (OEM available)\u201d at US$2.94\u20133.62/KG. Holds IATF 16949. On the platform: answered 1 earlier RFQ. Registered as a manufacturer.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000118",
+      "price_min": 2.94,
+      "title": "Disc brake rotors (OEM available)",
+      "price_max": 3.62
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000117",
+      "price_min": 2.72,
+      "title": "Disc brake rotors (OEM available)",
+      "price_max": 3.9
+     }
+    ],
+    "receipts": [
+     "PRD-000118",
+     "PRD-000117"
+    ]
+   },
+   {
+    "entity_id": "ENT-00040",
+    "name": "Cahaya Trading Sdn Bhd",
+    "country": "MY",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "IATF 16949",
+     "DOT"
+    ],
+    "company_ids": [
+     "CMP-00040"
+    ],
+    "n_all": 35,
+    "n_12m": 17,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 12,
+    "origins": [
+     "IN",
+     "MY",
+     "AE",
+     "TR"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-25",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004396",
+      "price_min": 2.85,
+      "title": "Best Price Brake calipers",
+      "price_max": 3.89
+     },
+     {
+      "unit": "KG",
+      "origin": "MY",
+      "id": "PRD-004394",
+      "price_min": 2.98,
+      "title": "Export Quality Brake pads | Malaysia Origin",
+      "price_max": 4.04
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 5,
+    "chats_accepted": 3,
+    "shipments_to_buyer": 0,
+    "score": 0.4173,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.923,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.55
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "manufacturer": false
+    },
+    "met": 1,
+    "explanation": "Exported HS 870830 17 times in the last 12 months. Lists \u201cExport Quality Brake pads | Malaysia Origin\u201d at US$2.98\u20134.04/KG. 12 shipments of China origin not counted (excluded). Holds IATF 16949. On the platform: answered 2 earlier RFQs, accepted 3 of 5 chat requests. Registered as trader, not a manufacturer (requirement relaxed).",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": "MY",
+      "id": "PRD-004394",
+      "price_min": 2.98,
+      "title": "Export Quality Brake pads | Malaysia Origin",
+      "price_max": 4.04
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004396",
+      "price_min": 2.85,
+      "title": "Best Price Brake calipers",
+      "price_max": 3.89
+     }
+    ],
+    "receipts": [
+     "PRD-004394",
+     "PRD-004396"
+    ]
+   },
+   {
+    "entity_id": "ENT-00170",
+    "name": "\u00d6zt\u00fcrk Otomotiv San. ve Tic. Ltd. \u015eti.",
+    "country": "TR",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "IATF 16949",
+     "DOT",
+     "E-Mark"
+    ],
+    "company_ids": [
+     "CMP-00170"
+    ],
+    "n_all": 35,
+    "n_12m": 14,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "TR"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-22",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000488",
+      "price_min": 3.09,
+      "title": "Premium Disc brake rotors (OEM available)",
+      "price_max": 4.3
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 2,
+    "chats_accepted": 2,
+    "shipments_to_buyer": 0,
+    "score": 0.4132,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.881,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.75
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "manufacturer": false
+    },
+    "met": 1,
+    "explanation": "Exported HS 870830 14 times in the last 12 months. Lists \u201cPremium Disc brake rotors (OEM available)\u201d at US$3.09\u20134.30/KG. Holds IATF 16949. On the platform: answered 2 earlier RFQs, accepted 2 of 2 chat requests. Registered as supplier, not a manufacturer (requirement relaxed).",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000488",
+      "price_min": 3.09,
+      "title": "Premium Disc brake rotors (OEM available)",
+      "price_max": 4.3
+     }
+    ],
+    "receipts": [
+     "PRD-000488"
+    ]
+   },
+   {
+    "entity_id": "ENT-03089",
+    "name": "Al Barakah Tyres FZE",
+    "country": "AE",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "IATF 16949",
+     "ISO 9001",
+     "DOT"
+    ],
+    "company_ids": [
+     "CMP-03089"
+    ],
+    "n_all": 12,
+    "n_12m": 6,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 4,
+    "origins": [
+     "TR"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-07-04",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004324",
+      "price_min": 2.93,
+      "title": "High Quality Brake discs",
+      "price_max": 3.49
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 2,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.351,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.703,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.5
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "manufacturer": false
+    },
+    "met": 1,
+    "explanation": "Exported HS 870830 6 times in the last 12 months. Lists \u201cHigh Quality Brake discs\u201d at US$2.93\u20133.49/KG. 4 shipments of China origin not counted (excluded). Holds IATF 16949. On the platform: answered 2 earlier RFQs, accepted 1 of 2 chat requests. Registered as trader, not a manufacturer (requirement relaxed).",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004324",
+      "price_min": 2.93,
+      "title": "High Quality Brake discs",
+      "price_max": 3.49
+     }
+    ],
+    "receipts": [
+     "PRD-004324"
+    ]
+   },
+   {
+    "entity_id": "ENT-03784",
+    "name": "Ege Otomotiv San. ve Tic. A.\u015e.",
+    "country": "TR",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "IATF 16949"
+    ],
+    "company_ids": [
+     "CMP-03784"
+    ],
+    "n_all": 20,
+    "n_12m": 6,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "TR"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-08-14",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002523",
+      "price_min": 3.08,
+      "title": "Best Price Brake calipers",
+      "price_max": 3.71
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 1,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.3406,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.703,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.25
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "manufacturer": false
+    },
+    "met": 1,
+    "explanation": "Exported HS 870830 6 times in the last 12 months. Lists \u201cBest Price Brake calipers\u201d at US$3.08\u20133.71/KG. Holds IATF 16949. On the platform: answered 2 earlier RFQs, accepted 0 of 1 chat request. Registered as supplier, not a manufacturer (requirement relaxed).",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002523",
+      "price_min": 3.08,
+      "title": "Best Price Brake calipers",
+      "price_max": 3.71
+     }
+    ],
+    "receipts": [
+     "PRD-002523"
+    ]
+   },
+   {
+    "entity_id": "ENT-01360",
+    "name": "Al Shehri General Trading Est.",
+    "country": "SA",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "IATF 16949",
+     "ECE R90",
+     "ISO 9001"
+    ],
+    "company_ids": [
+     "CMP-01360"
+    ],
+    "n_all": 9,
+    "n_12m": 3,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "TR",
+     "GB"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-24",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004450",
+      "price_min": 2.97,
+      "title": "Wholesale Disc brake rotors (OEM available)",
+      "price_max": 3.6
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004452",
+      "price_min": 2.84,
+      "title": "Brake calipers - Bulk Supply",
+      "price_max": 3.84
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 4,
+    "chats_accepted": 3,
+    "shipments_to_buyer": 0,
+    "score": 0.3143,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.573,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.533
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "manufacturer": false
+    },
+    "met": 1,
+    "explanation": "Exported HS 870830 3 times in the last 12 months. Lists \u201cWholesale Disc brake rotors (OEM available)\u201d at US$2.97\u20133.60/KG. Holds IATF 16949. On the platform: answered 1 earlier RFQ, accepted 3 of 4 chat requests. Registered as trader, not a manufacturer (requirement relaxed).",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004450",
+      "price_min": 2.97,
+      "title": "Wholesale Disc brake rotors (OEM available)",
+      "price_max": 3.6
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004452",
+      "price_min": 2.84,
+      "title": "Brake calipers - Bulk Supply",
+      "price_max": 3.84
+     }
+    ],
+    "receipts": [
+     "PRD-004450",
+     "PRD-004452"
+    ]
+   },
+   {
+    "entity_id": "ENT-03285",
+    "name": "Sri Saraswati Automotive Pvt Ltd",
+    "country": "IN",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "E-Mark",
+     "IATF 16949"
+    ],
+    "company_ids": [
+     "CMP-03285"
+    ],
+    "n_all": 14,
+    "n_12m": 4,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-07-24",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002480",
+      "price_min": 2.75,
+      "title": "Premium Brake calipers",
+      "price_max": 3.69
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002481",
+      "price_min": 2.74,
+      "title": "Export Quality Brake pads (OEM available)",
+      "price_max": 3.7
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002482",
+      "price_min": 3.09,
+      "title": "Premium Brake shoes for Export",
+      "price_max": 3.72
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 0,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.3073,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.625,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.0
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "manufacturer": false
+    },
+    "met": 1,
+    "explanation": "Exported HS 870830 4 times in the last 12 months. Lists \u201cExport Quality Brake pads (OEM available)\u201d at US$2.74\u20133.70/KG. Holds IATF 16949. Registered as supplier, not a manufacturer (requirement relaxed).",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002481",
+      "price_min": 2.74,
+      "title": "Export Quality Brake pads (OEM available)",
+      "price_max": 3.7
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002480",
+      "price_min": 2.75,
+      "title": "Premium Brake calipers",
+      "price_max": 3.69
+     }
+    ],
+    "receipts": [
+     "PRD-002481",
+     "PRD-002480"
+    ]
+   },
+   {
+    "entity_id": "ENT-03337",
+    "name": "Jai Balaji Auto Parts Impex Pvt Ltd",
+    "country": "IN",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "IATF 16949",
+     "ISO 9001",
+     "ECE R90"
+    ],
+    "company_ids": [
+     "CMP-03337"
+    ],
+    "n_all": 13,
+    "n_12m": 3,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-04-09",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001730",
+      "price_min": 2.86,
+      "title": "Premium Brake pads - Bulk Supply",
+      "price_max": 3.16
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 1,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2987,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.573,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.158
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "manufacturer": false
+    },
+    "met": 1,
+    "explanation": "Exported HS 870830 3 times in the last 12 months. Lists \u201cPremium Brake pads - Bulk Supply\u201d at US$2.86\u20133.16/KG. Holds IATF 16949. On the platform: answered 1 earlier RFQ, accepted 0 of 1 chat request. Registered as supplier, not a manufacturer (requirement relaxed).",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001730",
+      "price_min": 2.86,
+      "title": "Premium Brake pads - Bulk Supply",
+      "price_max": 3.16
+     }
+    ],
+    "receipts": [
+     "PRD-001730"
+    ]
+   }
+  ],
+  "notes": [
+   "3 sellers meet every requirement (certifications, manufacturer); the rest of the list relaxes at least one, marked on each row."
+  ],
+  "total_candidates": 55
+ },
+ "prices": null,
+ "ms": 59
+}

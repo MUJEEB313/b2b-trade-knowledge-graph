@@ -1,0 +1,526 @@
+{
+ "identity": {
+  "entity_id": "ENT-04013",
+  "name": "Shenzhen Yijia Steel Co., Ltd.",
+  "country": "CN",
+  "country_name": "China",
+  "type": "MANUFACTURER",
+  "on_platform": true,
+  "certifications": [],
+  "registrations": [
+   {
+    "company_type": "Manufacturer and Exporter",
+    "website": "https://www.shenzhenyijiasteel.com",
+    "company_id": "CMP-04013",
+    "city": "Shenzhen",
+    "employee_range": "11-50",
+    "name": "Shenzhen Yijia Steel Co., Ltd.",
+    "registered_on": "2024-08-16",
+    "year_established": "1999"
+   }
+  ]
+ },
+ "exports": [
+  {
+   "shipment_id": "SHP-0000418",
+   "date": "2024-12-19",
+   "value_usd": 136132.72,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000434",
+   "date": "2025-11-08",
+   "value_usd": 1998496.38,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000417",
+   "date": "2025-07-06",
+   "value_usd": 94915.39,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "730640",
+   "hs_description": "Tubes and pipes, welded, of circular cross-section, of stainless steel",
+   "buyer_id": "EXT-3fde33a031",
+   "buyer": "Al Harbi Wholesale Est..",
+   "buyer_on_platform": false,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000430",
+   "date": "2025-10-22",
+   "value_usd": 2772889.04,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000413",
+   "date": "2025-07-11",
+   "value_usd": 2507377.28,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000412",
+   "date": "2025-02-06",
+   "value_usd": 315195.07,
+   "origin": "CN",
+   "destination": "AE",
+   "hs6": "730640",
+   "hs_description": "Tubes and pipes, welded, of circular cross-section, of stainless steel",
+   "buyer_id": "ENT-02436",
+   "buyer": "Dune Line International Trading FZE",
+   "buyer_on_platform": true,
+   "buyer_country": "AE"
+  },
+  {
+   "shipment_id": "SHP-0000425",
+   "date": "2026-06-25",
+   "value_usd": 1754949.52,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000426",
+   "date": "2026-06-03",
+   "value_usd": 862565.94,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000421",
+   "date": "2025-06-21",
+   "value_usd": 523785.81,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000431",
+   "date": "2026-01-05",
+   "value_usd": 1924832.87,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000427",
+   "date": "2025-11-28",
+   "value_usd": 1730134.63,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000433",
+   "date": "2025-01-04",
+   "value_usd": 212077.78,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000416",
+   "date": "2025-10-06",
+   "value_usd": 2103948.57,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000420",
+   "date": "2025-12-12",
+   "value_usd": 413593.79,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000432",
+   "date": "2026-07-18",
+   "value_usd": 374036.57,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000415",
+   "date": "2025-09-25",
+   "value_usd": 834485.76,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000428",
+   "date": "2024-11-15",
+   "value_usd": 767463.37,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000435",
+   "date": "2025-12-12",
+   "value_usd": 2728175.19,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000414",
+   "date": "2026-02-26",
+   "value_usd": 1466272.42,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000436",
+   "date": "2025-06-27",
+   "value_usd": 137925.43,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000422",
+   "date": "2026-07-31",
+   "value_usd": 655849.28,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000423",
+   "date": "2026-08-23",
+   "value_usd": 2286832.52,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000429",
+   "date": "2026-08-13",
+   "value_usd": 241502.0,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "730640",
+   "hs_description": "Tubes and pipes, welded, of circular cross-section, of stainless steel",
+   "buyer_id": "EXT-3fde33a031",
+   "buyer": "Al Harbi Wholesale Est..",
+   "buyer_on_platform": false,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000424",
+   "date": "2026-04-18",
+   "value_usd": 1836067.05,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  },
+  {
+   "shipment_id": "SHP-0000419",
+   "date": "2025-12-31",
+   "value_usd": 936741.14,
+   "origin": "CN",
+   "destination": "SA",
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_on_platform": true,
+   "buyer_country": "SA"
+  }
+ ],
+ "imports": [],
+ "export_value": 29616245.52,
+ "import_value": 0.0,
+ "listings": [
+  {
+   "product_id": "PRD-000068",
+   "title": "SS 304 welded tubes | China Origin",
+   "hs6": "730640",
+   "price_min": 1.78412,
+   "price_max": 2.22111,
+   "unit": "KG",
+   "listed_on": "2026-04-17"
+  }
+ ],
+ "platform": {
+  "chat_requests_received": 2,
+  "chats_accepted": 1,
+  "chats_rejected": 0,
+  "quotations_sent": 0,
+  "profile_views_received": 4,
+  "product_views_received": 1,
+  "rfqs_answered": 1,
+  "rfq_examples": [
+   "RFQ-0070"
+  ],
+  "rfqs_posted": 0
+ },
+ "data_end": "2026-09-30",
+ "country_names": {
+  "AE": "United Arab Emirates",
+  "BD": "Bangladesh",
+  "BR": "Brazil",
+  "CN": "China",
+  "DE": "Germany",
+  "EG": "Egypt",
+  "GB": "United Kingdom",
+  "ID": "Indonesia",
+  "IN": "India",
+  "IT": "Italy",
+  "KE": "Kenya",
+  "LK": "Sri Lanka",
+  "MY": "Malaysia",
+  "PK": "Pakistan",
+  "SA": "Saudi Arabia",
+  "TR": "Turkey",
+  "US": "United States",
+  "VN": "Vietnam",
+  "ZA": "South Africa"
+ },
+ "history": [
+  {
+   "quarter": "2024Q4",
+   "shipments": 2,
+   "value_usd": 903596.09
+  },
+  {
+   "quarter": "2025Q1",
+   "shipments": 2,
+   "value_usd": 527272.85
+  },
+  {
+   "quarter": "2025Q2",
+   "shipments": 2,
+   "value_usd": 661711.24
+  },
+  {
+   "quarter": "2025Q3",
+   "shipments": 3,
+   "value_usd": 3436778.4299999997
+  },
+  {
+   "quarter": "2025Q4",
+   "shipments": 7,
+   "value_usd": 12683978.74
+  },
+  {
+   "quarter": "2026Q1",
+   "shipments": 2,
+   "value_usd": 3391105.29
+  },
+  {
+   "quarter": "2026Q2",
+   "shipments": 3,
+   "value_usd": 4453582.51
+  },
+  {
+   "quarter": "2026Q3",
+   "shipments": 4,
+   "value_usd": 3558220.37
+  }
+ ],
+ "buyers": [
+  {
+   "buyer_id": "ENT-00265",
+   "buyer": "Al Dossary Wholesale Est.",
+   "buyer_country": "SA",
+   "buyer_on_platform": true,
+   "shipments": 22,
+   "value_usd": 28964633.06,
+   "share_of_value": 0.9779981409338343
+  },
+  {
+   "buyer_id": "EXT-3fde33a031",
+   "buyer": "Al Harbi Wholesale Est..",
+   "buyer_country": "SA",
+   "buyer_on_platform": false,
+   "shipments": 2,
+   "value_usd": 336417.39,
+   "share_of_value": 0.01135921802690404
+  },
+  {
+   "buyer_id": "ENT-02436",
+   "buyer": "Dune Line International Trading FZE",
+   "buyer_country": "AE",
+   "buyer_on_platform": true,
+   "shipments": 1,
+   "value_usd": 315195.07,
+   "share_of_value": 0.010642641039261618
+  }
+ ],
+ "destinations": [
+  {
+   "destination": "SA",
+   "country": "Saudi Arabia",
+   "shipments": 24,
+   "value_usd": 29301050.45,
+   "share_of_value": 0.9893573589607384
+  },
+  {
+   "destination": "AE",
+   "country": "United Arab Emirates",
+   "shipments": 1,
+   "value_usd": 315195.07,
+   "share_of_value": 0.010642641039261618
+  }
+ ],
+ "origins": [
+  {
+   "origin": "CN",
+   "country": "China",
+   "shipments": 25,
+   "value_usd": 29616245.519999996,
+   "share_of_value": 0.9999999999999999
+  }
+ ],
+ "products_shipped": [
+  {
+   "hs6": "720839",
+   "hs_description": "Flat-rolled iron or non-alloy steel, width >=600mm, hot-rolled, in coils, thickness <3mm",
+   "shipments": 22,
+   "value_usd": 28964633.06,
+   "share_of_value": 0.9779981409338343
+  },
+  {
+   "hs6": "730640",
+   "hs_description": "Tubes and pipes, welded, of circular cross-section, of stainless steel",
+   "shipments": 3,
+   "value_usd": 651612.46,
+   "share_of_value": 0.022001859066165655
+  }
+ ],
+ "suppliers": [],
+ "flags": [
+  {
+   "flag": "Customer concentration",
+   "level": "HIGH",
+   "finding": "98% of export value (US$28,964,633 of US$29,616,246) went to one buyer, Al Dossary Wholesale Est.. Above the 60 % limit.",
+   "evidence": "SHP-0000418, SHP-0000434, SHP-0000430"
+  },
+  {
+   "flag": "Trading vs manufacturing",
+   "level": "OK",
+   "finding": "Manufacturer: its shipments are goods of its own country. Declared: Manufacturer and Exporter. 0% of its export shipments carry goods produced outside China.",
+   "evidence": "SHP-0000418, SHP-0000434"
+  }
+ ]
+}

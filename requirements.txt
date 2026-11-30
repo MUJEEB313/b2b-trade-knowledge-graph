@@ -11,3 +11,4 @@ matplotlib==3.11.2
 jupyterlab==4.6.6
 ipykernel==7.4.0
 nbconvert==7.17.2
+streamlit==1.67.0

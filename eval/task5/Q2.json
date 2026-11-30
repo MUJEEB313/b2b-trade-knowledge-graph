@@ -1,0 +1,858 @@
+{
+ "request": {
+  "text": "HDPE pipe grade resin, Saudi origin, ISO 9001 certified supplier",
+  "intent": [
+   "suppliers"
+  ],
+  "items": [
+   {
+    "product": "HDPE pipe grade resin",
+    "hs6": "390120",
+    "confidence": 0.984,
+    "method": "model",
+    "alternatives": [
+     [
+      "390120",
+      0.984
+     ],
+     [
+      "390761",
+      0.01
+     ],
+     [
+      "390110",
+      0.001
+     ]
+    ],
+    "quantity": null
+   }
+  ],
+  "destination": null,
+  "destination_country": null,
+  "certifications": [
+   "ISO 9001"
+  ],
+  "preferred_origins": [
+   "SA"
+  ],
+  "excluded_origins": [],
+  "require_lane": false,
+  "must_be": null,
+  "specs": [],
+  "spec_words": [],
+  "understood": [
+   [
+    "certification",
+    "ISO 9001",
+    "ISO 9001"
+   ],
+   [
+    "product",
+    "HDPE pipe grade resin",
+    "HDPE pipe grade resin"
+   ],
+   [
+    "HS code",
+    "390120",
+    "confidence 0.98, model"
+   ],
+   [
+    "origin wanted",
+    "Saudi Arabia",
+    "Saudi"
+   ],
+   [
+    "question type",
+    "suppliers",
+    ""
+   ]
+  ]
+ },
+ "suppliers": {
+  "hs6": "390120",
+  "sellers": [
+   {
+    "entity_id": "ENT-04279",
+    "name": "Al Dossary Fertilizers Co.",
+    "country": "SA",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "ISO 9001"
+    ],
+    "company_ids": [
+     "CMP-04279"
+    ],
+    "n_all": 15,
+    "n_12m": 7,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 15,
+    "n_excluded": 0,
+    "origins": [
+     "SA"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-08-27",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002235",
+      "price_min": 0.97196,
+      "title": "Export Quality HDPE blow moulding grade for Export",
+      "price_max": 1.26695
+     },
+     {
+      "unit": "KG",
+      "origin": "SA",
+      "id": "PRD-002234",
+      "price_min": 0.98915,
+      "title": "HDPE granules | Saudi Arabia Origin",
+      "price_max": 1.4319600000000001
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 1,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.4434,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.735,
+     "lane": 0.0,
+     "origin": 1.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.5
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "origin": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 390120 7 times in the last 12 months. Lists \u201cExport Quality HDPE blow moulding grade for Export\u201d at US$0.97\u20131.27/KG. 100% of its shipments are of Saudi Arabia origin (preferred). Holds ISO 9001. On the platform: accepted 1 of 1 chat request.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002235",
+      "price_min": 0.97196,
+      "title": "Export Quality HDPE blow moulding grade for Export",
+      "price_max": 1.26695
+     },
+     {
+      "unit": "KG",
+      "origin": "SA",
+      "id": "PRD-002234",
+      "price_min": 0.98915,
+      "title": "HDPE granules | Saudi Arabia Origin",
+      "price_max": 1.4319600000000001
+     }
+    ],
+    "receipts": [
+     "PRD-002235",
+     "PRD-002234"
+    ]
+   },
+   {
+    "entity_id": "ENT-02249",
+    "name": "Al Dossary Plastics Co.",
+    "country": "SA",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "ISO 9001"
+    ],
+    "company_ids": [
+     "CMP-02249"
+    ],
+    "n_all": 4,
+    "n_12m": 3,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 4,
+    "n_excluded": 0,
+    "origins": [
+     "SA"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-06-04",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001471",
+      "price_min": 0.9430599999999999,
+      "title": "Premium HDPE pipe grade PE100 for Export",
+      "price_max": 1.23597
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 0,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.3755,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.573,
+     "lane": 0.0,
+     "origin": 1.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.0
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "origin": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 390120 3 times in the last 12 months. Lists \u201cPremium HDPE pipe grade PE100 for Export\u201d at US$0.94\u20131.24/KG. 100% of its shipments are of Saudi Arabia origin (preferred). Holds ISO 9001.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001471",
+      "price_min": 0.9430599999999999,
+      "title": "Premium HDPE pipe grade PE100 for Export",
+      "price_max": 1.23597
+     }
+    ],
+    "receipts": [
+     "PRD-001471"
+    ]
+   },
+   {
+    "entity_id": "ENT-00299",
+    "name": "Al Shehri Fertilizers Est.",
+    "country": "SA",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "ISO 9001"
+    ],
+    "company_ids": [
+     "CMP-00299",
+     "CMP-01378",
+     "CMP-01126"
+    ],
+    "n_all": 3,
+    "n_12m": 2,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 3,
+    "n_excluded": 0,
+    "origins": [
+     "SA"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-06-19",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001470",
+      "price_min": 0.90704,
+      "title": "Best Price HDPE pipe grade PE100 for Export",
+      "price_max": 1.0142
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 1,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.3559,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.506,
+     "lane": 0.0,
+     "origin": 1.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.0
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "origin": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 390120 2 times in the last 12 months. Lists \u201cBest Price HDPE pipe grade PE100 for Export\u201d at US$0.91\u20131.01/KG. 100% of its shipments are of Saudi Arabia origin (preferred). Holds ISO 9001. On the platform: accepted 0 of 1 chat request.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001470",
+      "price_min": 0.90704,
+      "title": "Best Price HDPE pipe grade PE100 for Export",
+      "price_max": 1.0142
+     }
+    ],
+    "receipts": [
+     "PRD-001470"
+    ]
+   },
+   {
+    "entity_id": "ENT-01135",
+    "name": "Al Fajr Agri Inputs LLC",
+    "country": "AE",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "ISO 9001",
+     "REACH"
+    ],
+    "company_ids": [
+     "CMP-01135"
+    ],
+    "n_all": 12,
+    "n_12m": 2,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 12,
+    "n_excluded": 0,
+    "origins": [
+     "SA"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-03",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004603",
+      "price_min": 0.98189,
+      "title": "High Quality High density polyethylene for Export",
+      "price_max": 1.10151
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004602",
+      "price_min": 0.8709,
+      "title": "Export Quality High density polyethylene",
+      "price_max": 1.29432
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 0,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.3559,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.506,
+     "lane": 0.0,
+     "origin": 1.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.0
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "origin": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 390120 2 times in the last 12 months. Lists \u201cHigh Quality High density polyethylene for Export\u201d at US$0.98\u20131.10/KG. 100% of its shipments are of Saudi Arabia origin (preferred). Holds ISO 9001.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004603",
+      "price_min": 0.98189,
+      "title": "High Quality High density polyethylene for Export",
+      "price_max": 1.10151
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004602",
+      "price_min": 0.8709,
+      "title": "Export Quality High density polyethylene",
+      "price_max": 1.29432
+     }
+    ],
+    "receipts": [
+     "PRD-004603",
+     "PRD-004602"
+    ]
+   },
+   {
+    "entity_id": "ENT-00365",
+    "name": "Al Khobar Star Plastics Co.",
+    "country": "SA",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "Halal",
+     "REACH",
+     "ISO 9001",
+     "ISO 14001",
+     "GMP"
+    ],
+    "company_ids": [
+     "CMP-02294",
+     "CMP-00365",
+     "CMP-02595"
+    ],
+    "n_all": 1,
+    "n_12m": 0,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 1,
+    "n_excluded": 0,
+    "origins": [
+     "SA"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2025-07-26",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000552",
+      "price_min": 0.98576,
+      "title": "Premium HDPE granules for Export",
+      "price_max": 1.44266
+     },
+     {
+      "unit": "KG",
+      "origin": "SA",
+      "id": "PRD-000553",
+      "price_min": 0.9474600000000001,
+      "title": "HDPE granules | Saudi Arabia Origin",
+      "price_max": 1.30097
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 3,
+    "chats_accepted": 3,
+    "shipments_to_buyer": 0,
+    "score": 0.3021,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.25,
+     "lane": 0.0,
+     "origin": 1.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.5
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "origin": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 390120 1 time before, last on 2025-07-26. Lists \u201cPremium HDPE granules for Export\u201d at US$0.99\u20131.44/KG. 100% of its shipments are of Saudi Arabia origin (preferred). Holds ISO 9001. On the platform: accepted 3 of 3 chat requests.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000552",
+      "price_min": 0.98576,
+      "title": "Premium HDPE granules for Export",
+      "price_max": 1.44266
+     },
+     {
+      "unit": "KG",
+      "origin": "SA",
+      "id": "PRD-000553",
+      "price_min": 0.9474600000000001,
+      "title": "HDPE granules | Saudi Arabia Origin",
+      "price_max": 1.30097
+     }
+    ],
+    "receipts": [
+     "PRD-000552",
+     "PRD-000553"
+    ]
+   },
+   {
+    "entity_id": "ENT-00521",
+    "name": "Najd Fertilizers Est.",
+    "country": "SA",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "Halal",
+     "ISO 9001"
+    ],
+    "company_ids": [
+     "CMP-00521",
+     "CMP-03411"
+    ],
+    "n_all": 0,
+    "n_12m": 0,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [],
+    "qty_12m": 0,
+    "last_shipment": null,
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002817",
+      "price_min": 0.9884299999999999,
+      "title": "HDPE blow moulding grade (OEM available)",
+      "price_max": 1.4548599999999998
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 2,
+    "chats_accepted": 2,
+    "shipments_to_buyer": 0,
+    "score": 0.3021,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.25,
+     "lane": 0.0,
+     "origin": 1.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.5
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "origin": true
+    },
+    "met": 2,
+    "explanation": "Lists \u201cHDPE blow moulding grade (OEM available)\u201d at US$0.99\u20131.45/KG. Holds ISO 9001. On the platform: accepted 2 of 2 chat requests.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002817",
+      "price_min": 0.9884299999999999,
+      "title": "HDPE blow moulding grade (OEM available)",
+      "price_max": 1.4548599999999998
+     }
+    ],
+    "receipts": [
+     "PRD-002817"
+    ]
+   },
+   {
+    "entity_id": "ENT-03945",
+    "name": "Najd Polymers Co.",
+    "country": "SA",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "REACH",
+     "ISO 9001"
+    ],
+    "company_ids": [
+     "CMP-03945"
+    ],
+    "n_all": 4,
+    "n_12m": 0,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 4,
+    "n_excluded": 0,
+    "origins": [
+     "SA"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2025-05-12",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000911",
+      "price_min": 0.8801,
+      "title": "Best Price HDPE blow moulding grade",
+      "price_max": 1.23829
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000910",
+      "price_min": 0.91134,
+      "title": "Premium HDPE granules for Export",
+      "price_max": 1.0808499999999999
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 3,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2882,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.25,
+     "lane": 0.0,
+     "origin": 1.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.167
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "origin": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 390120 4 times before, last on 2025-05-12. Lists \u201cBest Price HDPE blow moulding grade\u201d at US$0.88\u20131.24/KG. 100% of its shipments are of Saudi Arabia origin (preferred). Holds ISO 9001. On the platform: accepted 1 of 3 chat requests.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000911",
+      "price_min": 0.8801,
+      "title": "Best Price HDPE blow moulding grade",
+      "price_max": 1.23829
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000910",
+      "price_min": 0.91134,
+      "title": "Premium HDPE granules for Export",
+      "price_max": 1.0808499999999999
+     }
+    ],
+    "receipts": [
+     "PRD-000911",
+     "PRD-000910"
+    ]
+   },
+   {
+    "entity_id": "ENT-02257",
+    "name": "Silver Sands Commodities Trading FZE",
+    "country": "AE",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "FDA Registered",
+     "ISO 9001",
+     "Halal"
+    ],
+    "company_ids": [
+     "CMP-03666",
+     "CMP-02257"
+    ],
+    "n_all": 10,
+    "n_12m": 2,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 5,
+    "n_excluded": 0,
+    "origins": [
+     "SA",
+     "AE",
+     "ZA"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-08-24",
+    "lane_shipments": [],
+    "listings": [],
+    "rfqs_answered": 3,
+    "chats_in": 1,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2753,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.256,
+     "lane": 0.0,
+     "origin": 0.5,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.815
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "origin": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 390120 2 times in the last 12 months. 50% of its shipments are of Saudi Arabia origin (preferred). Holds ISO 9001. On the platform: answered 3 earlier RFQs, accepted 1 of 1 chat request.",
+    "products": [],
+    "receipts": []
+   },
+   {
+    "entity_id": "ENT-02366",
+    "name": "Al Bayan Plastics LLC",
+    "country": "AE",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "Halal",
+     "ISO 9001",
+     "ISO 14001"
+    ],
+    "company_ids": [
+     "CMP-02366",
+     "CMP-03087"
+    ],
+    "n_all": 1,
+    "n_12m": 0,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 1,
+    "n_excluded": 0,
+    "origins": [
+     "SA"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2025-08-05",
+    "lane_shipments": [],
+    "listings": [],
+    "rfqs_answered": 1,
+    "chats_in": 2,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2149,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.0,
+     "lane": 0.0,
+     "origin": 1.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.158
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "origin": true
+    },
+    "met": 2,
+    "explanation": "Exported HS 390120 1 time before, last on 2025-08-05. 100% of its shipments are of Saudi Arabia origin (preferred). Holds ISO 9001. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests.",
+    "products": [],
+    "receipts": []
+   },
+   {
+    "entity_id": "ENT-00509",
+    "name": "Keystone Cosmetics L.L.C.",
+    "country": "US",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "ISO 9001",
+     "Halal"
+    ],
+    "company_ids": [
+     "CMP-00509",
+     "CMP-04109",
+     "CMP-04896"
+    ],
+    "n_all": 89,
+    "n_12m": 34,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "US"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-08",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": "US",
+      "id": "PRD-000127",
+      "price_min": 0.88058,
+      "title": "Premium High density polyethylene | United States Origin",
+      "price_max": 1.30352
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000126",
+      "price_min": 0.8585900000000001,
+      "title": "Wholesale High density polyethylene - Bulk Supply",
+      "price_max": 1.1249200000000001
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 0,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.4271,
+    "meets_requirements": true,
+    "components": {
+     "product": 1.0,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 1.0,
+     "capacity": 0.0,
+     "responsiveness": 0.25
+    },
+    "spec_shipments": [],
+    "spec_listings": [],
+    "requirements": {
+     "certifications": true,
+     "origin": false
+    },
+    "met": 1,
+    "explanation": "Exported HS 390120 34 times in the last 12 months. Lists \u201cPremium High density polyethylene | United States Origin\u201d at US$0.88\u20131.30/KG. Holds ISO 9001. On the platform: answered 2 earlier RFQs. No shipment or listing of Saudi Arabia origin (requirement relaxed).",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": "US",
+      "id": "PRD-000127",
+      "price_min": 0.88058,
+      "title": "Premium High density polyethylene | United States Origin",
+      "price_max": 1.30352
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000126",
+      "price_min": 0.8585900000000001,
+      "title": "Wholesale High density polyethylene - Bulk Supply",
+      "price_max": 1.1249200000000001
+     }
+    ],
+    "receipts": [
+     "PRD-000127",
+     "PRD-000126"
+    ]
+   }
+  ],
+  "notes": [
+   "9 sellers meet every requirement (certifications, origin); the rest of the list relaxes at least one, marked on each row."
+  ],
+  "total_candidates": 79
+ },
+ "prices": null,
+ "ms": 74
+}

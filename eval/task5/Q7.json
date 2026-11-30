@@ -1,0 +1,1048 @@
+{
+ "request": {
+  "text": "Radial car tyres 205/55R16, 2 x 40ft containers to Mombasa",
+  "intent": [
+   "suppliers"
+  ],
+  "items": [
+   {
+    "product": "Radial car tyres 205/55R16",
+    "hs6": "401110",
+    "confidence": 0.999,
+    "method": "model",
+    "alternatives": [
+     [
+      "401110",
+      0.999
+     ],
+     [
+      "401120",
+      0.001
+     ],
+     [
+      "870899",
+      0.0
+     ]
+    ],
+    "quantity": 2,
+    "unit": "x40ft container",
+    "quantity_canonical": null,
+    "canonical_unit": null,
+    "quantity_text": "2 x 40ft containers"
+   }
+  ],
+  "destination": {
+   "text": "Mombasa",
+   "kind": "port",
+   "port": "Mombasa",
+   "country_iso": "KE"
+  },
+  "destination_country": "KE",
+  "certifications": [],
+  "preferred_origins": [],
+  "excluded_origins": [],
+  "require_lane": false,
+  "must_be": null,
+  "specs": [
+   "205/55r16"
+  ],
+  "spec_words": [
+   "205/55R16"
+  ],
+  "understood": [
+   [
+    "quantity",
+    "2 x 40ft containers",
+    "2 x 40ft containers"
+   ],
+   [
+    "product",
+    "Radial car tyres 205/55R16",
+    "Radial car tyres 205/55R16"
+   ],
+   [
+    "HS code",
+    "401110",
+    "confidence 1.00, model"
+   ],
+   [
+    "destination",
+    "Kenya (Mombasa)",
+    "Mombasa"
+   ],
+   [
+    "grade / size",
+    "205/55R16",
+    "205/55R16"
+   ],
+   [
+    "question type",
+    "suppliers",
+    ""
+   ]
+  ]
+ },
+ "suppliers": {
+  "hs6": "401110",
+  "sellers": [
+   {
+    "entity_id": "ENT-01919",
+    "name": "Shenzhen Anjia Auto Parts Co., Ltd.",
+    "country": "CN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "ISO 9001"
+    ],
+    "company_ids": [
+     "CMP-01919"
+    ],
+    "n_all": 5,
+    "n_12m": 4,
+    "n_dest_12m": 3,
+    "n_dest_all": 3,
+    "n_port_12m": 3,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "CN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-07-04",
+    "lane_shipments": [
+     "SHP-0007326",
+     "SHP-0007329",
+     "SHP-0007328"
+    ],
+    "listings": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-000979",
+      "price_min": 24.56,
+      "title": "High Quality PCR tyres - Bulk Supply",
+      "price_max": 31.43
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-000980",
+      "price_min": 26.12,
+      "title": "Passenger car tyres for Export",
+      "price_max": 28.85
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 1,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.4349,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.625,
+     "lane": 0.54,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.658
+    },
+    "spec_shipments": [
+     "SHP-0007325",
+     "SHP-0007328"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 401110 to Kenya 3 times in the last 12 months, 3 of them to Mombasa. Lists \u201cPassenger car tyres for Export\u201d at US$26.12\u201328.85/PCS. On the platform: answered 1 earlier RFQ, accepted 1 of 1 chat request. 2 shipments mention 205/55R16.",
+    "products": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-000980",
+      "price_min": 26.12,
+      "title": "Passenger car tyres for Export",
+      "price_max": 28.85
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-000979",
+      "price_min": 24.56,
+      "title": "High Quality PCR tyres - Bulk Supply",
+      "price_max": 31.43
+     }
+    ],
+    "receipts": [
+     "SHP-0007326",
+     "SHP-0007329",
+     "SHP-0007328",
+     "SHP-0007325",
+     "PRD-000980",
+     "PRD-000979"
+    ]
+   },
+   {
+    "entity_id": "ENT-03389",
+    "name": "Shri Lakshmi Automotive Exports",
+    "country": "IN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "E-Mark",
+     "DOT",
+     "ECE R90"
+    ],
+    "company_ids": [
+     "CMP-03389"
+    ],
+    "n_all": 12,
+    "n_12m": 8,
+    "n_dest_12m": 4,
+    "n_dest_all": 6,
+    "n_port_12m": 4,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-08-09",
+    "lane_shipments": [
+     "SHP-0008477",
+     "SHP-0008484",
+     "SHP-0008485"
+    ],
+    "listings": [],
+    "rfqs_answered": 0,
+    "chats_in": 5,
+    "chats_accepted": 2,
+    "shipments_to_buyer": 0,
+    "score": 0.4191,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.512,
+     "lane": 0.627,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.2
+    },
+    "spec_shipments": [
+     "SHP-0008477",
+     "SHP-0008495",
+     "SHP-0008485",
+     "SHP-0008486",
+     "SHP-0008483",
+     "SHP-0008476"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 401110 to Kenya 4 times in the last 12 months, 4 of them to Mombasa. On the platform: accepted 2 of 5 chat requests. 6 shipments mention 205/55R16.",
+    "products": [],
+    "receipts": [
+     "SHP-0008477",
+     "SHP-0008484",
+     "SHP-0008485",
+     "SHP-0008495"
+    ]
+   },
+   {
+    "entity_id": "ENT-03369",
+    "name": "Al Qahtani Motors Co.",
+    "country": "SA",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "DOT",
+     "E-Mark"
+    ],
+    "company_ids": [
+     "CMP-03369"
+    ],
+    "n_all": 20,
+    "n_12m": 14,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "VN",
+     "MY",
+     "ZA",
+     "CN",
+     "LK",
+     "SA"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-04",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-004733",
+      "price_min": 24.85,
+      "title": "Passenger car tyres",
+      "price_max": 33.24
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-004732",
+      "price_min": 25.01,
+      "title": "PCR tyres",
+      "price_max": 37.45
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-004731",
+      "price_min": 22.99,
+      "title": "High Quality New car tires",
+      "price_max": 30.0
+     }
+    ],
+    "rfqs_answered": 3,
+    "chats_in": 1,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2909,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.881,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.815
+    },
+    "spec_shipments": [
+     "SHP-0032845",
+     "SHP-0032839",
+     "SHP-0032840",
+     "SHP-0032855",
+     "SHP-0032848",
+     "SHP-0032856",
+     "SHP-0032852",
+     "SHP-0032838",
+     "SHP-0032851"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 401110 14 times in the last 12 months (not yet to Kenya). Lists \u201cPassenger car tyres\u201d at US$24.85\u201333.24/PCS. On the platform: answered 3 earlier RFQs, accepted 1 of 1 chat request. 9 shipments mention 205/55R16.",
+    "products": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-004733",
+      "price_min": 24.85,
+      "title": "Passenger car tyres",
+      "price_max": 33.24
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-004732",
+      "price_min": 25.01,
+      "title": "PCR tyres",
+      "price_max": 37.45
+     }
+    ],
+    "receipts": [
+     "SHP-0032845",
+     "SHP-0032839",
+     "SHP-0032840",
+     "PRD-004733",
+     "PRD-004732"
+    ]
+   },
+   {
+    "entity_id": "ENT-04501",
+    "name": "Hoang Long Production Joint Stock Company",
+    "country": "VN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "E-Mark"
+    ],
+    "company_ids": [
+     "CMP-04789",
+     "CMP-04501"
+    ],
+    "n_all": 6,
+    "n_12m": 3,
+    "n_dest_12m": 1,
+    "n_dest_all": 1,
+    "n_port_12m": 1,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "VN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-04-10",
+    "lane_shipments": [
+     "SHP-0008723"
+    ],
+    "listings": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-001206",
+      "price_min": 25.63,
+      "title": "High Quality PCR tyres for Export",
+      "price_max": 28.99
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-001205",
+      "price_min": 25.63,
+      "title": "Best Price Radial car tyres 205/55R16 - Bulk Supply",
+      "price_max": 32.77
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 2,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2863,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.573,
+     "lane": 0.27,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.158
+    },
+    "spec_shipments": [
+     "SHP-0008720",
+     "SHP-0008721"
+    ],
+    "spec_listings": [
+     "PRD-001205"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 401110 to Kenya 1 time in the last 12 months, 1 of them to Mombasa. Lists \u201cBest Price Radial car tyres 205/55R16 - Bulk Supply\u201d at US$25.63\u201332.77/PCS. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. 2 shipments mention 205/55R16. 1 listing mentions 205/55R16.",
+    "products": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-001205",
+      "price_min": 25.63,
+      "title": "Best Price Radial car tyres 205/55R16 - Bulk Supply",
+      "price_max": 32.77
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-001206",
+      "price_min": 25.63,
+      "title": "High Quality PCR tyres for Export",
+      "price_max": 28.99
+     }
+    ],
+    "receipts": [
+     "SHP-0008723",
+     "SHP-0008720",
+     "SHP-0008721",
+     "PRD-001205",
+     "PRD-001206"
+    ]
+   },
+   {
+    "entity_id": "ENT-03912",
+    "name": "PT Mega Utama Ban",
+    "country": "ID",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "DOT"
+    ],
+    "company_ids": [
+     "CMP-03912"
+    ],
+    "n_all": 38,
+    "n_12m": 17,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "ID"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-27",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-003073",
+      "price_min": 25.83,
+      "title": "Wholesale Passenger car tyres - Bulk Supply",
+      "price_max": 29.35
+     }
+    ],
+    "rfqs_answered": 4,
+    "chats_in": 0,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2846,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.923,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.366
+    },
+    "spec_shipments": [
+     "SHP-0021978",
+     "SHP-0021924",
+     "SHP-0022005",
+     "SHP-0021969",
+     "SHP-0021930",
+     "SHP-0021997",
+     "SHP-0021973",
+     "SHP-0021985",
+     "SHP-0021946"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 401110 17 times in the last 12 months (not yet to Kenya). Lists \u201cWholesale Passenger car tyres - Bulk Supply\u201d at US$25.83\u201329.35/PCS. On the platform: answered 4 earlier RFQs. 9 shipments mention 205/55R16.",
+    "products": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-003073",
+      "price_min": 25.83,
+      "title": "Wholesale Passenger car tyres - Bulk Supply",
+      "price_max": 29.35
+     }
+    ],
+    "receipts": [
+     "SHP-0021978",
+     "SHP-0021924",
+     "SHP-0022005",
+     "PRD-003073"
+    ]
+   },
+   {
+    "entity_id": "ENT-02312",
+    "name": "K\u0131l\u0131\u00e7 Otomotiv San. ve Tic. A.\u015e.",
+    "country": "TR",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [],
+    "company_ids": [
+     "CMP-02312"
+    ],
+    "n_all": 24,
+    "n_12m": 12,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "TR"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-27",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "PCS",
+      "origin": "TR",
+      "id": "PRD-001935",
+      "price_min": 23.57,
+      "title": "Export Quality PCR tyres | Turkey Origin",
+      "price_max": 30.17
+     },
+     {
+      "unit": "PCS",
+      "origin": "TR",
+      "id": "PRD-001937",
+      "price_min": 25.11,
+      "title": "Wholesale New car tires | Turkey Origin",
+      "price_max": 33.09
+     }
+    ],
+    "rfqs_answered": 4,
+    "chats_in": 3,
+    "chats_accepted": 2,
+    "shipments_to_buyer": 0,
+    "score": 0.2764,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.848,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.7
+    },
+    "spec_shipments": [
+     "SHP-0013479",
+     "SHP-0013472",
+     "SHP-0013468",
+     "SHP-0013465",
+     "SHP-0013482"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 401110 12 times in the last 12 months (not yet to Kenya). Lists \u201cExport Quality PCR tyres | Turkey Origin\u201d at US$23.57\u201330.17/PCS. On the platform: answered 4 earlier RFQs, accepted 2 of 3 chat requests. 5 shipments mention 205/55R16.",
+    "products": [
+     {
+      "unit": "PCS",
+      "origin": "TR",
+      "id": "PRD-001935",
+      "price_min": 23.57,
+      "title": "Export Quality PCR tyres | Turkey Origin",
+      "price_max": 30.17
+     },
+     {
+      "unit": "PCS",
+      "origin": "TR",
+      "id": "PRD-001937",
+      "price_min": 25.11,
+      "title": "Wholesale New car tires | Turkey Origin",
+      "price_max": 33.09
+     }
+    ],
+    "receipts": [
+     "SHP-0013479",
+     "SHP-0013472",
+     "SHP-0013468",
+     "PRD-001935",
+     "PRD-001937"
+    ]
+   },
+   {
+    "entity_id": "ENT-04059",
+    "name": "Al Noor International LLC",
+    "country": "AE",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "E-Mark"
+    ],
+    "company_ids": [
+     "CMP-04059"
+    ],
+    "n_all": 8,
+    "n_12m": 2,
+    "n_dest_12m": 1,
+    "n_dest_all": 2,
+    "n_port_12m": 1,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN",
+     "GB",
+     "CN",
+     "AE"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-07-02",
+    "lane_shipments": [
+     "SHP-0028878",
+     "SHP-0028881"
+    ],
+    "listings": [
+     {
+      "unit": "PCS",
+      "origin": "AE",
+      "id": "PRD-004085",
+      "price_min": 25.05,
+      "title": "High Quality PCR tyres | United Arab Emirates Origin",
+      "price_max": 36.4
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-004082",
+      "price_min": 22.63,
+      "title": "Best Price New car tires",
+      "price_max": 31.32
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 2,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2706,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.506,
+     "lane": 0.27,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.25
+    },
+    "spec_shipments": [
+     "SHP-0028885",
+     "SHP-0028881"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 401110 to Kenya 1 time in the last 12 months, 1 of them to Mombasa. Lists \u201cHigh Quality PCR tyres | United Arab Emirates Origin\u201d at US$25.05\u201336.40/PCS. On the platform: accepted 1 of 2 chat requests. 2 shipments mention 205/55R16.",
+    "products": [
+     {
+      "unit": "PCS",
+      "origin": "AE",
+      "id": "PRD-004085",
+      "price_min": 25.05,
+      "title": "High Quality PCR tyres | United Arab Emirates Origin",
+      "price_max": 36.4
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-004082",
+      "price_min": 22.63,
+      "title": "Best Price New car tires",
+      "price_max": 31.32
+     }
+    ],
+    "receipts": [
+     "SHP-0028878",
+     "SHP-0028881",
+     "SHP-0028885",
+     "PRD-004085",
+     "PRD-004082"
+    ]
+   },
+   {
+    "entity_id": "ENT-04703",
+    "name": "Ningbo Xinan Auto Parts Co., Ltd.",
+    "country": "CN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "E-Mark"
+    ],
+    "company_ids": [
+     "CMP-04703"
+    ],
+    "n_all": 22,
+    "n_12m": 11,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "CN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-20",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-000515",
+      "price_min": 24.28,
+      "title": "Export Quality New car tires - Bulk Supply",
+      "price_max": 33.97
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 3,
+    "chats_accepted": 3,
+    "shipments_to_buyer": 0,
+    "score": 0.2692,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.829,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.658
+    },
+    "spec_shipments": [
+     "SHP-0003973",
+     "SHP-0003983",
+     "SHP-0003991",
+     "SHP-0003978",
+     "SHP-0003995",
+     "SHP-0003980"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 401110 11 times in the last 12 months (not yet to Kenya). Lists \u201cExport Quality New car tires - Bulk Supply\u201d at US$24.28\u201333.97/PCS. On the platform: answered 1 earlier RFQ, accepted 3 of 3 chat requests. 6 shipments mention 205/55R16.",
+    "products": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-000515",
+      "price_min": 24.28,
+      "title": "Export Quality New car tires - Bulk Supply",
+      "price_max": 33.97
+     }
+    ],
+    "receipts": [
+     "SHP-0003973",
+     "SHP-0003983",
+     "SHP-0003991",
+     "PRD-000515"
+    ]
+   },
+   {
+    "entity_id": "ENT-00539",
+    "name": "PT Bintang Timur Ban",
+    "country": "ID",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [],
+    "company_ids": [
+     "CMP-01911",
+     "CMP-00539"
+    ],
+    "n_all": 37,
+    "n_12m": 12,
+    "n_dest_12m": 0,
+    "n_dest_all": 3,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "ID"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-29",
+    "lane_shipments": [
+     "SHP-0024402",
+     "SHP-0024389",
+     "SHP-0024409"
+    ],
+    "listings": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-003406",
+      "price_min": 22.54,
+      "title": "New car tires",
+      "price_max": 24.96
+     },
+     {
+      "unit": "PCS",
+      "origin": "ID",
+      "id": "PRD-003407",
+      "price_min": 26.2,
+      "title": "New car tires | Indonesia Origin",
+      "price_max": 38.76
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 1,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2681,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.848,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.5
+    },
+    "spec_shipments": [
+     "SHP-0024386",
+     "SHP-0024390",
+     "SHP-0024420",
+     "SHP-0024391",
+     "SHP-0024405",
+     "SHP-0024395",
+     "SHP-0024409"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 401110 12 times in the last 12 months (not yet to Kenya). Lists \u201cNew car tires\u201d at US$22.54\u201324.96/PCS. On the platform: accepted 1 of 1 chat request. 7 shipments mention 205/55R16.",
+    "products": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-003406",
+      "price_min": 22.54,
+      "title": "New car tires",
+      "price_max": 24.96
+     },
+     {
+      "unit": "PCS",
+      "origin": "ID",
+      "id": "PRD-003407",
+      "price_min": 26.2,
+      "title": "New car tires | Indonesia Origin",
+      "price_max": 38.76
+     }
+    ],
+    "receipts": [
+     "SHP-0024402",
+     "SHP-0024389",
+     "SHP-0024409",
+     "SHP-0024386",
+     "SHP-0024390",
+     "SHP-0024420",
+     "PRD-003406",
+     "PRD-003407"
+    ]
+   },
+   {
+    "entity_id": "ENT-01822",
+    "name": "Sri Balaji Auto Components Enterprises Pvt Ltd",
+    "country": "IN",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "IATF 16949",
+     "DOT",
+     "E-Mark"
+    ],
+    "company_ids": [
+     "CMP-01822"
+    ],
+    "n_all": 24,
+    "n_12m": 14,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "IN"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-29",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-002064",
+      "price_min": 23.1,
+      "title": "Best Price Passenger car tyres (OEM available)",
+      "price_max": 32.1
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-002062",
+      "price_min": 24.91,
+      "title": "PCR tyres - Bulk Supply",
+      "price_max": 32.3
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-002061",
+      "price_min": 23.5,
+      "title": "Export Quality PCR tyres for Export",
+      "price_max": 30.91
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-002063",
+      "price_min": 23.1,
+      "title": "Best Price Radial car tyres 205/55R16",
+      "price_max": 30.76
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 3,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2674,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.881,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.25
+    },
+    "spec_shipments": [
+     "SHP-0014784",
+     "SHP-0014797",
+     "SHP-0014804",
+     "SHP-0014803",
+     "SHP-0014791"
+    ],
+    "spec_listings": [
+     "PRD-002063"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 401110 14 times in the last 12 months (not yet to Kenya). Lists \u201cBest Price Radial car tyres 205/55R16\u201d at US$23.10\u201330.76/PCS. On the platform: answered 2 earlier RFQs, accepted 0 of 3 chat requests. 5 shipments mention 205/55R16. 1 listing mentions 205/55R16.",
+    "products": [
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-002063",
+      "price_min": 23.1,
+      "title": "Best Price Radial car tyres 205/55R16",
+      "price_max": 30.76
+     },
+     {
+      "unit": "PCS",
+      "origin": null,
+      "id": "PRD-002064",
+      "price_min": 23.1,
+      "title": "Best Price Passenger car tyres (OEM available)",
+      "price_max": 32.1
+     }
+    ],
+    "receipts": [
+     "SHP-0014784",
+     "SHP-0014797",
+     "SHP-0014804",
+     "PRD-002063",
+     "PRD-002064"
+    ]
+   }
+  ],
+  "notes": [],
+  "total_candidates": 83
+ },
+ "prices": null,
+ "ms": 36
+}

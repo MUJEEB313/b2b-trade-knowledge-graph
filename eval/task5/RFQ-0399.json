@@ -1,0 +1,659 @@
+{
+ "rfq": {
+  "rfq_id": "RFQ-0399",
+  "buyer_company_id": "CMP-04466",
+  "created_at": "2026-04-17T09:11:01",
+  "status": "expired",
+  "text": "Urgent!! disc brake rotors required, 47,690 kgs, CIF El Dekheila."
+ },
+ "parsed": {
+  "items": [
+   {
+    "product": "disc brake rotors",
+    "hs6": "870830",
+    "confidence": 0.999,
+    "method": "model",
+    "alternatives": [
+     [
+      "870830",
+      0.999
+     ],
+     [
+      "850440",
+      0.0
+     ],
+     [
+      "100630",
+      0.0
+     ]
+    ],
+    "quantity": 47690.0,
+    "unit": "kgs",
+    "quantity_canonical": 47690.0,
+    "canonical_unit": "KG",
+    "quantity_text": "47,690 kgs"
+   }
+  ],
+  "destination": {
+   "text": "El Dekheila",
+   "kind": "port",
+   "port": "El Dekheila",
+   "country_iso": "EG"
+  },
+  "destination_country": "EG",
+  "incoterm": "CIF",
+  "certifications": [],
+  "preferred_origins": [],
+  "excluded_origins": [],
+  "export_experience_to": null,
+  "target_price": null,
+  "frequency": null,
+  "missing": []
+ },
+ "results": [
+  {
+   "item": {
+    "product": "disc brake rotors",
+    "hs6": "870830",
+    "confidence": 0.999,
+    "method": "model",
+    "alternatives": [
+     [
+      "870830",
+      0.999
+     ],
+     [
+      "850440",
+      0.0
+     ],
+     [
+      "100630",
+      0.0
+     ]
+    ],
+    "quantity": 47690.0,
+    "unit": "kgs",
+    "quantity_canonical": 47690.0,
+    "canonical_unit": "KG",
+    "quantity_text": "47,690 kgs"
+   },
+   "sellers": [
+    {
+     "entity_id": "ENT-00349",
+     "name": "Tianjin Yishun Auto Parts Co., Ltd.",
+     "country": "CN",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "E-Mark",
+      "DOT"
+     ],
+     "company_ids": [
+      "CMP-00349",
+      "CMP-03357"
+     ],
+     "n_all": 74,
+     "n_12m": 29,
+     "n_dest_12m": 15,
+     "n_dest_all": 28,
+     "n_port_12m": 3,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "CN"
+     ],
+     "qty_12m": 313653.0,
+     "last_shipment": "2026-09-27",
+     "lane_shipments": [
+      "SHP-0006730",
+      "SHP-0006774",
+      "SHP-0006788"
+     ],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": "CN",
+       "id": "PRD-000909",
+       "price_min": 2.83,
+       "title": "Brake calipers | China Origin",
+       "price_max": 3.84
+      },
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-000908",
+       "price_min": 3.09,
+       "title": "Wholesale Brake shoes",
+       "price_max": 4.63
+      }
+     ],
+     "rfqs_answered": 1,
+     "chats_in": 3,
+     "chats_accepted": 1,
+     "shipments_to_buyer": 0,
+     "score": 0.7635,
+     "meets_requirements": true,
+     "components": {
+      "product": 1.0,
+      "lane": 1.0,
+      "origin": 0.0,
+      "certification": 0.0,
+      "capacity": 1.0,
+      "responsiveness": 0.324
+     },
+     "explanation": "Exported HS 870830 to Egypt 15 times in the last 12 months, 3 of them to El Dekheila. Lists \u201cBrake calipers | China Origin\u201d at US$2.83\u20133.84/KG. Shipped 314 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 3 chat requests."
+    },
+    {
+     "entity_id": "ENT-03203",
+     "name": "Guangzhou Bosheng Brake System Co., Ltd.",
+     "country": "CN",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "E-Mark"
+     ],
+     "company_ids": [
+      "CMP-03203"
+     ],
+     "n_all": 18,
+     "n_12m": 11,
+     "n_dest_12m": 1,
+     "n_dest_all": 1,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "CN"
+     ],
+     "qty_12m": 123941.0,
+     "last_shipment": "2026-09-08",
+     "lane_shipments": [
+      "SHP-0026190"
+     ],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-003678",
+       "price_min": 3.06,
+       "title": "Wholesale Brake pads - Bulk Supply",
+       "price_max": 3.48
+      }
+     ],
+     "rfqs_answered": 1,
+     "chats_in": 5,
+     "chats_accepted": 1,
+     "shipments_to_buyer": 0,
+     "score": 0.4068,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.829,
+      "lane": 0.27,
+      "origin": 0.0,
+      "certification": 0.0,
+      "capacity": 1.0,
+      "responsiveness": 0.258
+     },
+     "explanation": "Exported HS 870830 to Egypt 1 time in the last 12 months. Lists \u201cWholesale Brake pads - Bulk Supply\u201d at US$3.06\u20133.48/KG. Shipped 124 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 1 of 5 chat requests."
+    },
+    {
+     "entity_id": "ENT-04975",
+     "name": "Deccan Auto Components International",
+     "country": "IN",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "DOT"
+     ],
+     "company_ids": [
+      "CMP-04975"
+     ],
+     "n_all": 3,
+     "n_12m": 2,
+     "n_dest_12m": 2,
+     "n_dest_all": 2,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "IN"
+     ],
+     "qty_12m": 26041.0,
+     "last_shipment": "2025-12-29",
+     "lane_shipments": [
+      "SHP-0010636",
+      "SHP-0010643"
+     ],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-001523",
+       "price_min": 3.13,
+       "title": "Export Quality Brake shoes - Bulk Supply",
+       "price_max": 4.62
+      },
+      {
+       "unit": "KG",
+       "origin": "IN",
+       "id": "PRD-001526",
+       "price_min": 2.74,
+       "title": "Wholesale Brake discs | India Origin",
+       "price_max": 3.05
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 4,
+     "chats_accepted": 2,
+     "shipments_to_buyer": 0,
+     "score": 0.3592,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.506,
+      "lane": 0.428,
+      "origin": 0.0,
+      "certification": 0.0,
+      "capacity": 0.546,
+      "responsiveness": 0.25
+     },
+     "explanation": "Exported HS 870830 to Egypt 2 times in the last 12 months. Lists \u201cExport Quality Brake shoes - Bulk Supply\u201d at US$3.13\u20134.62/KG. Shipped 26 MT of it in the last 12 months. On the platform: accepted 2 of 4 chat requests."
+    },
+    {
+     "entity_id": "ENT-03785",
+     "name": "Koch Fahrzeugtechnik GmbH & Co. KG",
+     "country": "DE",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "ISO 9001",
+      "E-Mark"
+     ],
+     "company_ids": [
+      "CMP-03785"
+     ],
+     "n_all": 52,
+     "n_12m": 22,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "DE"
+     ],
+     "qty_12m": 233800.0,
+     "last_shipment": "2026-09-19",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": "DE",
+       "id": "PRD-003714",
+       "price_min": 2.86,
+       "title": "Wholesale Brake pads | Germany Origin",
+       "price_max": 3.55
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 1,
+     "chats_accepted": 1,
+     "shipments_to_buyer": 0,
+     "score": 0.3485,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.981,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 0.0,
+      "capacity": 1.0,
+      "responsiveness": 0.5
+     },
+     "explanation": "Exported HS 870830 22 times in the last 12 months (not yet to Egypt). Lists \u201cWholesale Brake pads | Germany Origin\u201d at US$2.86\u20133.55/KG. Shipped 234 MT of it in the last 12 months. On the platform: accepted 1 of 1 chat request."
+    },
+    {
+     "entity_id": "ENT-00040",
+     "name": "Cahaya Trading Sdn Bhd",
+     "country": "MY",
+     "type": "TRADER",
+     "on_platform": true,
+     "certifications": [
+      "IATF 16949",
+      "DOT"
+     ],
+     "company_ids": [
+      "CMP-00040"
+     ],
+     "n_all": 47,
+     "n_12m": 21,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "IN",
+      "MY",
+      "AE",
+      "CN",
+      "TR"
+     ],
+     "qty_12m": 242605.0,
+     "last_shipment": "2026-09-25",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-004396",
+       "price_min": 2.85,
+       "title": "Best Price Brake calipers",
+       "price_max": 3.89
+      },
+      {
+       "unit": "KG",
+       "origin": "MY",
+       "id": "PRD-004394",
+       "price_min": 2.98,
+       "title": "Export Quality Brake pads | Malaysia Origin",
+       "price_max": 4.04
+      }
+     ],
+     "rfqs_answered": 2,
+     "chats_in": 5,
+     "chats_accepted": 3,
+     "shipments_to_buyer": 0,
+     "score": 0.3476,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.97,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 0.0,
+      "capacity": 1.0,
+      "responsiveness": 0.55
+     },
+     "explanation": "Exported HS 870830 21 times in the last 12 months (not yet to Egypt). Lists \u201cBest Price Brake calipers\u201d at US$2.85\u20133.89/KG. Shipped 243 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 3 of 5 chat requests."
+    },
+    {
+     "entity_id": "ENT-00170",
+     "name": "\u00d6zt\u00fcrk Otomotiv San. ve Tic. Ltd. \u015eti.",
+     "country": "TR",
+     "type": "SUPPLIER",
+     "on_platform": true,
+     "certifications": [
+      "IATF 16949",
+      "DOT",
+      "E-Mark"
+     ],
+     "company_ids": [
+      "CMP-00170"
+     ],
+     "n_all": 35,
+     "n_12m": 14,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "TR"
+     ],
+     "qty_12m": 152953.0,
+     "last_shipment": "2026-09-22",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-000488",
+       "price_min": 3.09,
+       "title": "Premium Disc brake rotors (OEM available)",
+       "price_max": 4.3
+      }
+     ],
+     "rfqs_answered": 2,
+     "chats_in": 2,
+     "chats_accepted": 2,
+     "shipments_to_buyer": 0,
+     "score": 0.3299,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.881,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 0.0,
+      "capacity": 1.0,
+      "responsiveness": 0.75
+     },
+     "explanation": "Exported HS 870830 14 times in the last 12 months (not yet to Egypt). Lists \u201cPremium Disc brake rotors (OEM available)\u201d at US$3.09\u20134.30/KG. Shipped 153 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 2 of 2 chat requests."
+    },
+    {
+     "entity_id": "ENT-03981",
+     "name": "Demir Otomotiv San. ve Tic. Ltd. \u015eti.",
+     "country": "TR",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [],
+     "company_ids": [
+      "CMP-03981"
+     ],
+     "n_all": 16,
+     "n_12m": 11,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "TR"
+     ],
+     "qty_12m": 136536.0,
+     "last_shipment": "2026-09-24",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-002217",
+       "price_min": 2.9,
+       "title": "High Quality Brake pads for Export",
+       "price_max": 3.43
+      }
+     ],
+     "rfqs_answered": 2,
+     "chats_in": 2,
+     "chats_accepted": 2,
+     "shipments_to_buyer": 0,
+     "score": 0.3147,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.829,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 0.0,
+      "capacity": 1.0,
+      "responsiveness": 0.75
+     },
+     "explanation": "Exported HS 870830 11 times in the last 12 months (not yet to Egypt). Lists \u201cHigh Quality Brake pads for Export\u201d at US$2.90\u20133.43/KG. Shipped 137 MT of it in the last 12 months. On the platform: answered 2 earlier RFQs, accepted 2 of 2 chat requests."
+    },
+    {
+     "entity_id": "ENT-04024",
+     "name": "Al Noor Commodities Trading LLC",
+     "country": "AE",
+     "type": "TRADER",
+     "on_platform": true,
+     "certifications": [
+      "IATF 16949",
+      "ISO 9001",
+      "E-Mark"
+     ],
+     "company_ids": [
+      "CMP-04024"
+     ],
+     "n_all": 8,
+     "n_12m": 3,
+     "n_dest_12m": 1,
+     "n_dest_all": 2,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "SA",
+      "CN",
+      "AE"
+     ],
+     "qty_12m": 32361.0,
+     "last_shipment": "2026-03-27",
+     "lane_shipments": [
+      "SHP-0033709",
+      "SHP-0033700"
+     ],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-004831",
+       "price_min": 3.0,
+       "title": "Brake calipers",
+       "price_max": 3.71
+      }
+     ],
+     "rfqs_answered": 1,
+     "chats_in": 2,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.3146,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.573,
+      "lane": 0.27,
+      "origin": 0.0,
+      "certification": 0.0,
+      "capacity": 0.679,
+      "responsiveness": 0.158
+     },
+     "explanation": "Exported HS 870830 to Egypt 1 time in the last 12 months. Lists \u201cBrake calipers\u201d at US$3.00\u20133.71/KG. Shipped 32 MT of it in the last 12 months. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests."
+    },
+    {
+     "entity_id": "ENT-03539",
+     "name": "Tianjin Tianfeng Auto Parts Co., Ltd.",
+     "country": "CN",
+     "type": "MANUFACTURER",
+     "on_platform": true,
+     "certifications": [
+      "E-Mark",
+      "ECE R90"
+     ],
+     "company_ids": [
+      "CMP-03539"
+     ],
+     "n_all": 5,
+     "n_12m": 3,
+     "n_dest_12m": 1,
+     "n_dest_all": 2,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "CN"
+     ],
+     "qty_12m": 34805.0,
+     "last_shipment": "2026-09-30",
+     "lane_shipments": [
+      "SHP-0005713",
+      "SHP-0005714"
+     ],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-000748",
+       "price_min": 2.97,
+       "title": "Wholesale Brake pads",
+       "price_max": 3.87
+      },
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-000749",
+       "price_min": 3.06,
+       "title": "Wholesale Brake calipers",
+       "price_max": 3.49
+      }
+     ],
+     "rfqs_answered": 0,
+     "chats_in": 1,
+     "chats_accepted": 0,
+     "shipments_to_buyer": 0,
+     "score": 0.3101,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.573,
+      "lane": 0.27,
+      "origin": 0.0,
+      "certification": 0.0,
+      "capacity": 0.73,
+      "responsiveness": 0.0
+     },
+     "explanation": "Exported HS 870830 to Egypt 1 time in the last 12 months. Lists \u201cWholesale Brake pads\u201d at US$2.97\u20133.87/KG. Shipped 35 MT of it in the last 12 months. On the platform: accepted 0 of 1 chat request."
+    },
+    {
+     "entity_id": "ENT-02361",
+     "name": "Granite Auto Spares LLC",
+     "country": "US",
+     "type": "TRADER",
+     "on_platform": true,
+     "certifications": [
+      "E-Mark",
+      "DOT"
+     ],
+     "company_ids": [
+      "CMP-02361"
+     ],
+     "n_all": 10,
+     "n_12m": 7,
+     "n_dest_12m": 0,
+     "n_dest_all": 0,
+     "n_port_12m": 0,
+     "n_preferred": 0,
+     "n_excluded": 0,
+     "origins": [
+      "CN",
+      "US"
+     ],
+     "qty_12m": 91221.0,
+     "last_shipment": "2026-09-11",
+     "lane_shipments": [],
+     "listings": [
+      {
+       "unit": "KG",
+       "origin": null,
+       "id": "PRD-004239",
+       "price_min": 3.0,
+       "title": "Wholesale Brake calipers - Bulk Supply",
+       "price_max": 3.5
+      }
+     ],
+     "rfqs_answered": 3,
+     "chats_in": 1,
+     "chats_accepted": 1,
+     "shipments_to_buyer": 0,
+     "score": 0.2899,
+     "meets_requirements": true,
+     "components": {
+      "product": 0.735,
+      "lane": 0.0,
+      "origin": 0.0,
+      "certification": 0.0,
+      "capacity": 1.0,
+      "responsiveness": 0.815
+     },
+     "explanation": "Exported HS 870830 7 times in the last 12 months (not yet to Egypt). Lists \u201cWholesale Brake calipers - Bulk Supply\u201d at US$3.00\u20133.50/KG. Shipped 91 MT of it in the last 12 months. On the platform: answered 3 earlier RFQs, accepted 1 of 1 chat request."
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "buyer_entity": "ENT-04466",
+ "ms": 31
+}

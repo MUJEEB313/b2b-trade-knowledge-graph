@@ -8,7 +8,7 @@ Weights: `{"product": 0.2917, "lane": 0.4167, "origin": 0.0833, "certification":
 
 > We need two items: 1) packaged black tea 100 g - 17,480 kgs 2) long grain parboiled rice - 140 tons. Both CIF Jebel Ali Port. Prefer India or United Kingdom origin. Prompt shipment.
 
-**Parsed:** destination “Jebel Ali Port” → Jebel Ali, United Arab Emirates; incoterm CIF; certifications none; preferred origins India, United Kingdom; excluded origins none. Run time 64 ms.
+**Parsed:** destination “Jebel Ali Port” → Jebel Ali, United Arab Emirates; incoterm CIF; certifications none; preferred origins India, United Kingdom; excluded origins none. Run time 76 ms.
 
 ### packaged black tea 100 g · HS 090230 · 17,480 kgs
 
@@ -44,7 +44,7 @@ Weights: `{"product": 0.2917, "lane": 0.4167, "origin": 0.0833, "certification":
 
 > Hello, our company imports halal frozen boneless beef into Malaysia. We need 420 metric tons. One-time order. CIF Pasir Gudang. Prefer Brazil or India origin. Suppliers with export experience to Malaysia preferred.
 
-**Parsed:** destination “Pasir Gudang” → Pasir Gudang, Malaysia; incoterm CIF; certifications none; preferred origins Brazil, India; excluded origins none. Run time 14 ms.
+**Parsed:** destination “Pasir Gudang” → Pasir Gudang, Malaysia; incoterm CIF; certifications none; preferred origins Brazil, India; excluded origins none. Run time 33 ms.
 
 ### halal frozen boneless beef · HS 020230 · 420 metric tons
 
@@ -71,7 +71,7 @@ Weights: `{"product": 0.2917, "lane": 0.4167, "origin": 0.0833, "certification":
 > Origin - Prefer Egypt or Turkey origin. United Arab Emirates origin not acceptable.  
 > Shipment: Need by October 2026.
 
-**Parsed:** destination “BDCGP” → Chittagong, Bangladesh; incoterm DAP; certifications ISO 14001; preferred origins Egypt, Turkey; excluded origins United Arab Emirates. Run time 24 ms.
+**Parsed:** destination “BDCGP” → Chittagong, Bangladesh; incoterm DAP; certifications ISO 14001; preferred origins Egypt, Turkey; excluded origins United Arab Emirates. Run time 34 ms.
 
 ### grey portland cement · HS 252329 · 9,140 metric tons
 
@@ -92,7 +92,7 @@ Weights: `{"product": 0.2917, "lane": 0.4167, "origin": 0.0833, "certification":
 
 > dear supplier, kindly provide price for passenger car tyres qty 4530 pcs delivery ZADUR (CFR). Only TS 16949/IATF certified suppliers. thanks
 
-**Parsed:** destination “ZADUR” → Durban, South Africa; incoterm CFR; certifications IATF 16949; preferred origins none; excluded origins none. Run time 25 ms.
+**Parsed:** destination “ZADUR” → Durban, South Africa; incoterm CFR; certifications IATF 16949; preferred origins none; excluded origins none. Run time 34 ms.
 
 ### passenger car tyres · HS 401110 · 4530 pcs
 
@@ -113,7 +113,7 @@ Weights: `{"product": 0.2917, "lane": 0.4167, "origin": 0.0833, "certification":
 
 > Urgent!! disc brake rotors required, 47,690 kgs, CIF El Dekheila.
 
-**Parsed:** destination “El Dekheila” → El Dekheila, Egypt; incoterm CIF; certifications none; preferred origins none; excluded origins none. Run time 18 ms.
+**Parsed:** destination “El Dekheila” → El Dekheila, Egypt; incoterm CIF; certifications none; preferred origins none; excluded origins none. Run time 34 ms.
 
 ### disc brake rotors · HS 870830 · 47,690 kgs
 

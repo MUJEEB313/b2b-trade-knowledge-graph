@@ -1,0 +1,2741 @@
+{
+ "request": {
+  "text": "Compare prices for refined white sugar ICUMSA 45 across origins",
+  "intent": [
+   "prices"
+  ],
+  "items": [
+   {
+    "product": "refined white sugar ICUMSA 45",
+    "hs6": "170199",
+    "confidence": 1.0,
+    "method": "model",
+    "alternatives": [
+     [
+      "170199",
+      1.0
+     ],
+     [
+      "170114",
+      0.0
+     ],
+     [
+      "100630",
+      0.0
+     ]
+    ],
+    "quantity": null
+   }
+  ],
+  "destination": null,
+  "destination_country": null,
+  "certifications": [],
+  "preferred_origins": [],
+  "excluded_origins": [],
+  "require_lane": false,
+  "must_be": null,
+  "specs": [
+   "icumsa45"
+  ],
+  "spec_words": [
+   "ICUMSA 45"
+  ],
+  "understood": [
+   [
+    "product",
+    "refined white sugar ICUMSA 45",
+    "refined white sugar ICUMSA 45"
+   ],
+   [
+    "HS code",
+    "170199",
+    "confidence 1.00, model"
+   ],
+   [
+    "grade / size",
+    "ICUMSA 45",
+    "ICUMSA 45"
+   ],
+   [
+    "question type",
+    "prices",
+    ""
+   ]
+  ]
+ },
+ "suppliers": {
+  "hs6": "170199",
+  "sellers": [
+   {
+    "entity_id": "ENT-02154",
+    "name": "Crescent Seafoods LLC",
+    "country": "AE",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "FSSC 22000",
+     "Kosher",
+     "Halal"
+    ],
+    "company_ids": [
+     "CMP-02154"
+    ],
+    "n_all": 59,
+    "n_12m": 27,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "AE"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-21",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000989",
+      "price_min": 0.47449,
+      "title": "Refined white sugar ICUMSA 45 for Export",
+      "price_max": 0.52695
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 1,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2982,
+    "meets_requirements": true,
+    "components": {
+     "product": 1.0,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.158
+    },
+    "spec_shipments": [
+     "SHP-0007413",
+     "SHP-0007384",
+     "SHP-0007437",
+     "SHP-0007389",
+     "SHP-0007427",
+     "SHP-0007421",
+     "SHP-0007433",
+     "SHP-0007419",
+     "SHP-0007414",
+     "SHP-0007429",
+     "SHP-0007396",
+     "SHP-0007424",
+     "SHP-0007420",
+     "SHP-0049710",
+     "SHP-0007415",
+     "SHP-0007423",
+     "SHP-0007440",
+     "SHP-0007409",
+     "SHP-0007390",
+     "SHP-0007407",
+     "SHP-0007410",
+     "SHP-0007406",
+     "SHP-0007402"
+    ],
+    "spec_listings": [
+     "PRD-000989"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 170199 27 times in the last 12 months. Lists \u201cRefined white sugar ICUMSA 45 for Export\u201d at US$0.47\u20130.53/KG. On the platform: answered 1 earlier RFQ, accepted 0 of 1 chat request. 23 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-000989",
+      "price_min": 0.47449,
+      "title": "Refined white sugar ICUMSA 45 for Export",
+      "price_max": 0.52695
+     }
+    ],
+    "receipts": [
+     "SHP-0007413",
+     "SHP-0007384",
+     "SHP-0007437",
+     "PRD-000989"
+    ]
+   },
+   {
+    "entity_id": "ENT-03200",
+    "name": "Al Hadaf Food Products FZE",
+    "country": "AE",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "Kosher",
+     "BRCGS"
+    ],
+    "company_ids": [
+     "CMP-03200"
+    ],
+    "n_all": 39,
+    "n_12m": 17,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "AE"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-17",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-003781",
+      "price_min": 0.49829,
+      "title": "Best Price White crystal sugar S30 (OEM available)",
+      "price_max": 0.56548
+     },
+     {
+      "unit": "KG",
+      "origin": "AE",
+      "id": "PRD-003780",
+      "price_min": 0.5122599999999999,
+      "title": "Best Price White crystal sugar S30 | United Arab Emirates Origin",
+      "price_max": 0.69662
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 0,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2759,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.923,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.158
+    },
+    "spec_shipments": [
+     "SHP-0026919",
+     "SHP-0026950",
+     "SHP-0026931",
+     "SHP-0026947",
+     "SHP-0026918",
+     "SHP-0026936",
+     "SHP-0026925",
+     "SHP-0026914",
+     "SHP-0026939",
+     "SHP-0026945",
+     "SHP-0026928",
+     "SHP-0026929",
+     "SHP-0026924",
+     "SHP-0026941",
+     "SHP-0026948"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 170199 17 times in the last 12 months. Lists \u201cBest Price White crystal sugar S30 (OEM available)\u201d at US$0.50\u20130.57/KG. On the platform: answered 1 earlier RFQ. 15 shipments mention ICUMSA 45.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-003781",
+      "price_min": 0.49829,
+      "title": "Best Price White crystal sugar S30 (OEM available)",
+      "price_max": 0.56548
+     },
+     {
+      "unit": "KG",
+      "origin": "AE",
+      "id": "PRD-003780",
+      "price_min": 0.5122599999999999,
+      "title": "Best Price White crystal sugar S30 | United Arab Emirates Origin",
+      "price_max": 0.69662
+     }
+    ],
+    "receipts": [
+     "SHP-0026919",
+     "SHP-0026950",
+     "SHP-0026931",
+     "PRD-003781",
+     "PRD-003780"
+    ]
+   },
+   {
+    "entity_id": "ENT-01674",
+    "name": "BLUE HORIZON SEAFOODS FZE",
+    "country": "AE",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "BRCGS",
+     "FSSC 22000",
+     "HACCP"
+    ],
+    "company_ids": [
+     "CMP-03549",
+     "CMP-01674"
+    ],
+    "n_all": 19,
+    "n_12m": 8,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "AE"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-22",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001320",
+      "price_min": 0.50168,
+      "title": "Export Quality Refined cane sugar for Export",
+      "price_max": 0.6485299999999999
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001318",
+      "price_min": 0.48184,
+      "title": "High Quality White crystal sugar S30 - Bulk Supply",
+      "price_max": 0.5707899999999999
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001319",
+      "price_min": 0.51029,
+      "title": "Wholesale ICUMSA 45 sugar in 50kg bags",
+      "price_max": 0.73107
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001321",
+      "price_min": 0.47558,
+      "title": "Best Price White crystal sugar S30 for Export",
+      "price_max": 0.6972200000000001
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 3,
+    "chats_accepted": 3,
+    "shipments_to_buyer": 0,
+    "score": 0.2535,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.762,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.75
+    },
+    "spec_shipments": [
+     "SHP-0009326",
+     "SHP-0009335",
+     "SHP-0009337",
+     "SHP-0009332",
+     "SHP-0009342",
+     "SHP-0009341"
+    ],
+    "spec_listings": [
+     "PRD-001319"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 170199 8 times in the last 12 months. Lists \u201cWholesale ICUMSA 45 sugar in 50kg bags\u201d at US$0.51\u20130.73/KG. On the platform: answered 2 earlier RFQs, accepted 3 of 3 chat requests. 6 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001319",
+      "price_min": 0.51029,
+      "title": "Wholesale ICUMSA 45 sugar in 50kg bags",
+      "price_max": 0.73107
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001320",
+      "price_min": 0.50168,
+      "title": "Export Quality Refined cane sugar for Export",
+      "price_max": 0.6485299999999999
+     }
+    ],
+    "receipts": [
+     "SHP-0009326",
+     "SHP-0009335",
+     "SHP-0009337",
+     "PRD-001319",
+     "PRD-001320"
+    ]
+   },
+   {
+    "entity_id": "ENT-00881",
+    "name": "Pearl Coast Commodities Trading LLC",
+    "country": "AE",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [
+     "BRCGS"
+    ],
+    "company_ids": [
+     "CMP-00881"
+    ],
+    "n_all": 10,
+    "n_12m": 9,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "AE",
+     "EG"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-10",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004892",
+      "price_min": 0.48285,
+      "title": "Refined cane sugar",
+      "price_max": 0.59888
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004891",
+      "price_min": 0.51397,
+      "title": "Premium Refined cane sugar (OEM available)",
+      "price_max": 0.6504099999999999
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 3,
+    "chats_accepted": 3,
+    "shipments_to_buyer": 0,
+    "score": 0.2502,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.787,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.5
+    },
+    "spec_shipments": [
+     "SHP-0033940",
+     "SHP-0033933",
+     "SHP-0033935",
+     "SHP-0033938"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 170199 9 times in the last 12 months. Lists \u201cRefined cane sugar\u201d at US$0.48\u20130.60/KG. On the platform: accepted 3 of 3 chat requests. 4 shipments mention ICUMSA 45.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004892",
+      "price_min": 0.48285,
+      "title": "Refined cane sugar",
+      "price_max": 0.59888
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-004891",
+      "price_min": 0.51397,
+      "title": "Premium Refined cane sugar (OEM available)",
+      "price_max": 0.6504099999999999
+     }
+    ],
+    "receipts": [
+     "SHP-0033940",
+     "SHP-0033933",
+     "SHP-0033935",
+     "PRD-004892",
+     "PRD-004891"
+    ]
+   },
+   {
+    "entity_id": "ENT-00526",
+    "name": "Al Mutairi Supplies Est.",
+    "country": "SA",
+    "type": "TRADER",
+    "on_platform": true,
+    "certifications": [],
+    "company_ids": [
+     "CMP-00526"
+    ],
+    "n_all": 15,
+    "n_12m": 8,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "SA",
+     "AE",
+     "BR"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-09",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-005398",
+      "price_min": 0.47116,
+      "title": "Refined cane sugar - Bulk Supply",
+      "price_max": 0.5512
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 2,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2392,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.762,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.408
+    },
+    "spec_shipments": [
+     "SHP-0036791",
+     "SHP-0036776",
+     "SHP-0036792",
+     "SHP-0036786",
+     "SHP-0036779",
+     "SHP-0036784",
+     "SHP-0036777",
+     "SHP-0036781"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 170199 8 times in the last 12 months. Lists \u201cRefined cane sugar - Bulk Supply\u201d at US$0.47\u20130.55/KG. On the platform: answered 1 earlier RFQ, accepted 1 of 2 chat requests. 8 shipments mention ICUMSA 45.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-005398",
+      "price_min": 0.47116,
+      "title": "Refined cane sugar - Bulk Supply",
+      "price_max": 0.5512
+     }
+    ],
+    "receipts": [
+     "SHP-0036791",
+     "SHP-0036776",
+     "SHP-0036792",
+     "PRD-005398"
+    ]
+   },
+   {
+    "entity_id": "ENT-04688",
+    "name": "Pearl Coast Food Products FZE",
+    "country": "AE",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "ISO 22000"
+    ],
+    "company_ids": [
+     "CMP-04688"
+    ],
+    "n_all": 25,
+    "n_12m": 10,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "AE"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-16",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-003666",
+      "price_min": 0.51039,
+      "title": "Wholesale ICUMSA 45 sugar in 50kg bags for Export",
+      "price_max": 0.73595
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 1,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2359,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.809,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.0
+    },
+    "spec_shipments": [
+     "SHP-0026140",
+     "SHP-0026128",
+     "SHP-0026130",
+     "SHP-0026126",
+     "SHP-0026131",
+     "SHP-0026125",
+     "SHP-0026122",
+     "SHP-0026124",
+     "SHP-0026129",
+     "SHP-0026134",
+     "SHP-0026121",
+     "SHP-0026143",
+     "SHP-0026133",
+     "SHP-0026127"
+    ],
+    "spec_listings": [
+     "PRD-003666"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 170199 10 times in the last 12 months. Lists \u201cWholesale ICUMSA 45 sugar in 50kg bags for Export\u201d at US$0.51\u20130.74/KG. On the platform: accepted 0 of 1 chat request. 14 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-003666",
+      "price_min": 0.51039,
+      "title": "Wholesale ICUMSA 45 sugar in 50kg bags for Export",
+      "price_max": 0.73595
+     }
+    ],
+    "receipts": [
+     "SHP-0026140",
+     "SHP-0026128",
+     "SHP-0026130",
+     "PRD-003666"
+    ]
+   },
+   {
+    "entity_id": "ENT-01915",
+    "name": "Gomes Agropecu\u00e1ria Ltda.",
+    "country": "BR",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "FDA Registered",
+     "FSSC 22000"
+    ],
+    "company_ids": [
+     "CMP-01915"
+    ],
+    "n_all": 13,
+    "n_12m": 7,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "BR"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-13",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001153",
+      "price_min": 0.48842,
+      "title": "White crystal sugar S30",
+      "price_max": 0.59845
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001151",
+      "price_min": 0.47875999999999996,
+      "title": "Best Price White crystal sugar S30 (OEM available)",
+      "price_max": 0.66124
+     }
+    ],
+    "rfqs_answered": 2,
+    "chats_in": 2,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2351,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.735,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.5
+    },
+    "spec_shipments": [
+     "SHP-0008410",
+     "SHP-0008423",
+     "SHP-0008418",
+     "SHP-0008425",
+     "SHP-0008422",
+     "SHP-0008408"
+    ],
+    "spec_listings": [],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 170199 7 times in the last 12 months. Lists \u201cWhite crystal sugar S30\u201d at US$0.49\u20130.60/KG. On the platform: answered 2 earlier RFQs, accepted 1 of 2 chat requests. 6 shipments mention ICUMSA 45.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001153",
+      "price_min": 0.48842,
+      "title": "White crystal sugar S30",
+      "price_max": 0.59845
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001151",
+      "price_min": 0.47875999999999996,
+      "title": "Best Price White crystal sugar S30 (OEM available)",
+      "price_max": 0.66124
+     }
+    ],
+    "receipts": [
+     "SHP-0008410",
+     "SHP-0008423",
+     "SHP-0008418",
+     "PRD-001153",
+     "PRD-001151"
+    ]
+   },
+   {
+    "entity_id": "ENT-02933",
+    "name": "Lotus Commodities for Import & Export",
+    "country": "EG",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [
+     "FDA Registered",
+     "Halal"
+    ],
+    "company_ids": [
+     "CMP-02933"
+    ],
+    "n_all": 12,
+    "n_12m": 9,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "EG"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-09-22",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002935",
+      "price_min": 0.45664,
+      "title": "Premium Refined white sugar ICUMSA 45",
+      "price_max": 0.63171
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 0,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2294,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.787,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.0
+    },
+    "spec_shipments": [
+     "SHP-0020958",
+     "SHP-0020962",
+     "SHP-0020961",
+     "SHP-0020960",
+     "SHP-0020973"
+    ],
+    "spec_listings": [
+     "PRD-002935"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 170199 9 times in the last 12 months. Lists \u201cPremium Refined white sugar ICUMSA 45\u201d at US$0.46\u20130.63/KG. 5 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-002935",
+      "price_min": 0.45664,
+      "title": "Premium Refined white sugar ICUMSA 45",
+      "price_max": 0.63171
+     }
+    ],
+    "receipts": [
+     "SHP-0020958",
+     "SHP-0020962",
+     "SHP-0020961",
+     "PRD-002935"
+    ]
+   },
+   {
+    "entity_id": "ENT-00436",
+    "name": "SANTOS ALIMENTOS LTDA",
+    "country": "BR",
+    "type": "SUPPLIER",
+    "on_platform": true,
+    "certifications": [],
+    "company_ids": [
+     "CMP-00436",
+     "CMP-01516"
+    ],
+    "n_all": 15,
+    "n_12m": 8,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "BR"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-07-25",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": "BR",
+      "id": "PRD-001883",
+      "price_min": 0.47737999999999997,
+      "title": "ICUMSA 45 sugar in 50kg bags | Brazil Origin",
+      "price_max": 0.57141
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001884",
+      "price_min": 0.51405,
+      "title": "Best Price White crystal sugar S30",
+      "price_max": 0.72924
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001885",
+      "price_min": 0.50481,
+      "title": "High Quality Refined cane sugar",
+      "price_max": 0.6791699999999999
+     }
+    ],
+    "rfqs_answered": 1,
+    "chats_in": 2,
+    "chats_accepted": 0,
+    "shipments_to_buyer": 0,
+    "score": 0.2288,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.762,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.158
+    },
+    "spec_shipments": [
+     "SHP-0013110",
+     "SHP-0013109",
+     "SHP-0013108",
+     "SHP-0013097",
+     "SHP-0013101",
+     "SHP-0013098",
+     "SHP-0013096",
+     "SHP-0013099",
+     "SHP-0013105"
+    ],
+    "spec_listings": [
+     "PRD-001883"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 170199 8 times in the last 12 months. Lists \u201cICUMSA 45 sugar in 50kg bags | Brazil Origin\u201d at US$0.48\u20130.57/KG. On the platform: answered 1 earlier RFQ, accepted 0 of 2 chat requests. 9 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": "BR",
+      "id": "PRD-001883",
+      "price_min": 0.47737999999999997,
+      "title": "ICUMSA 45 sugar in 50kg bags | Brazil Origin",
+      "price_max": 0.57141
+     },
+     {
+      "unit": "KG",
+      "origin": null,
+      "id": "PRD-001884",
+      "price_min": 0.51405,
+      "title": "Best Price White crystal sugar S30",
+      "price_max": 0.72924
+     }
+    ],
+    "receipts": [
+     "SHP-0013110",
+     "SHP-0013109",
+     "SHP-0013108",
+     "PRD-001883",
+     "PRD-001884"
+    ]
+   },
+   {
+    "entity_id": "ENT-01277",
+    "name": "Al Rawda Agri Foods FZE",
+    "country": "AE",
+    "type": "MANUFACTURER",
+    "on_platform": true,
+    "certifications": [
+     "FDA Registered",
+     "USDA Organic"
+    ],
+    "company_ids": [
+     "CMP-01277"
+    ],
+    "n_all": 11,
+    "n_12m": 7,
+    "n_dest_12m": 0,
+    "n_dest_all": 0,
+    "n_port_12m": 0,
+    "n_preferred": 0,
+    "n_excluded": 0,
+    "origins": [
+     "AE"
+    ],
+    "qty_12m": 0,
+    "last_shipment": "2026-07-11",
+    "lane_shipments": [],
+    "listings": [
+     {
+      "unit": "KG",
+      "origin": "AE",
+      "id": "PRD-000805",
+      "price_min": 0.47342,
+      "title": "Refined white sugar ICUMSA 45 | United Arab Emirates Origin",
+      "price_max": 0.5468
+     }
+    ],
+    "rfqs_answered": 0,
+    "chats_in": 2,
+    "chats_accepted": 1,
+    "shipments_to_buyer": 0,
+    "score": 0.2246,
+    "meets_requirements": true,
+    "components": {
+     "product": 0.735,
+     "lane": 0.0,
+     "origin": 0.0,
+     "certification": 0.0,
+     "capacity": 0.0,
+     "responsiveness": 0.25
+    },
+    "spec_shipments": [
+     "SHP-0006070",
+     "SHP-0006074",
+     "SHP-0006068",
+     "SHP-0006071"
+    ],
+    "spec_listings": [
+     "PRD-000805"
+    ],
+    "requirements": {
+     "grade / size": true
+    },
+    "met": 1,
+    "explanation": "Exported HS 170199 7 times in the last 12 months. Lists \u201cRefined white sugar ICUMSA 45 | United Arab Emirates Origin\u201d at US$0.47\u20130.55/KG. On the platform: accepted 1 of 2 chat requests. 4 shipments mention ICUMSA 45. 1 listing mentions ICUMSA 45.",
+    "products": [
+     {
+      "unit": "KG",
+      "origin": "AE",
+      "id": "PRD-000805",
+      "price_min": 0.47342,
+      "title": "Refined white sugar ICUMSA 45 | United Arab Emirates Origin",
+      "price_max": 0.5468
+     }
+    ],
+    "receipts": [
+     "SHP-0006070",
+     "SHP-0006074",
+     "SHP-0006068",
+     "PRD-000805"
+    ]
+   }
+  ],
+  "notes": [],
+  "total_candidates": 93
+ },
+ "prices": {
+  "unit": "KG",
+  "by_origin": [
+   {
+    "origin": "EG",
+    "country": "Egypt",
+    "shipments": 59,
+    "sellers": 19,
+    "median": 0.6072444606341882,
+    "p25": 0.5498395836618146,
+    "p75": 0.6672426432667602,
+    "last_shipment": "2026-09-22",
+    "example_shipments": "SHP-0041683, SHP-0041686",
+    "listings": 10,
+    "listing_median": 0.54177,
+    "listing_low": 0.45287,
+    "listing_high": 0.76575
+   },
+   {
+    "origin": "US",
+    "country": "United States",
+    "shipments": 8,
+    "sellers": 3,
+    "median": 0.6147937991931703,
+    "p25": 0.5548534999325435,
+    "p75": 0.6243045300856431,
+    "last_shipment": "2026-09-01",
+    "example_shipments": "SHP-0032725, SHP-0032727",
+    "listings": 2,
+    "listing_median": 0.5852725000000001,
+    "listing_low": 0.50613,
+    "listing_high": 0.75403
+   },
+   {
+    "origin": "BR",
+    "country": "Brazil",
+    "shipments": 58,
+    "sellers": 21,
+    "median": 0.6279834359786972,
+    "p25": 0.5763595593542802,
+    "p75": 0.6718815250367357,
+    "last_shipment": "2026-09-09",
+    "example_shipments": "SHP-0042208, SHP-0043282",
+    "listings": 8,
+    "listing_median": 0.6048074999999999,
+    "listing_low": 0.45085000000000003,
+    "listing_high": 0.77686
+   },
+   {
+    "origin": "AE",
+    "country": "United Arab Emirates",
+    "shipments": 135,
+    "sellers": 30,
+    "median": 0.6315616964185891,
+    "p25": 0.5622665729990382,
+    "p75": 0.6821501652518664,
+    "last_shipment": "2026-09-30",
+    "example_shipments": "SHP-0046811, SHP-0049710",
+    "listings": 16,
+    "listing_median": 0.55955,
+    "listing_low": 0.46626,
+    "listing_high": 0.73948
+   },
+   {
+    "origin": "GB",
+    "country": "United Kingdom",
+    "shipments": 4,
+    "sellers": 2,
+    "median": 0.6318776695335722,
+    "p25": 0.5909775756423994,
+    "p75": 0.6525857249421536,
+    "last_shipment": "2026-07-04",
+    "example_shipments": "SHP-0034655, SHP-0034661",
+    "listings": 4,
+    "listing_median": 0.55434,
+    "listing_low": 0.46864,
+    "listing_high": 0.64806
+   },
+   {
+    "origin": "IN",
+    "country": "India",
+    "shipments": 63,
+    "sellers": 31,
+    "median": 0.6408041582690674,
+    "p25": 0.5834665656404366,
+    "p75": 0.6943926358010367,
+    "last_shipment": "2026-09-25",
+    "example_shipments": "SHP-0046915, SHP-0046918",
+    "listings": 6,
+    "listing_median": 0.5483199999999999,
+    "listing_low": 0.45805,
+    "listing_high": 0.68678
+   },
+   {
+    "origin": "SA",
+    "country": "Saudi Arabia",
+    "shipments": 5,
+    "sellers": 4,
+    "median": 0.6881294255177021,
+    "p25": 0.67615108751942,
+    "p75": 0.7283754766833733,
+    "last_shipment": "2025-10-14",
+    "example_shipments": "SHP-0032365, SHP-0036792",
+    "listings": 2,
+    "listing_median": 0.5846825,
+    "listing_low": 0.49198000000000003,
+    "listing_high": 0.68671
+   }
+  ],
+  "by_supplier": [
+   {
+    "seller_id": "ENT-02154",
+    "seller": "Crescent Seafoods LLC",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 23,
+    "median": 0.6823162958828376,
+    "min": 0.5469778896086515,
+    "max": 0.8107638125614709,
+    "last_shipment": "2026-09-07"
+   },
+   {
+    "seller_id": "ENT-03200",
+    "seller": "Al Hadaf Food Products FZE",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 15,
+    "median": 0.5941723428717425,
+    "min": 0.5055992752282861,
+    "max": 0.7051942807874695,
+    "last_shipment": "2026-07-13"
+   },
+   {
+    "seller_id": "ENT-04688",
+    "seller": "Pearl Coast Food Products FZE",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 14,
+    "median": 0.5961398083612448,
+    "min": 0.48036207366984995,
+    "max": 0.6802066044999573,
+    "last_shipment": "2026-09-16"
+   },
+   {
+    "seller_id": "ENT-02648",
+    "seller": "Gomes Alimentos Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 10,
+    "median": 0.6318512321052678,
+    "min": 0.5609387905159595,
+    "max": 0.7928381024014891,
+    "last_shipment": "2026-04-05"
+   },
+   {
+    "seller_id": "EXT-faca85431a",
+    "seller": "PEARL COAST SEAFOODS L.L.C.",
+    "on_platform": false,
+    "origins": "AE",
+    "shipments": 10,
+    "median": 0.643450189016453,
+    "min": 0.5022400266249497,
+    "max": 0.7246269047445639,
+    "last_shipment": "2026-09-30"
+   },
+   {
+    "seller_id": "ENT-00436",
+    "seller": "SANTOS ALIMENTOS LTDA",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 9,
+    "median": 0.6895929895340326,
+    "min": 0.5564553415725225,
+    "max": 0.8055803186225187,
+    "last_shipment": "2026-07-25"
+   },
+   {
+    "seller_id": "ENT-01694",
+    "seller": "Al Ahram Agro S.A.E.",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 8,
+    "median": 0.5809444538440602,
+    "min": 0.46487741130238136,
+    "max": 0.6652647274181616,
+    "last_shipment": "2026-09-19"
+   },
+   {
+    "seller_id": "ENT-00526",
+    "seller": "Al Mutairi Supplies Est.",
+    "on_platform": true,
+    "origins": "AE, BR, SA",
+    "shipments": 8,
+    "median": 0.5974419270138621,
+    "min": 0.4993680698967435,
+    "max": 0.6403093717816684,
+    "last_shipment": "2026-09-09"
+   },
+   {
+    "seller_id": "EXT-ac739f0aea",
+    "seller": "Nile Commodities S.A.E.",
+    "on_platform": false,
+    "origins": "EG",
+    "shipments": 8,
+    "median": 0.6650985492880954,
+    "min": 0.5806662658833174,
+    "max": 0.7732738934367954,
+    "last_shipment": "2026-08-13"
+   },
+   {
+    "seller_id": "ENT-00066",
+    "seller": "Al Khaleej Food Products LLC",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 7,
+    "median": 0.6315616964185891,
+    "min": 0.559334487478172,
+    "max": 0.7426029926974598,
+    "last_shipment": "2026-08-30"
+   },
+   {
+    "seller_id": "ENT-00842",
+    "seller": "Pearl Coast Agro LLC",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 6,
+    "median": 0.5680620718813038,
+    "min": 0.46725233494363927,
+    "max": 0.6415366263747663,
+    "last_shipment": "2026-02-20"
+   },
+   {
+    "seller_id": "ENT-01915",
+    "seller": "Gomes Agropecu\u00e1ria Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 6,
+    "median": 0.6176306400356111,
+    "min": 0.5603611303916708,
+    "max": 0.7150673341883508,
+    "last_shipment": "2026-08-23"
+   },
+   {
+    "seller_id": "ENT-01175",
+    "seller": "Bluewater International Trading LLC",
+    "on_platform": true,
+    "origins": "AE, IN, US",
+    "shipments": 6,
+    "median": 0.6177371879845235,
+    "min": 0.5431750448892075,
+    "max": 0.6787592653871608,
+    "last_shipment": "2026-06-29"
+   },
+   {
+    "seller_id": "ENT-01674",
+    "seller": "BLUE HORIZON SEAFOODS FZE",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 6,
+    "median": 0.6256987637666134,
+    "min": 0.5386334159832157,
+    "max": 0.7019274106940646,
+    "last_shipment": "2026-09-22"
+   },
+   {
+    "seller_id": "ENT-01392",
+    "seller": "Windsor Provisions Ltd",
+    "on_platform": true,
+    "origins": "AE, GB, US",
+    "shipments": 6,
+    "median": 0.6652077283163982,
+    "min": 0.5467746546000075,
+    "max": 0.7608423199107066,
+    "last_shipment": "2026-09-01"
+   },
+   {
+    "seller_id": "ENT-02207",
+    "seller": "Blue Horizon Commodities Trading LLC",
+    "on_platform": true,
+    "origins": "AE, EG, IN",
+    "shipments": 6,
+    "median": 0.6662581641798823,
+    "min": 0.6063368205981953,
+    "max": 0.7334270465471282,
+    "last_shipment": "2026-05-16"
+   },
+   {
+    "seller_id": "ENT-04920",
+    "seller": "Al Hadaf Spices LLC",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 6,
+    "median": 0.7520140257281872,
+    "min": 0.5731309416498207,
+    "max": 0.7867316714507553,
+    "last_shipment": "2026-04-15"
+   },
+   {
+    "seller_id": "ENT-02933",
+    "seller": "Lotus Commodities for Import & Export",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 5,
+    "median": 0.5793423002562418,
+    "min": 0.4715490209549983,
+    "max": 0.6917477128976074,
+    "last_shipment": "2026-09-22"
+   },
+   {
+    "seller_id": "EXT-9dc382a2e5",
+    "seller": "SHRI BHAGWATI AGRI FOODS L.L.P.",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 5,
+    "median": 0.584508816662765,
+    "min": 0.5428498843128181,
+    "max": 0.7233031898578878,
+    "last_shipment": "2026-03-24"
+   },
+   {
+    "seller_id": "ENT-00867",
+    "seller": "Horus Agri Foods for Import & Export",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 5,
+    "median": 0.6301100153287439,
+    "min": 0.5031703470461547,
+    "max": 0.6895518571265216,
+    "last_shipment": "2026-07-10"
+   },
+   {
+    "seller_id": "EXT-abb7ecd41d",
+    "seller": "MARTINS ALIMENTOS LTDA",
+    "on_platform": false,
+    "origins": "BR",
+    "shipments": 5,
+    "median": 0.6428911794871796,
+    "min": 0.5822002376884167,
+    "max": 0.7744914518694692,
+    "last_shipment": "2026-09-06"
+   },
+   {
+    "seller_id": "ENT-00994",
+    "seller": "Al Harbi General Trading Est.",
+    "on_platform": true,
+    "origins": "AE, BR, SA",
+    "shipments": 5,
+    "median": 0.67615108751942,
+    "min": 0.5538029993240254,
+    "max": 0.7283754766833733,
+    "last_shipment": "2026-08-07"
+   },
+   {
+    "seller_id": "ENT-01389",
+    "seller": "Al Barakah Agro Products LLC",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 5,
+    "median": 0.7062989885431711,
+    "min": 0.6686007267088174,
+    "max": 0.7819804440633098,
+    "last_shipment": "2026-08-24"
+   },
+   {
+    "seller_id": "ENT-01277",
+    "seller": "Al Rawda Agri Foods FZE",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 4,
+    "median": 0.5476794340672451,
+    "min": 0.5118566084516845,
+    "max": 0.6637699753698824,
+    "last_shipment": "2026-07-11"
+   },
+   {
+    "seller_id": "ENT-00881",
+    "seller": "Pearl Coast Commodities Trading LLC",
+    "on_platform": true,
+    "origins": "AE, EG",
+    "shipments": 4,
+    "median": 0.5492204153538978,
+    "min": 0.4900242394996195,
+    "max": 0.6912574091409408,
+    "last_shipment": "2026-09-10"
+   },
+   {
+    "seller_id": "ENT-04470",
+    "seller": "Al Rawda International LLC",
+    "on_platform": true,
+    "origins": "AE, IN",
+    "shipments": 4,
+    "median": 0.5711339801708315,
+    "min": 0.5161022509010078,
+    "max": 0.585989208149939,
+    "last_shipment": "2026-04-28"
+   },
+   {
+    "seller_id": "ENT-03185",
+    "seller": "Nile Foods S.A.E.",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 4,
+    "median": 0.6125069773588492,
+    "min": 0.575795838682071,
+    "max": 0.7220849646442675,
+    "last_shipment": "2026-04-21"
+   },
+   {
+    "seller_id": "ENT-01152",
+    "seller": "Maa Mahalaxmi Agro Products Exports",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 4,
+    "median": 0.6163508281490819,
+    "min": 0.5579092360099409,
+    "max": 0.6501970840087639,
+    "last_shipment": "2025-09-12"
+   },
+   {
+    "seller_id": "ENT-01510",
+    "seller": "Malabar Food Products International",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 4,
+    "median": 0.6277831794312858,
+    "min": 0.5824243146181083,
+    "max": 0.7776970326970326,
+    "last_shipment": "2026-01-02"
+   },
+   {
+    "seller_id": "ENT-00003",
+    "seller": "Al Nasr Seafoods S.A.E.",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 4,
+    "median": 0.6329692465574178,
+    "min": 0.5062874788589282,
+    "max": 0.6607002401635379,
+    "last_shipment": "2026-07-05"
+   },
+   {
+    "seller_id": "ENT-02685",
+    "seller": "Al Rawda Agro Products FZE",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 4,
+    "median": 0.6361026715695557,
+    "min": 0.4826031333601142,
+    "max": 0.6852126804141733,
+    "last_shipment": "2026-08-30"
+   },
+   {
+    "seller_id": "ENT-04721",
+    "seller": "Horus Food Products S.A.E.",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 4,
+    "median": 0.6390432705255368,
+    "min": 0.566785324447433,
+    "max": 0.795030844143257,
+    "last_shipment": "2026-01-13"
+   },
+   {
+    "seller_id": "ENT-03572",
+    "seller": "Ribeiro Alimentos Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 4,
+    "median": 0.6407400629292936,
+    "min": 0.5546833040712905,
+    "max": 0.6714893457543634,
+    "last_shipment": "2026-08-15"
+   },
+   {
+    "seller_id": "EXT-baaec724ba",
+    "seller": "AL NASR FOODS S.A.E.",
+    "on_platform": false,
+    "origins": "EG",
+    "shipments": 4,
+    "median": 0.6503781515074003,
+    "min": 0.5482170929178967,
+    "max": 0.7593444058583723,
+    "last_shipment": "2026-07-09"
+   },
+   {
+    "seller_id": "ENT-04636",
+    "seller": "Crescent Foods LLC",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 4,
+    "median": 0.687658132056901,
+    "min": 0.6489740132209921,
+    "max": 0.7294217440214827,
+    "last_shipment": "2026-06-18"
+   },
+   {
+    "seller_id": "ENT-04328",
+    "seller": "Alexandria Star Agri Foods S.A.E.",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 3,
+    "median": 0.5003199619768726,
+    "min": 0.4899982368064483,
+    "max": 0.5260644891122278,
+    "last_shipment": "2026-07-13"
+   },
+   {
+    "seller_id": "ENT-00879",
+    "seller": "Gomes Caf\u00e9 Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 3,
+    "median": 0.5442550864495376,
+    "min": 0.4724134327001727,
+    "max": 0.667088405815899,
+    "last_shipment": "2026-09-01"
+   },
+   {
+    "seller_id": "ENT-03193",
+    "seller": "Al Majd Foodstuff FZE",
+    "on_platform": true,
+    "origins": "AE, IN",
+    "shipments": 3,
+    "median": 0.5461239845852573,
+    "min": 0.5151153882391737,
+    "max": 0.5651083105420189,
+    "last_shipment": "2026-09-21"
+   },
+   {
+    "seller_id": "EXT-f72604fdc0",
+    "seller": "AL KHALEEJ COMMODITIES LLC",
+    "on_platform": false,
+    "origins": "AE",
+    "shipments": 3,
+    "median": 0.6000023883089052,
+    "min": 0.5528388223014074,
+    "max": 0.7621373938722775,
+    "last_shipment": "2026-06-23"
+   },
+   {
+    "seller_id": "ENT-03678",
+    "seller": "Maa Siddhivinayak Seafoods LLP",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 3,
+    "median": 0.6041745965396135,
+    "min": 0.5879874987049764,
+    "max": 0.6525651525088635,
+    "last_shipment": "2026-05-18"
+   },
+   {
+    "seller_id": "EXT-2bb32b0f22",
+    "seller": "PEARL COAST FZE",
+    "on_platform": false,
+    "origins": "AE",
+    "shipments": 3,
+    "median": 0.6130522739847294,
+    "min": 0.5241187130177515,
+    "max": 0.6886943586092004,
+    "last_shipment": "2026-09-05"
+   },
+   {
+    "seller_id": "ENT-01724",
+    "seller": "Al Rawda Commodities Trading LLC",
+    "on_platform": true,
+    "origins": "US",
+    "shipments": 3,
+    "median": 0.6206067296183003,
+    "min": 0.6163768834663865,
+    "max": 0.6353979314876718,
+    "last_shipment": "2026-05-10"
+   },
+   {
+    "seller_id": "ENT-04166",
+    "seller": "Hind Agro Products Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 3,
+    "median": 0.639047764307955,
+    "min": 0.6331307380225868,
+    "max": 0.6663679821132189,
+    "last_shipment": "2025-08-03"
+   },
+   {
+    "seller_id": "ENT-00712",
+    "seller": "Maa Annapurna Agro Products Industries",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 3,
+    "median": 0.6552072434607646,
+    "min": 0.5654367880460022,
+    "max": 0.7528126752318453,
+    "last_shipment": "2026-02-13"
+   },
+   {
+    "seller_id": "ENT-03525",
+    "seller": "Om Annapurna Agro LLP",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 3,
+    "median": 0.6935862330730916,
+    "min": 0.6519674452986399,
+    "max": 0.7275548897211819,
+    "last_shipment": "2025-11-17"
+   },
+   {
+    "seller_id": "EXT-4cc38b3eee",
+    "seller": "Cerrado Agropecu\u00e1ria LTDA.",
+    "on_platform": false,
+    "origins": "BR",
+    "shipments": 2,
+    "median": 0.4797268699843559,
+    "min": 0.47789215268833224,
+    "max": 0.48156158728037946,
+    "last_shipment": "2025-03-17"
+   },
+   {
+    "seller_id": "EXT-4b01b7a77c",
+    "seller": "HIND",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.5218820838466982,
+    "min": 0.5175037535291721,
+    "max": 0.5262604141642243,
+    "last_shipment": "2026-07-26"
+   },
+   {
+    "seller_id": "ENT-03973",
+    "seller": "Ferreira Carnes Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 2,
+    "median": 0.532485068806831,
+    "min": 0.5214330991401901,
+    "max": 0.543537038473472,
+    "last_shipment": "2025-04-30"
+   },
+   {
+    "seller_id": "ENT-01394",
+    "seller": "Jai Umiya Food Products LLP",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.5548740312588343,
+    "min": 0.5185252363175228,
+    "max": 0.5912228262001458,
+    "last_shipment": "2025-03-11"
+   },
+   {
+    "seller_id": "ENT-00099",
+    "seller": "Al Hadaf Commodities Trading LLC",
+    "on_platform": true,
+    "origins": "GB",
+    "shipments": 2,
+    "median": 0.5581635337855635,
+    "min": 0.4925354500718919,
+    "max": 0.6237916174992352,
+    "last_shipment": "2025-11-26"
+   },
+   {
+    "seller_id": "EXT-6bbcd740f9",
+    "seller": "HORUS AGRI FOODS IMPORT & EXPORT",
+    "on_platform": false,
+    "origins": "EG",
+    "shipments": 2,
+    "median": 0.5666952788185619,
+    "min": 0.5322770165922905,
+    "max": 0.6011135410448332,
+    "last_shipment": "2026-06-21"
+   },
+   {
+    "seller_id": "ENT-02508",
+    "seller": "Al Khobar Star Foods Co.",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 2,
+    "median": 0.5899708997409059,
+    "min": 0.5762047179909717,
+    "max": 0.6037370814908402,
+    "last_shipment": "2026-05-01"
+   },
+   {
+    "seller_id": "ENT-02784",
+    "seller": "Windsor Food Distributors Ltd",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 2,
+    "median": 0.5954668162667398,
+    "min": 0.5233068125719927,
+    "max": 0.6676268199614869,
+    "last_shipment": "2025-10-28"
+   },
+   {
+    "seller_id": "EXT-293e493340",
+    "seller": "YAMUNA COMMODITIES LLP",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.5994772191778055,
+    "min": 0.5558214521749579,
+    "max": 0.643132986180653,
+    "last_shipment": "2025-09-05"
+   },
+   {
+    "seller_id": "ENT-04292",
+    "seller": "Swastik Food Products Exim",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.6109790773607773,
+    "min": 0.5911284149847581,
+    "max": 0.6308297397367963,
+    "last_shipment": "2026-04-12"
+   },
+   {
+    "seller_id": "ENT-03680",
+    "seller": "Pioneer Agro Industries",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.6244253371775932,
+    "min": 0.5474744820679727,
+    "max": 0.7013761922872138,
+    "last_shipment": "2026-02-07"
+   },
+   {
+    "seller_id": "EXT-d3fc3e4518",
+    "seller": "UNION TRADING INC.",
+    "on_platform": false,
+    "origins": "AE, IN",
+    "shipments": 2,
+    "median": 0.6250536965174003,
+    "min": 0.6169686171050559,
+    "max": 0.6331387759297448,
+    "last_shipment": "2026-06-15"
+   },
+   {
+    "seller_id": "ENT-01359",
+    "seller": "Serra Verde A\u00e7\u00facar Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 2,
+    "median": 0.6471635075902586,
+    "min": 0.6282710776447352,
+    "max": 0.6660559375357822,
+    "last_shipment": "2026-08-27"
+   },
+   {
+    "seller_id": "ENT-00847",
+    "seller": "Om Mahalaxmi Spices Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.6523013574776191,
+    "min": 0.5878236477615622,
+    "max": 0.7167790671936759,
+    "last_shipment": "2026-04-09"
+   },
+   {
+    "seller_id": "EXT-4339d16c9a",
+    "seller": "PRIME AGRI FOODS PRIVATE LIMITED",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.6569122480511849,
+    "min": 0.6473848283286554,
+    "max": 0.6664396677737142,
+    "last_shipment": "2026-09-25"
+   },
+   {
+    "seller_id": "EXT-1cf9ff95e4",
+    "seller": "SHRI SARASWATI SEAFOODS ENTERPRISES PVT LTD",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 2,
+    "median": 0.6806792235082375,
+    "min": 0.6481984531523853,
+    "max": 0.7131599938640897,
+    "last_shipment": "2025-09-08"
+   },
+   {
+    "seller_id": "ENT-01047",
+    "seller": "NILE AGRO FOR IMPORT & EXPORT",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 2,
+    "median": 0.6932695251906726,
+    "min": 0.6879814014859962,
+    "max": 0.6985576488953491,
+    "last_shipment": "2026-02-01"
+   },
+   {
+    "seller_id": "ENT-00373",
+    "seller": "Al Shams Commodities Trading LLC",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 2,
+    "median": 0.7005385858502717,
+    "min": 0.6440392591101268,
+    "max": 0.7570379125904165,
+    "last_shipment": "2026-08-21"
+   },
+   {
+    "seller_id": "ENT-03543",
+    "seller": "Martins Carnes Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 2,
+    "median": 0.7279605167651608,
+    "min": 0.692255862361518,
+    "max": 0.7636651711688035,
+    "last_shipment": "2026-03-21"
+   },
+   {
+    "seller_id": "EXT-4a8bed2814",
+    "seller": "NILE FOODS IMPORT & EXPORT",
+    "on_platform": false,
+    "origins": "EG",
+    "shipments": 1,
+    "median": 0.4997046538899544,
+    "min": 0.4997046538899544,
+    "max": 0.4997046538899544,
+    "last_shipment": "2025-07-04"
+   },
+   {
+    "seller_id": "ENT-02636",
+    "seller": "Serra Verde Carnes Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 1,
+    "median": 0.5101925216562029,
+    "min": 0.5101925216562029,
+    "max": 0.5101925216562029,
+    "last_shipment": "2025-03-13"
+   },
+   {
+    "seller_id": "EXT-b9470239c0",
+    "seller": "MAA ANNAPURNA",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.5164203092953858,
+    "min": 0.5164203092953858,
+    "max": 0.5164203092953858,
+    "last_shipment": "2025-12-14"
+   },
+   {
+    "seller_id": "EXT-6e0141af67",
+    "seller": "LOTUS FOR IMPORT AND EXPORT",
+    "on_platform": false,
+    "origins": "EG",
+    "shipments": 1,
+    "median": 0.521076539866025,
+    "min": 0.521076539866025,
+    "max": 0.521076539866025,
+    "last_shipment": "2025-03-05"
+   },
+   {
+    "seller_id": "EXT-c94eadd1b8",
+    "seller": "ALMEIDA CARNES LTDA.",
+    "on_platform": false,
+    "origins": "BR",
+    "shipments": 1,
+    "median": 0.5231162638618325,
+    "min": 0.5231162638618325,
+    "max": 0.5231162638618325,
+    "last_shipment": "2024-10-20"
+   },
+   {
+    "seller_id": "ENT-00919",
+    "seller": "Oasis Commodities Trading FZE",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 1,
+    "median": 0.5461187070416893,
+    "min": 0.5461187070416893,
+    "max": 0.5461187070416893,
+    "last_shipment": "2025-03-03"
+   },
+   {
+    "seller_id": "EXT-e80be6001a",
+    "seller": "PEARL COAST COMMODITIES TRADING",
+    "on_platform": false,
+    "origins": "EG",
+    "shipments": 1,
+    "median": 0.5514620744057325,
+    "min": 0.5514620744057325,
+    "max": 0.5514620744057325,
+    "last_shipment": "2025-04-18"
+   },
+   {
+    "seller_id": "EXT-78428ee340",
+    "seller": "DECCAN SEAFOODS INTERNATIONAL PVT LTD",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.5551867498799808,
+    "min": 0.5551867498799808,
+    "max": 0.5551867498799808,
+    "last_shipment": "2026-01-22"
+   },
+   {
+    "seller_id": "ENT-02769",
+    "seller": "Oasis Trading LLC",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 1,
+    "median": 0.5583873260136596,
+    "min": 0.5583873260136596,
+    "max": 0.5583873260136596,
+    "last_shipment": "2025-08-11"
+   },
+   {
+    "seller_id": "ENT-02907",
+    "seller": "Union Trading LLC",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 1,
+    "median": 0.566319460478066,
+    "min": 0.566319460478066,
+    "max": 0.566319460478066,
+    "last_shipment": "2026-02-22"
+   },
+   {
+    "seller_id": "EXT-e0115aa077",
+    "seller": "Rodrgues Agropecuaria Ltda",
+    "on_platform": false,
+    "origins": "BR",
+    "shipments": 1,
+    "median": 0.5755544794090699,
+    "min": 0.5755544794090699,
+    "max": 0.5755544794090699,
+    "last_shipment": "2025-07-29"
+   },
+   {
+    "seller_id": "ENT-01641",
+    "seller": "Summit International Inc.",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 1,
+    "median": 0.5795145627308702,
+    "min": 0.5795145627308702,
+    "max": 0.5795145627308702,
+    "last_shipment": "2026-03-19"
+   },
+   {
+    "seller_id": "EXT-cce1bcf109",
+    "seller": "JAIKHODIYAR L.L.P..",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.5848670192015951,
+    "min": 0.5848670192015951,
+    "max": 0.5848670192015951,
+    "last_shipment": "2025-11-19"
+   },
+   {
+    "seller_id": "ENT-03061",
+    "seller": "Northstar Wholesale LLC",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 1,
+    "median": 0.5942215537563311,
+    "min": 0.5942215537563311,
+    "max": 0.5942215537563311,
+    "last_shipment": "2026-01-03"
+   },
+   {
+    "seller_id": "ENT-02997",
+    "seller": "Oliveira Carnes Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 1,
+    "median": 0.6211212733724525,
+    "min": 0.6211212733724525,
+    "max": 0.6211212733724525,
+    "last_shipment": "2026-08-31"
+   },
+   {
+    "seller_id": "EXT-3f94fe9d1c",
+    "seller": "MAA MAHALAXMI.",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.6408041582690674,
+    "min": 0.6408041582690674,
+    "max": 0.6408041582690674,
+    "last_shipment": "2025-05-12"
+   },
+   {
+    "seller_id": "ENT-00664",
+    "seller": "Al Zahrani Food Distributors Co.",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 1,
+    "median": 0.644323418650667,
+    "min": 0.644323418650667,
+    "max": 0.644323418650667,
+    "last_shipment": "2025-10-26"
+   },
+   {
+    "seller_id": "ENT-00625",
+    "seller": "Al Ameen Foods LLC",
+    "on_platform": true,
+    "origins": "AE",
+    "shipments": 1,
+    "median": 0.6464448217317488,
+    "min": 0.6464448217317488,
+    "max": 0.6464448217317488,
+    "last_shipment": "2026-07-27"
+   },
+   {
+    "seller_id": "EXT-dd455f5267",
+    "seller": "SHREE BHAGWATI AGRI FOODS LLP",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.6502074366304728,
+    "min": 0.6502074366304728,
+    "max": 0.6502074366304728,
+    "last_shipment": "2026-04-16"
+   },
+   {
+    "seller_id": "ENT-02264",
+    "seller": "Dune Line General Trading LLC",
+    "on_platform": true,
+    "origins": "EG",
+    "shipments": 1,
+    "median": 0.6666625473622851,
+    "min": 0.6666625473622851,
+    "max": 0.6666625473622851,
+    "last_shipment": "2025-09-06"
+   },
+   {
+    "seller_id": "ENT-04921",
+    "seller": "Carvalho Carnes Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 1,
+    "median": 0.6720122514641932,
+    "min": 0.6720122514641932,
+    "max": 0.6720122514641932,
+    "last_shipment": "2025-06-08"
+   },
+   {
+    "seller_id": "EXT-6e57101c23",
+    "seller": "BLUEWATER LLC",
+    "on_platform": false,
+    "origins": "SA",
+    "shipments": 1,
+    "median": 0.6881294255177021,
+    "min": 0.6881294255177021,
+    "max": 0.6881294255177021,
+    "last_shipment": "2025-02-27"
+   },
+   {
+    "seller_id": "ENT-00593",
+    "seller": "Yamuna Food Products Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.7019538354026221,
+    "min": 0.7019538354026221,
+    "max": 0.7019538354026221,
+    "last_shipment": "2024-10-09"
+   },
+   {
+    "seller_id": "ENT-02477",
+    "seller": "Gomes A\u00e7\u00facar Ltda.",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 1,
+    "median": 0.7183678542890717,
+    "min": 0.7183678542890717,
+    "max": 0.7183678542890717,
+    "last_shipment": "2025-06-26"
+   },
+   {
+    "seller_id": "EXT-b0d3c51135",
+    "seller": "Pioneer",
+    "on_platform": false,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.7194542754364543,
+    "min": 0.7194542754364543,
+    "max": 0.7194542754364543,
+    "last_shipment": "2025-07-30"
+   },
+   {
+    "seller_id": "ENT-04955",
+    "seller": "Shri Gayatri Food Products Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.7229715115505698,
+    "min": 0.7229715115505698,
+    "max": 0.7229715115505698,
+    "last_shipment": "2024-10-04"
+   },
+   {
+    "seller_id": "ENT-03205",
+    "seller": "Sri Lakshmi Foods Impex Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.7451881923644829,
+    "min": 0.7451881923644829,
+    "max": 0.7451881923644829,
+    "last_shipment": "2025-04-30"
+   },
+   {
+    "seller_id": "ENT-04108",
+    "seller": "Al Waha Foodstuff LLC",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 1,
+    "median": 0.7487297623188406,
+    "min": 0.7487297623188406,
+    "max": 0.7487297623188406,
+    "last_shipment": "2026-03-03"
+   },
+   {
+    "seller_id": "ENT-02916",
+    "seller": "Al Waha Foods LLC",
+    "on_platform": true,
+    "origins": "BR",
+    "shipments": 1,
+    "median": 0.7531919865296726,
+    "min": 0.7531919865296726,
+    "max": 0.7531919865296726,
+    "last_shipment": "2026-02-16"
+   },
+   {
+    "seller_id": "ENT-03898",
+    "seller": "Jai Khodiyar Agri Foods Pvt Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.7632172786937896,
+    "min": 0.7632172786937896,
+    "max": 0.7632172786937896,
+    "last_shipment": "2025-10-03"
+   },
+   {
+    "seller_id": "ENT-04977",
+    "seller": "Al Fajr Commodities LLC",
+    "on_platform": true,
+    "origins": "SA",
+    "shipments": 1,
+    "median": 0.7823268894192522,
+    "min": 0.7823268894192522,
+    "max": 0.7823268894192522,
+    "last_shipment": "2024-10-08"
+   },
+   {
+    "seller_id": "ENT-01385",
+    "seller": "Pennine International Trading Ltd",
+    "on_platform": true,
+    "origins": "IN",
+    "shipments": 1,
+    "median": 0.7883550020561365,
+    "min": 0.7883550020561365,
+    "max": 0.7883550020561365,
+    "last_shipment": "2025-09-29"
+   }
+  ],
+  "listings": [
+   {
+    "product_id": "PRD-002637",
+    "seller_id": "ENT-01694",
+    "seller": "Al Ahram Agro S.A.E.",
+    "title": "ICUMSA 45 sugar in 50kg bags",
+    "origin": "EG",
+    "origin_from": "seller country",
+    "price_min": 0.46323000000000003,
+    "price_max": 0.5157,
+    "listed_on": "2025-03-11"
+   },
+   {
+    "product_id": "PRD-003382",
+    "seller_id": "ENT-00847",
+    "seller": "Om Mahalaxmi Spices Pvt Ltd",
+    "title": "Premium ICUMSA 45 sugar in 50kg bags - Bulk Supply",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.46068000000000003,
+    "price_max": 0.52301,
+    "listed_on": "2024-09-12"
+   },
+   {
+    "product_id": "PRD-000989",
+    "seller_id": "ENT-02154",
+    "seller": "Crescent Seafoods LLC",
+    "title": "Refined white sugar ICUMSA 45 for Export",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.47449,
+    "price_max": 0.52695,
+    "listed_on": "2026-06-26"
+   },
+   {
+    "product_id": "PRD-002179",
+    "seller_id": "ENT-03185",
+    "seller": "Nile Foods S.A.E.",
+    "title": "Wholesale Refined white sugar ICUMSA 45 (OEM available)",
+    "origin": "EG",
+    "origin_from": "seller country",
+    "price_min": 0.45287,
+    "price_max": 0.56549,
+    "listed_on": "2026-09-09"
+   },
+   {
+    "product_id": "PRD-000805",
+    "seller_id": "ENT-01277",
+    "seller": "Al Rawda Agri Foods FZE",
+    "title": "Refined white sugar ICUMSA 45 | United Arab Emirates Origin",
+    "origin": "AE",
+    "origin_from": "listing",
+    "price_min": 0.47342,
+    "price_max": 0.5468,
+    "listed_on": "2026-07-03"
+   },
+   {
+    "product_id": "PRD-005316",
+    "seller_id": "ENT-02264",
+    "seller": "Dune Line General Trading LLC",
+    "title": "Wholesale Refined white sugar ICUMSA 45 - Bulk Supply",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.47082999999999997,
+    "price_max": 0.54999,
+    "listed_on": "2025-11-10"
+   },
+   {
+    "product_id": "PRD-000437",
+    "seller_id": "ENT-00066",
+    "seller": "Al Khaleej Food Products LLC",
+    "title": "Best Price Refined white sugar ICUMSA 45 | United Arab Emirates Origin",
+    "origin": "AE",
+    "origin_from": "listing",
+    "price_min": 0.48752999999999996,
+    "price_max": 0.56062,
+    "listed_on": "2026-03-04"
+   },
+   {
+    "product_id": "PRD-001883",
+    "seller_id": "ENT-00436",
+    "seller": "SANTOS ALIMENTOS LTDA",
+    "title": "ICUMSA 45 sugar in 50kg bags | Brazil Origin",
+    "origin": "BR",
+    "origin_from": "listing",
+    "price_min": 0.47737999999999997,
+    "price_max": 0.57141,
+    "listed_on": "2026-08-24"
+   },
+   {
+    "product_id": "PRD-002180",
+    "seller_id": "ENT-03185",
+    "seller": "Nile Foods S.A.E.",
+    "title": "Export Quality ICUMSA 45 sugar in 50kg bags for Export",
+    "origin": "EG",
+    "origin_from": "seller country",
+    "price_min": 0.48894,
+    "price_max": 0.55991,
+    "listed_on": "2026-01-06"
+   },
+   {
+    "product_id": "PRD-001668",
+    "seller_id": "ENT-02451",
+    "seller": "Shree Annapurna Agro Pvt Ltd",
+    "title": "Best Price ICUMSA 45 sugar in 50kg bags (OEM available)",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.45805,
+    "price_max": 0.6093099999999999,
+    "listed_on": "2025-06-15"
+   },
+   {
+    "product_id": "PRD-001388",
+    "seller_id": "ENT-00625",
+    "seller": "Al Ameen Foods LLC",
+    "title": "Wholesale ICUMSA 45 sugar in 50kg bags",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.49198000000000003,
+    "price_max": 0.57574,
+    "listed_on": "2026-08-02"
+   },
+   {
+    "product_id": "PRD-004771",
+    "seller_id": "ENT-03193",
+    "seller": "Al Majd Foodstuff FZE",
+    "title": "Export Quality Refined white sugar ICUMSA 45",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.47437999999999997,
+    "price_max": 0.59775,
+    "listed_on": "2026-02-19"
+   },
+   {
+    "product_id": "PRD-005217",
+    "seller_id": "ENT-03061",
+    "seller": "Northstar Wholesale LLC",
+    "title": "ICUMSA 45 sugar in 50kg bags for Export",
+    "origin": "US",
+    "origin_from": "seller country",
+    "price_min": 0.50613,
+    "price_max": 0.56845,
+    "listed_on": "2026-04-30"
+   },
+   {
+    "product_id": "PRD-004713",
+    "seller_id": "ENT-02598",
+    "seller": "Crescent Imports LLC",
+    "title": "Refined white sugar ICUMSA 45 | United Arab Emirates Origin",
+    "origin": "AE",
+    "origin_from": "listing",
+    "price_min": 0.50174,
+    "price_max": 0.57487,
+    "listed_on": "2025-10-21"
+   },
+   {
+    "product_id": "PRD-001703",
+    "seller_id": "ENT-04328",
+    "seller": "Alexandria Star Agri Foods S.A.E.",
+    "title": "Export Quality ICUMSA 45 sugar in 50kg bags",
+    "origin": "EG",
+    "origin_from": "seller country",
+    "price_min": 0.49745999999999996,
+    "price_max": 0.57923,
+    "listed_on": "2026-01-23"
+   },
+   {
+    "product_id": "PRD-003487",
+    "seller_id": "ENT-00003",
+    "seller": "Al Nasr Seafoods S.A.E.",
+    "title": "Best Price Refined white sugar ICUMSA 45 for Export",
+    "origin": "EG",
+    "origin_from": "seller country",
+    "price_min": 0.48418,
+    "price_max": 0.59792,
+    "listed_on": "2026-04-20"
+   },
+   {
+    "product_id": "PRD-002178",
+    "seller_id": "ENT-03185",
+    "seller": "Nile Foods S.A.E.",
+    "title": "Wholesale Refined white sugar ICUMSA 45 - Bulk Supply",
+    "origin": "EG",
+    "origin_from": "seller country",
+    "price_min": 0.4942,
+    "price_max": 0.59078,
+    "listed_on": "2024-06-30"
+   },
+   {
+    "product_id": "PRD-003225",
+    "seller_id": "ENT-03205",
+    "seller": "Sri Lakshmi Foods Impex Pvt Ltd",
+    "title": "Refined white sugar ICUMSA 45",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.4898,
+    "price_max": 0.59534,
+    "listed_on": "2026-05-27"
+   },
+   {
+    "product_id": "PRD-002935",
+    "seller_id": "ENT-02933",
+    "seller": "Lotus Commodities for Import & Export",
+    "title": "Premium Refined white sugar ICUMSA 45",
+    "origin": "EG",
+    "origin_from": "seller country",
+    "price_min": 0.45664,
+    "price_max": 0.63171,
+    "listed_on": "2026-07-08"
+   },
+   {
+    "product_id": "PRD-004596",
+    "seller_id": "ENT-01392",
+    "seller": "Windsor Provisions Ltd",
+    "title": "Premium ICUMSA 45 sugar in 50kg bags for Export",
+    "origin": "GB",
+    "origin_from": "seller country",
+    "price_min": 0.48819,
+    "price_max": 0.61538,
+    "listed_on": "2026-10-08"
+   },
+   {
+    "product_id": "PRD-005105",
+    "seller_id": "ENT-02784",
+    "seller": "Windsor Food Distributors Ltd",
+    "title": "Best Price ICUMSA 45 sugar in 50kg bags for Export",
+    "origin": "GB",
+    "origin_from": "seller country",
+    "price_min": 0.46864,
+    "price_max": 0.63603,
+    "listed_on": "2024-08-26"
+   },
+   {
+    "product_id": "PRD-003809",
+    "seller_id": "ENT-00593",
+    "seller": "Yamuna Food Products Pvt Ltd",
+    "title": "Best Price ICUMSA 45 sugar in 50kg bags (OEM available)",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.47008,
+    "price_max": 0.63806,
+    "listed_on": "2026-05-15"
+   },
+   {
+    "product_id": "PRD-004717",
+    "seller_id": "ENT-01385",
+    "seller": "Pennine International Trading Ltd",
+    "title": "Premium Refined white sugar ICUMSA 45",
+    "origin": "GB",
+    "origin_from": "seller country",
+    "price_min": 0.5214,
+    "price_max": 0.59129,
+    "listed_on": "2025-08-29"
+   },
+   {
+    "product_id": "PRD-000054",
+    "seller_id": "ENT-04921",
+    "seller": "Carvalho Carnes Ltda.",
+    "title": "Export Quality Refined white sugar ICUMSA 45 (OEM available)",
+    "origin": "BR",
+    "origin_from": "seller country",
+    "price_min": 0.45085000000000003,
+    "price_max": 0.66475,
+    "listed_on": "2025-03-04"
+   },
+   {
+    "product_id": "PRD-004700",
+    "seller_id": "ENT-01724",
+    "seller": "Al Rawda Commodities Trading LLC",
+    "title": "High Quality ICUMSA 45 sugar in 50kg bags for Export",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.46626,
+    "price_max": 0.65071,
+    "listed_on": "2025-09-26"
+   },
+   {
+    "product_id": "PRD-004064",
+    "seller_id": "ENT-04782",
+    "seller": "Gulf Star Commodities Trading LLC",
+    "title": "Premium ICUMSA 45 sugar in 50kg bags | United Arab Emirates Origin",
+    "origin": "AE",
+    "origin_from": "listing",
+    "price_min": 0.47029000000000004,
+    "price_max": 0.6509400000000001,
+    "listed_on": "2025-02-20"
+   },
+   {
+    "product_id": "PRD-003539",
+    "seller_id": "ENT-01152",
+    "seller": "Maa Mahalaxmi Agro Products Exports",
+    "title": "Refined white sugar ICUMSA 45",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.52051,
+    "price_max": 0.61163,
+    "listed_on": "2025-11-04"
+   },
+   {
+    "product_id": "PRD-004655",
+    "seller_id": "ENT-00994",
+    "seller": "Al Harbi General Trading Est.",
+    "title": "Refined white sugar ICUMSA 45 (OEM available)",
+    "origin": "SA",
+    "origin_from": "seller country",
+    "price_min": 0.49198000000000003,
+    "price_max": 0.6501699999999999,
+    "listed_on": "2026-05-19"
+   },
+   {
+    "product_id": "PRD-001233",
+    "seller_id": "ENT-00285",
+    "seller": "Silva Caf\u00e9 Ltda.",
+    "title": "Premium ICUMSA 45 sugar in 50kg bags (OEM available)",
+    "origin": "BR",
+    "origin_from": "seller country",
+    "price_min": 0.48441,
+    "price_max": 0.66177,
+    "listed_on": "2026-03-22"
+   },
+   {
+    "product_id": "PRD-001419",
+    "seller_id": "ENT-02408",
+    "seller": "Omkar Agri Foods Pvt Ltd",
+    "title": "Best Price Refined white sugar ICUMSA 45",
+    "origin": "IN",
+    "origin_from": "seller country",
+    "price_min": 0.46238999999999997,
+    "price_max": 0.68678,
+    "listed_on": "2026-09-27"
+   },
+   {
+    "product_id": "PRD-004162",
+    "seller_id": "ENT-02207",
+    "seller": "Blue Horizon Commodities Trading LLC",
+    "title": "ICUMSA 45 sugar in 50kg bags (OEM available)",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.47835,
+    "price_max": 0.6761,
+    "listed_on": "2026-09-22"
+   },
+   {
+    "product_id": "PRD-004583",
+    "seller_id": "ENT-04977",
+    "seller": "Al Fajr Commodities LLC",
+    "title": "Best Price ICUMSA 45 sugar in 50kg bags for Export",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.49536,
+    "price_max": 0.66906,
+    "listed_on": "2026-02-12"
+   },
+   {
+    "product_id": "PRD-004715",
+    "seller_id": "ENT-01385",
+    "seller": "Pennine International Trading Ltd",
+    "title": "Refined white sugar ICUMSA 45 (OEM available)",
+    "origin": "GB",
+    "origin_from": "seller country",
+    "price_min": 0.52108,
+    "price_max": 0.64806,
+    "listed_on": "2026-07-15"
+   },
+   {
+    "product_id": "PRD-001281",
+    "seller_id": "ENT-02648",
+    "seller": "Gomes Alimentos Ltda.",
+    "title": "Best Price ICUMSA 45 sugar in 50kg bags for Export",
+    "origin": "BR",
+    "origin_from": "seller country",
+    "price_min": 0.50017,
+    "price_max": 0.6838500000000001,
+    "listed_on": "2024-09-15"
+   },
+   {
+    "product_id": "PRD-004658",
+    "seller_id": "ENT-00994",
+    "seller": "Al Harbi General Trading Est.",
+    "title": "Premium ICUMSA 45 sugar in 50kg bags (OEM available)",
+    "origin": "SA",
+    "origin_from": "seller country",
+    "price_min": 0.50987,
+    "price_max": 0.68671,
+    "listed_on": "2026-08-06"
+   },
+   {
+    "product_id": "PRD-004697",
+    "seller_id": "ENT-01724",
+    "seller": "Al Rawda Commodities Trading LLC",
+    "title": "Best Price ICUMSA 45 sugar in 50kg bags",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.5239400000000001,
+    "price_max": 0.70304,
+    "listed_on": "2026-06-05"
+   },
+   {
+    "product_id": "PRD-002636",
+    "seller_id": "ENT-01694",
+    "seller": "Al Ahram Agro S.A.E.",
+    "title": "Best Price ICUMSA 45 sugar in 50kg bags for Export",
+    "origin": "EG",
+    "origin_from": "seller country",
+    "price_min": 0.49789999999999995,
+    "price_max": 0.7356699999999999,
+    "listed_on": "2025-07-20"
+   },
+   {
+    "product_id": "PRD-000169",
+    "seller_id": "ENT-01721",
+    "seller": "Rodrigues Carnes Ltda.",
+    "title": "ICUMSA 45 sugar in 50kg bags | Brazil Origin",
+    "origin": "BR",
+    "origin_from": "listing",
+    "price_min": 0.4977,
+    "price_max": 0.73751,
+    "listed_on": "2026-06-15"
+   },
+   {
+    "product_id": "PRD-000166",
+    "seller_id": "ENT-01721",
+    "seller": "Rodrigues Carnes Ltda.",
+    "title": "Premium Refined white sugar ICUMSA 45 (OEM available)",
+    "origin": "BR",
+    "origin_from": "seller country",
+    "price_min": 0.5147,
+    "price_max": 0.7235900000000001,
+    "listed_on": "2025-08-13"
+   },
+   {
+    "product_id": "PRD-001319",
+    "seller_id": "ENT-01674",
+    "seller": "BLUE HORIZON SEAFOODS FZE",
+    "title": "Wholesale ICUMSA 45 sugar in 50kg bags",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.51029,
+    "price_max": 0.73107,
+    "listed_on": "2025-08-27"
+   },
+   {
+    "product_id": "PRD-000438",
+    "seller_id": "ENT-00066",
+    "seller": "Al Khaleej Food Products LLC",
+    "title": "Export Quality ICUMSA 45 sugar in 50kg bags for Export",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.5237200000000001,
+    "price_max": 0.71815,
+    "listed_on": "2026-06-07"
+   },
+   {
+    "product_id": "PRD-003575",
+    "seller_id": "ENT-01389",
+    "seller": "Al Barakah Agro Products LLC",
+    "title": "Premium Refined white sugar ICUMSA 45 for Export",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.50506,
+    "price_max": 0.73948,
+    "listed_on": "2025-09-16"
+   },
+   {
+    "product_id": "PRD-003666",
+    "seller_id": "ENT-04688",
+    "seller": "Pearl Coast Food Products FZE",
+    "title": "Wholesale ICUMSA 45 sugar in 50kg bags for Export",
+    "origin": "AE",
+    "origin_from": "seller country",
+    "price_min": 0.51039,
+    "price_max": 0.73595,
+    "listed_on": "2024-11-16"
+   },
+   {
+    "product_id": "PRD-001704",
+    "seller_id": "ENT-02728",
+    "seller": "Alexandrai Star SAE",
+    "title": "Best Price ICUMSA 45 sugar in 50kg bags | Egypt Origin",
+    "origin": "EG",
+    "origin_from": "listing",
+    "price_min": 0.5161100000000001,
+    "price_max": 0.74046,
+    "listed_on": "2026-02-28"
+   },
+   {
+    "product_id": "PRD-004480",
+    "seller_id": "ENT-01641",
+    "seller": "Summit International Inc.",
+    "title": "High Quality Refined white sugar ICUMSA 45 for Export",
+    "origin": "US",
+    "origin_from": "seller country",
+    "price_min": 0.51248,
+    "price_max": 0.75403,
+    "listed_on": "2026-09-05"
+   },
+   {
+    "product_id": "PRD-000019",
+    "seller_id": "ENT-04939",
+    "seller": "Pereira Alimentos Ltda.",
+    "title": "Premium Refined white sugar ICUMSA 45 (OEM available)",
+    "origin": "BR",
+    "origin_from": "seller country",
+    "price_min": 0.5245,
+    "price_max": 0.74564,
+    "listed_on": "2026-06-21"
+   },
+   {
+    "product_id": "PRD-003251",
+    "seller_id": "ENT-00867",
+    "seller": "Horus Agri Foods for Import & Export",
+    "title": "ICUMSA 45 sugar in 50kg bags (OEM available)",
+    "origin": "EG",
+    "origin_from": "seller country",
+    "price_min": 0.5225,
+    "price_max": 0.76575,
+    "listed_on": "2025-01-16"
+   },
+   {
+    "product_id": "PRD-003756",
+    "seller_id": "ENT-02477",
+    "seller": "Gomes A\u00e7\u00facar Ltda.",
+    "title": "Wholesale ICUMSA 45 sugar in 50kg bags",
+    "origin": "BR",
+    "origin_from": "seller country",
+    "price_min": 0.52264,
+    "price_max": 0.77686,
+    "listed_on": "2026-05-28"
+   }
+  ],
+  "notes": [
+   "Limited to the 332 of 761 shipments whose description mentions ICUMSA 45, and to listings that mention it.",
+   "Shipment prices mix incoterms (CIF 33%, FOB 32%, CFR 19%); CIF/CFR prices include freight, FOB prices don't."
+  ],
+  "shipments_used": 332
+ },
+ "ms": 92
+}
