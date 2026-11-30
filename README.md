@@ -9,13 +9,12 @@ The work is in six notebooks, run in order. Each one reads the previous one's ou
 | 01 | [Data cleaning](notebooks/01_data_cleaning.ipynb) | 2 | Names, addresses, units, dates and countries normalised; placeholder parties ("TO THE ORDER OF …") removed |
 | 02 | [Entity resolution](notebooks/02_entity_resolution.ipynb) | 2 | 5,020 registrations → 4,115 companies. **Precision 0.98, recall 0.98, F1 0.98** on `er_labels.csv` (5-fold CV, scored on final clusters) |
 | 03 | [HS mapping](notebooks/03_hs_mapping.ipynb) | 2 | **100 / 100** on `product_hs_labels.csv`; 0.90 on shipment descriptions the model never saw; abstains below confidence 0.5 |
-| 04 | [Ontology and load](notebooks/04_ontology_and_load.ipynb) | 1, 2 | 11 node labels, 20 relationship types, 68,100 nodes, ~474,000 relationships, loaded in ~56 s |
+| 04 | [Ontology and load](notebooks/04_ontology_and_load.ipynb) | 1, 2 | 11 node labels, 20 relationship types, 68,100 nodes, 424,048 relationships, loaded in ~56 s |
 | 05 | [Business queries](notebooks/05_business_queries.ipynb) | 3 | Four Cypher queries with outputs, timings and assumptions: [docs/task3_queries.md](docs/task3_queries.md) |
 | 06 | [RFQ matching](notebooks/06_rfq_matching.ipynb) | 4 | Top-10 sellers per RFQ with explanations: [docs/task4_rfq_matching.md](docs/task4_rfq_matching.md) |
-
 | – | [Sourcing assistant app](app/streamlit_app.py) | 5 | Search, supplier scorecard, price comparison, post an RFQ. Test-set outputs: [docs/task5_poc_test_set.md](docs/task5_poc_test_set.md) |
 
-The design note and the demo video are in progress.
+**Design note** (scaling to 50 M nodes, entity resolution with new data, what's next, what was skipped): [docs/design_note.md](docs/design_note.md) · [PDF, 2 pages](docs/design_note.pdf). The demo video is in progress.
 
 ## Results at a glance
 

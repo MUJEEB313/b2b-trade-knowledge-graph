@@ -502,11 +502,12 @@ story += [
         ["Business questions (step 5)", "15%", "Done: four questions with sample answers, answer times and the assumptions behind them"],
         ["Match buyer requests (step 6)", "15%", "Done: request reader, ranking with reasons, tested on 406 past requests"],
         ["AI sourcing assistant (step 7)", "25%", "Done: four screens, all assignment test cases run and saved"],
-        ["Design note, write-up, 5-minute demo video", "10%", "Next; the write-up (README) is done"],
+        ["Design note, write-up, 5-minute demo video", "10%", "Design note and write-up (README) done; demo video next"],
     ], [7.9 * cm, 2.0 * cm, 6.7 * cm]),
     Spacer(1, 0.2 * cm),
-    P("All seven steps are built and measured. What is left is the short design note (how the system would grow to 50 million "
-      "records with daily updates, and what was skipped and why) and a demo video of up to 5 minutes. Roughly 3–4 hours of work remain."),
+    P("All seven steps are built and measured, and the two-page design note explains how the system would grow to 50 million "
+      "records with daily updates, how duplicate detection stays correct as new data arrives, what comes next and what was "
+      "skipped and why. Only the demo video of up to 5 minutes is left."),
     P("Glossary", "h1"),
     table([
         ["Term", "Meaning"],
