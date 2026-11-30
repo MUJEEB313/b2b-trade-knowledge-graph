@@ -1,0 +1,85 @@
+{
+  "evaluation_rfqs": 406,
+  "dev_rfqs": 243,
+  "test_rfqs": 163,
+  "split_date": "2026-06-10",
+  "ground_truth": "sellers that responded to the RFQ (RESPONDED_TO), evidence as of the RFQ date",
+  "all_rfqs": {
+    "random order": {
+      "recall@10": 0.183,
+      "hit@10": 0.468,
+      "MRR": 0.202,
+      "coverage": 0.977
+    },
+    "popularity (most shipments of the HS code)": {
+      "recall@10": 0.381,
+      "hit@10": 0.749,
+      "MRR": 0.355,
+      "coverage": 0.977
+    },
+    "our ranking, hand-set weights": {
+      "recall@10": 0.482,
+      "hit@10": 0.857,
+      "MRR": 0.397,
+      "coverage": 0.977
+    },
+    "our ranking, tuned weights (kg/matcher.py)": {
+      "recall@10": 0.544,
+      "hit@10": 0.879,
+      "MRR": 0.404,
+      "coverage": 0.977
+    }
+  },
+  "test_split": {
+    "dev / hand-set": {
+      "recall@10": 0.469,
+      "hit@10": 0.872,
+      "MRR": 0.4
+    },
+    "dev / tuned": {
+      "recall@10": 0.522,
+      "hit@10": 0.889,
+      "MRR": 0.411
+    },
+    "test / hand-set": {
+      "recall@10": 0.5,
+      "hit@10": 0.834,
+      "MRR": 0.393
+    },
+    "test / tuned": {
+      "recall@10": 0.577,
+      "hit@10": 0.865,
+      "MRR": 0.395
+    },
+    "test / popularity": {
+      "recall@10": 0.403,
+      "hit@10": 0.761,
+      "MRR": 0.336
+    }
+  },
+  "weights": {
+    "product": 0.2917,
+    "lane": 0.4167,
+    "origin": 0.0833,
+    "certification": 0.125,
+    "capacity": 0.0417,
+    "responsiveness": 0.0417
+  },
+  "parser_coverage": {
+    "product + HS code": 1.0,
+    "quantity": 1.0,
+    "destination": 1.0,
+    "incoterm": 1.0,
+    "mentions a certificate": 0.41,
+    "certificate parsed": 0.41,
+    "mentions origin": 0.416,
+    "origin parsed": 0.416
+  },
+  "run_time_ms_test_rfqs": {
+    "RFQ-0007": 64,
+    "RFQ-0027": 14,
+    "RFQ-0052": 24,
+    "RFQ-0257": 25,
+    "RFQ-0399": 18
+  }
+}

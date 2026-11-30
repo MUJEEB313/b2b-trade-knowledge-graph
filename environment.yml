@@ -1,0 +1,18 @@
+name: kg-trade
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+  - numpy
+  - jupyterlab
+  - ipykernel
+  - rapidfuzz
+  - unidecode
+  - scikit-learn
+  - networkx
+  - python-dotenv
+  - neo4j-python-driver
+  - matplotlib
+  - joblib
+  - nbconvert

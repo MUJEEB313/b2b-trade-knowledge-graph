@@ -1,0 +1,83 @@
+{
+ "shrimp": {
+  "030616": "pandalus|cold.?water|northern prawn|crangon",
+  "030617": "vannamei|black tiger|\\bpud\\b|peeled|deveined|white shrimp"
+ },
+ "cashew": {
+  "080131": "in.?shell|raw cashew|\\brcn\\b",
+  "080132": "kernel|\\bw\\d{3}\\b|\\bww\\b|\\bsw\\b"
+ },
+ "coffee": {
+  "090111": "green|raw|unroasted",
+  "090121": "\\broast|espresso"
+ },
+ "tea": {
+  "090230": "\\bbags?\\b|pouch|retail|packaged|\\b\\d+ ?g\\b|\\btin\\b",
+  "090240": "bulk|sacks?|\\bctc\\b|\\bbop\\b|orthodox|\\bbp1\\b|\\bpf1\\b"
+ },
+ "rice": {
+  "100640": "broken rice|\\b100% broken|\\bbrokens\\b",
+  "100630": "$^"
+ },
+ "palm_oil": {
+  "151110": "crude|\\bcpo\\b",
+  "151190": "olein|\\brbd\\b|refined|stearin"
+ },
+ "sugar": {
+  "170114": "raw|icumsa (600|1200)|\\bvhp\\b|brown",
+  "170199": "refined|icumsa ?45|white|crystal|\\bs30\\b"
+ },
+ "medicines": {
+  "300420": "azithromycin|amoxicillin|ceftriaxone|ciprofloxacin|clarithromycin|cefixime|cephalexin|doxycycline|antibiotic",
+  "300490": "$^"
+ },
+ "cosmetics": {
+  "330410": "\\blip",
+  "330499": "$^"
+ },
+ "polyethylene": {
+  "390120": "hdpe|high density",
+  "390110": "lldpe|ldpe|low density",
+  "390761": "\\bpet\\b|terephthalate|bottle grade|preform"
+ },
+ "tyres": {
+  "401120": "truck|\\bbus\\b|\\btbr\\b|lorry",
+  "401110": "\\bcar\\b|passenger|\\bpcr\\b|\\bsuv\\b"
+ },
+ "handbags": {
+  "420221": "leather",
+  "420222": "\\bpu\\b|canvas|textile|plastic|nylon|jute"
+ },
+ "cotton_yarn": {
+  "520522": "combed",
+  "520512": "carded"
+ },
+ "t_shirts": {
+  "610910": "cotton",
+  "610990": "polyester|\\bpoly\\b|dri.?fit|viscose"
+ },
+ "trousers": {
+  "620342": "\\bmen'?s\\b|\\bboys'?\\b|\\bgents\\b",
+  "620462": "\\bwomen'?s\\b|\\bladies\\b|\\bgirls'?\\b"
+ },
+ "tiles": {
+  "690721": "porcelain|vitrified|\\bgvt\\b|\\bpgvt\\b|full.?body",
+  "690722": "ceramic|semi.?vitreous|wall tile"
+ },
+ "hot_rolled": {
+  "720827": "pickled|\\bhrpo\\b",
+  "720839": "$^"
+ },
+ "steel_pipes": {
+  "730640": "stainless|\\bss\\b|\\b304\\b|\\b316\\b",
+  "730630": "$^"
+ },
+ "aluminium": {
+  "760120": "alloy|\\ba356\\b|\\badc ?12\\b",
+  "760110": "primary|\\bp1020\\b|pure"
+ },
+ "furniture": {
+  "940350": "\\bbed|wardrobe|bedroom|bedside|dresser",
+  "940360": "$^"
+ }
+}

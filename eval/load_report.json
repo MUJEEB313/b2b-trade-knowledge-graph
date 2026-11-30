@@ -1,0 +1,140 @@
+{
+  "nodes": {
+    "Shipment": 49673,
+    "Company": 7268,
+    "Product": 5399,
+    "Registration": 5020,
+    "RFQ": 500,
+    "Port": 69,
+    "HSCode": 68,
+    "Party": 37,
+    "Certification": 36,
+    "Country": 19,
+    "Category": 11
+  },
+  "relationships": {
+    "ORIGIN": 50558,
+    "CONSIGNED_TO": 49673,
+    "DESTINATION": 49673,
+    "LOADED_AT": 49673,
+    "DISCHARGED_AT": 49673,
+    "SHIPPED": 49671,
+    "OF_HS": 49601,
+    "SUPPLIES": 17766,
+    "INTERACTED": 14505,
+    "IMPORTS_HS": 7842,
+    "LOCATED_IN": 7268,
+    "EXPORTS_HS": 6508,
+    "LISTS": 5399,
+    "CLASSIFIED_AS": 5290,
+    "REGISTRATION_OF": 5020,
+    "HOLDS": 3754,
+    "RESPONDED_TO": 1537,
+    "POSTED": 500,
+    "IN": 69,
+    "IN_CATEGORY": 68
+  },
+  "load_seconds_total": 55.5,
+  "load_steps": [
+    {
+      "step": "Country",
+      "rows": 19,
+      "seconds": 0.07
+    },
+    {
+      "step": "Port",
+      "rows": 69,
+      "seconds": 0.15
+    },
+    {
+      "step": "HSCode+Category",
+      "rows": 68,
+      "seconds": 0.12
+    },
+    {
+      "step": "Company",
+      "rows": 7268,
+      "seconds": 0.84
+    },
+    {
+      "step": "Certification",
+      "rows": 4115,
+      "seconds": 0.31
+    },
+    {
+      "step": "Registration",
+      "rows": 5020,
+      "seconds": 1.1
+    },
+    {
+      "step": "Party",
+      "rows": 37,
+      "seconds": 0.06
+    },
+    {
+      "step": "Product",
+      "rows": 5399,
+      "seconds": 1.21
+    },
+    {
+      "step": "Shipment",
+      "rows": 49673,
+      "seconds": 9.3
+    },
+    {
+      "step": "SHIPPED",
+      "rows": 49671,
+      "seconds": 9.74
+    },
+    {
+      "step": "CONSIGNED_TO company",
+      "rows": 47979,
+      "seconds": 9.06
+    },
+    {
+      "step": "CONSIGNED_TO party",
+      "rows": 1694,
+      "seconds": 0.45
+    },
+    {
+      "step": "Shipment context",
+      "rows": 49673,
+      "seconds": 11.4
+    },
+    {
+      "step": "RFQ",
+      "rows": 500,
+      "seconds": 0.19
+    },
+    {
+      "step": "RESPONDED_TO",
+      "rows": 1551,
+      "seconds": 0.22
+    },
+    {
+      "step": "INTERACTED",
+      "rows": 14505,
+      "seconds": 1.32
+    },
+    {
+      "step": "derived SUPPLIES",
+      "rows": 17766,
+      "seconds": 1.17
+    },
+    {
+      "step": "derived EXPORTS_HS",
+      "rows": 6508,
+      "seconds": 0.41
+    },
+    {
+      "step": "derived IMPORTS_HS",
+      "rows": 7842,
+      "seconds": 0.43
+    },
+    {
+      "step": "Shipment context (re-run)",
+      "rows": 49673,
+      "seconds": 7.94
+    }
+  ]
+}

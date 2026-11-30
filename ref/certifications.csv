@@ -1,0 +1,37 @@
+certification,regex
+ISO 9001,iso\W*9001
+ISO 14001,iso\W*14001
+ISO 22000,iso\W*22000
+FSSC 22000,fssc\W*22000
+IATF 16949,iatf|ts\W*16949
+WHO-GMP,who\W*gmp
+EU-GMP,eu\W*gmp
+GMP,\bgmp\b
+US FDA,us\W*fda
+FDA Registered,fda registered
+FDA Food Grade,fda food grade
+BRCGS,\bbrc
+BSCI,\bbsci\b
+HACCP,haccp
+Halal,halal
+Kosher,kosher
+OEKO-TEX 100,oeko
+GOTS,\bgots\b
+WRAP,\bwrap\b
+SEDEX,sedex
+LWG,\blwg\b
+BIS Hallmark,bis hallmark
+BIS,\bbis\b
+Kimberley Process,kimberley|\bkp
+RJC,\brjc\b
+API 5L,api\W*5l
+CE,^ce$
+UL,^ul$
+DOT,^dot$
+E-Mark,e\W*mark
+ECE R90,ece\W*r90
+EN71,en\W*71
+FSC,^fsc$
+REACH,^reach$
+RoHS,^rohs$
+USDA Organic,usda organic

@@ -1,0 +1,12 @@
+{
+  "method": "logistic regression on 14 pair features, average-linkage clustering with cannot-link rules, threshold 0.5",
+  "evaluation": "5-fold stratified cross-validation on er_labels.csv, scored on final cluster membership",
+  "blocking_recall": 1.0,
+  "candidate_pairs": 67597,
+  "precision": 0.98,
+  "recall": 0.98,
+  "f1": 0.98,
+  "registrations": 5020,
+  "companies": 4115,
+  "party_mentions_linked_to_platform": 0.666
+}

@@ -1,0 +1,11 @@
+seller_id,seller,seller_country,on_platform,shipments,value_usd,to_buyer_country,origins,last_shipment,also_ships_excluded_origin
+EXT-c41d793426,SHRI SARASWATI TYRES INTERNATIONAL,IN,False,42,7415451,11,['IN'],2026-08-20,0
+ENT-01010,Global Motors Pvt Ltd,IN,True,33,5800895,3,['IN'],2026-09-21,0
+ENT-02317,Emirates Bridge General Trading LLC,AE,True,24,4100978,14,"['US', 'KE', 'IN', 'ID', 'AE']",2026-08-05,3
+ENT-00300,Al Waha Motors LLC,AE,True,18,3976766,5,"['IN', 'AE']",2026-09-27,0
+ENT-02468,PT Tunas Harapan Ban,ID,True,17,3564809,4,['ID'],2026-08-28,0
+ENT-04332,PT Indah Permai Ban,ID,True,16,2781627,1,['ID'],2026-07-15,0
+ENT-04028,PT Sinar Jaya Ban,ID,True,10,2012614,3,['ID'],2026-09-18,0
+EXT-ce94aefa44,CRYSTAL MOTORS INDUSTRIES.,IN,False,10,1877043,1,['IN'],2026-09-05,0
+EXT-0ac8a5623b,OM ANNAPURNA TYRES IMPEX LLP,IN,False,9,1887128,4,['IN'],2026-08-26,0
+ENT-03533,Deccan Auto Parts Impex Pvt Ltd,IN,True,9,1689525,3,['IN'],2026-08-30,0

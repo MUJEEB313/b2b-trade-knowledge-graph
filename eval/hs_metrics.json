@@ -1,0 +1,12 @@
+{
+  "method": "TF-IDF (words 1-2 + chars 3-5) + logistic regression trained on shipment descriptions and HS texts; group-scoped close-split rules; abstain below confidence 0.5",
+  "product_hs_labels_accuracy": 1.0,
+  "product_hs_labels_correct": 100,
+  "product_hs_labels_total": 100,
+  "unseen_description_accuracy": 0.897,
+  "unseen_description_accuracy_model_only": 0.755,
+  "unseen_description_accuracy_heading_known": 0.983,
+  "products_unmappable": 109,
+  "shipments_with_hs6_declared": 0.899,
+  "shipments_with_hs6_after_filling": 0.999
+}

@@ -1,0 +1,16 @@
+company_type,type_class
+Buyer,BUYER
+Distributor,BUYER
+Exporter,SUPPLIER
+Importer,BUYER
+Importer & Distributor,BUYER
+Importer & Exporter,TRADER
+Manufacturer,MANUFACTURER
+Manufacturer & Exporter,MANUFACTURER
+Manufacturer and Exporter,MANUFACTURER
+Retail Chain,BUYER
+Supplier,SUPPLIER
+Trader,TRADER
+Trader / Re-exporter,TRADER
+Trading Company,TRADER
+Wholesaler,BUYER

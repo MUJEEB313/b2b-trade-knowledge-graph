@@ -1,0 +1,6 @@
+entity_id,company,country,on_platform,type,similarity,shared_features,top_shared_features
+EXT-634f64a9ab,O.D. JEWELS PVT LTD,IN,False,,0.983,3,"['exports HS 710239', 'ships to AE', 'ships to GB']"
+EXT-336e90e535,SRI GAYATRI GOLD OVERSEAS LLP,IN,False,,0.982,3,"['exports HS 710239', 'ships to AE', 'ships to GB']"
+EXT-b63dc213ea,OM DURGA JEWELS PVT LTD,IN,False,,0.978,3,"['exports HS 710239', 'ships to AE', 'ships to GB']"
+ENT-01043,Pioneer Gold LLP,IN,True,SUPPLIER,0.974,4,"['exports HS 710239', 'ships to AE', 'ships to GB']"
+EXT-7d271c5baf,SHREE HANUMAN JEWELS LLP,IN,False,,0.965,3,"['exports HS 710239', 'ships to AE', 'ships to GB']"

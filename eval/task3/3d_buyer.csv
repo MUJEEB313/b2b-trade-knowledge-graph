@@ -1,0 +1,6 @@
+entity_id,company,country,on_platform,type,similarity,shared_features,top_shared_features
+ENT-01802,Windsor Auto Spares Ltd,GB,True,BUYER,0.989,4,"['imports HS 401120', 'buys from CN', 'imports HS 401110']"
+ENT-03526,Al Mutairi Trading Est.,SA,True,BUYER,0.987,3,"['imports HS 401120', 'buys from CN', 'buys from IN']"
+ENT-00645,Protea Auto Spares (Pty) Ltd,ZA,True,BUYER,0.987,3,"['imports HS 401120', 'buys from CN', 'buys from IN']"
+ENT-04177,Bluewater Distributors Inc.,US,True,BUYER,0.986,3,"['imports HS 401120', 'buys from CN', 'buys from IN']"
+ENT-02856,Savannah Auto Parts Ltd,KE,True,BUYER,0.984,2,"['imports HS 401120', 'buys from CN']"
